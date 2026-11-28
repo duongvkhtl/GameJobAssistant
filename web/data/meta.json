@@ -3,32 +3,34 @@
   "apple": {
    "name": "Apple iTunes API",
    "ok": true,
-   "count": 138,
-   "at": "2026-11-28T06:44:54.271Z",
+   "count": 137,
+   "at": "2026-11-28T19:39:13.224Z",
    "errors": [],
    "note": "API công khai chính thức; chỉ iOS (App Store VN)."
   },
   "news": {
    "name": "Pocket Gamer + TouchArcade RSS",
    "ok": true,
-   "count": 34,
-   "at": "2026-11-28T06:44:54.271Z",
-   "errors": [],
+   "count": 11,
+   "at": "2026-11-28T19:39:13.224Z",
+   "errors": [
+    "toucharcade: https://toucharcade.com/feed/: HTTP 503"
+   ],
    "note": "Tin báo chí; ngày là ngày đăng tin, không phải ngày phát hành."
   },
   "careerlink": {
    "name": "CareerLink.vn",
    "ok": false,
-   "count": 48,
-   "at": "2026-11-28T06:44:54.271Z",
+   "count": 45,
+   "at": "2026-11-28T19:39:13.224Z",
    "errors": [],
    "note": "JSON-LD JobPosting trên trang công khai, robots.txt cho phép, tốc độ thấp."
   },
   "job123": {
    "name": "123job.vn",
    "ok": true,
-   "count": 693,
-   "at": "2026-11-28T06:44:54.271Z",
+   "count": 748,
+   "at": "2026-11-28T19:39:13.224Z",
    "errors": [
     "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-an-toan-ehs-j9KQoz71qA",
     "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-quan-he-lao-dong-ehs-4qQ4oj4orX",
@@ -39,5 +41,5 @@
    "note": "JSON-LD JobPosting + thông tin lương/kinh nghiệm trên trang công khai, robots.txt cho phép, tốc độ thấp."
   }
  },
- "generatedAt": "2026-11-28T06:44:54.271Z"
+ "generatedAt": "2026-11-28T19:39:13.224Z"
 }
