@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:39:13.224Z",
+ "generatedAt": "2026-11-29T06:05:24.691Z",
  "items": [
   {
    "id": "careerlink:3572789",
@@ -397,44 +397,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "careerlink:3650755",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/thuc-tap-sinh-an-toan-lao-dong-hse/3650755",
-   "title": "Thực Tập Sinh An Toàn Lao Động (HSE)",
-   "company": "CÔNG TY CỔ PHẦN SẢN XUẤT VÀ THƯƠNG MẠI DNP",
-   "companyLogo": "https://static.careerlink.vn/image/07f20224307360e66240e1f63a267582",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": {
-    "min": 2000000,
-    "max": 2000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Sản xuất / Vận hành sản xuất, Quản lý chất lượng (QA / QC), An Toàn Lao Động",
-   "datePosted": "2026-10-15",
-   "validThrough": "2026-11-14T23:59:59+00:00",
-   "description": "- Hỗ trợ giám sát an toàn của công nhân viên và nhà thầu\n- Hỗ trợ giám sát 5S các tuyến đường nội bộ của nhà máy\n- Nhận diện các mối nguy, các hành vi vi phạm quy định PCCC, an toàn lao động.\n- Thực hiện các công việc khác theo phân công của quản lý.\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Sinh viên năm cuối hoặc mới tốt nghiệp Cao đẳng/Đại học các chuyên ngành An toàn lao động, Bảo hộ lao động, Môi trường hoặc các ngành liên quan.\n- Có kiến thức cơ bản về an toàn lao động, PCCC và 5S.\n- Sử dụng được tin học văn phòng.\n- Cẩn thận, chủ động, có tinh thần trách nhiệm và khả năng quan sát tốt.\n- Có mong muốn học hỏi, phát triển trong lĩnh vực HSE tại nhà máy.",
-   "requirements": {
-    "degree": [
-     "Sinh viên năm cuối hoặc mới tốt nghiệp Cao đẳng/Đại học các chuyên ngành An toàn lao động, Bảo hộ lao động, Môi trường hoặc các ngành liên quan."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-25T00:25:52.481Z",
-   "fetchedAt": "2026-10-25T00:25:52.481Z",
-   "verifiedAt": "2026-10-25T00:25:52.481Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "careerlink:3656395",
    "source": "CareerLink",
    "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-an-toan-lao-dong-bp-ehs/3656395",
@@ -737,39 +699,6 @@
    },
    "tags": [
     "HSE/EHS",
-    "An toàn lao động",
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3651347",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/giam-sat-an-toan-suc-khoe-moi-truong-qua-tet-am-lich-2027-vao-lam/3651347",
-   "title": "GIÁM SÁT AN TOÀN - SỨC KHỎE - MÔI TRƯỜNG (Qua Tết Âm Lịch 2027 Vào Làm)",
-   "company": "CÔNG TY TNHH INDUS COFFEE (VIỆT NAM)",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/db0edafb742f1181173f98e5fd386770.png",
-   "locations": [
-    "Gia Lai"
-   ],
-   "salary": null,
-   "expMonths": 24,
-   "employmentType": "FULL_TIME",
-   "industry": "Môi trường / Xử lý chất thải, An Toàn Lao Động",
-   "datePosted": "2026-10-15",
-   "validThrough": "2026-11-14T23:59:59+00:00",
-   "description": "* MỤC TIÊU CÔNG VIỆC: \n- Đảm bảo các hoạt động tại nhà máy được thực hiện an toàn, tuân thủ các quy định pháp luật và tiêu chuẩn của Công ty về An toàn – Sức khỏe nghề nghiệp – Môi trường (HSE); chủ động nhận diện mối nguy, đánh giá và kiểm soát rủi ro, phòng ngừa tai nạn lao động, sự cố môi trường và các tình huống khẩn cấp; đồng thời xây dựng và duy trì văn hóa an toàn trong toàn nhà máy.\n* NHIỆM VỤ & TRÁCH NHIỆM CHÍNH:\n1. Xây dựng, triển khai và duy trì hệ thống quản lý An toàn – Sức khoẻ - Môi trường tại nhà máy.\n2. Thực hiện kiểm tra HSE định kỳ tại khu vực sản xuất, kho, utility, bảo trì và các khu vực liên quan.\n3. Giám sát việc tuân thủ PPE, Permit to Work (PTW), LOTO và các quy trình làm việc an toàn.\n4. Giám sát an toàn đối với nhà thầu và các công việc có nguy cơ cao.\n5. Theo dõi việc quản lý hóa chất, chất thải, nước thải và các yêu cầu về môi trường.\n6. Kiểm tra thiết bị PCCC, lối thoát hiểm và hỗ trợ công tác ứng phó khẩn cấp.\n7. Báo cáo, điều tra tai nạn, sự cố và near miss; theo dõi các hành động khắc phục.\n8. Tổ chức/hỗ trợ đào tạo HSE, Safety Induction và Toolbox Talk cho nhân viên và nhà thầu.\n9. Đảm bảo tuân thủ các quy đình pháp luật và tiêu chuẩn HSE; chuẩn bị hồ sơ và làm việc với cơ quan chức năng.\n* Kinh nghiệm / Kỹ năng chi tiết:\n* YÊU CẦU CÔNG VIỆC:\n1. Tốt nghiệp Cao đẳng/Đại học chuyên ngành An toàn lao động, Môi trường hoặc chuyên ngành liên quan.\n2. Có từ 3-5 năm kinh nghiệm HSE trong môi trường sản xuất; ưu tiên ngành thực phẩm, đồ uống hoặc cà phê.\n3. Hiểu biết về Luật An toàn vệ sinh lao động, bảo vệ môi trường.\n4. Kỹ năng giao tiếp, đào tạo, xử lý vấn đề và lập báo cáo tốt.\n5. Thành thạo tiếng Anh, cả kỹ năng nói và viết.",
-   "requirements": {
-    "degree": [
-     "1. Tốt nghiệp Cao đẳng/Đại học chuyên ngành An toàn lao động, Môi trường hoặc chuyên ngành liên quan."
-    ],
-    "certs": []
-   },
-   "tags": [
     "An toàn lao động",
     "Chất thải/Nước thải"
    ],
@@ -7836,47 +7765,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "careerlink:3651431",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/chuyen-vien-giam-sat-an-toan/3651431",
-   "title": "Chuyên Viên Giám Sát An Toàn",
-   "company": "CÔNG TY TNHH LUYỆN KIM TRẦN HỒNG QUÂN",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/2993dbb843ec3333a1e05259088ef0ba.png",
-   "locations": [
-    "Lâm Đồng"
-   ],
-   "salary": {
-    "min": 10000000,
-    "max": 17000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": 12,
-   "employmentType": "FULL_TIME",
-   "industry": "Sản xuất / Vận hành sản xuất, Môi trường / Xử lý chất thải, An Toàn Lao Động",
-   "datePosted": "2026-10-15",
-   "validThrough": "2026-11-14T23:59:59+00:00",
-   "description": "Kiểm tra & Giám sát hiện trường: Thường xuyên tuần tra khu vực sản xuất/thi công để phát hiện, ngăn chặn kịp thời các hành vi vi phạm an toàn và các mối nguy rủi ro tiềm ẩn.\nĐảm bảo tuân thủ trang thiết bị (PPE): Kiểm tra, cấp phát và bắt buộc công nhân viên sử dụng đầy đủ, đúng cách các thiết bị bảo hộ lao động cá nhân.\nCấp phép làm việc (Permit to Work): Kiểm tra điều kiện an toàn và phê duyệt các giấy phép đối với công việc có rủi ro cao (làm việc trên cao, trong không gian kín, hàn cắt nhiệt, thiết bị nâng...).\nĐào tạo & Hướng dẫn an toàn: Tổ chức huấn luyện an toàn định kỳ, đào tạo an toàn đầu vào cho nhân sự mới/nhà thầu và thực hiện nói chuyện an toàn đầu giờ (Toolbox Talk).\nĐiều tra & Báo cáo sự cố: Lập biên bản, điều tra nguyên nhân các vụ tai nạn lao động, sự cố hỏng hóc hoặc tình huống suýt chết (Near-miss); từ đó đề xuất biện pháp khắc phục.\nQuản lý thiết bị PCCC & Giám sát 5S: Định kỳ kiểm tra hệ thống phòng cháy chữa cháy, thiết bị ứng phó khẩn cấp và duy trì vệ sinh, ngăn nắp tại khu vực làm việc.\nTổ chức diễn tập ứng phó khẩn cấp: Phối hợp xây dựng kịch bản và diễn tập các phương án PCCC, sơ cấp cứu, ứng phó sự cố hóa chất hoặc di tản khẩn cấp.\nHoàn thiện hồ sơ & Báo cáo: Lập sổ sách theo dõi tai nạn lao động, báo cáo chỉ số an toàn (HSE) định kỳ cho Ban giám đốc và làm việc với các đoàn thanh tra lao động.\n* Kinh nghiệm / Kỹ năng chi tiết:\nHọc vấn & Chứng chỉ: Tốt nghiệp CĐ/ĐH chuyên ngành Bảo hộ lao động, Môi trường hoặc Kỹ thuật; có chứng chỉ An toàn lao động (NĐ 44/2016) và PCCC.\nKinh nghiệm: Tối thiểu 1–3 năm làm giám sát an toàn tại các nhà máy sản xuất, công nghiệp nặng hoặc dự án quy mô lớn.\nKiến thức chuyên môn: Nắm chắc Luật An toàn vệ sinh lao động; có khả năng nhận diện mối nguy và kiểm soát công việc rủi ro cao (trên cao, không gian kín, nguồn nhiệt...).\nKỹ năng & Máy tính: Giao tiếp và đào tạo an toàn tốt cho công nhân; xử lý tình huống linh hoạt; sử dụng thành thạo MS Office để lập báo cáo, hồ sơ.\nTố chất & Sức khỏe: Nguyên tắc, tính kỷ luật cao, chịu được áp lực và sẵn sàng bám sát hiện trường nhà máy.",
-   "requirements": {
-    "degree": [
-     "Học vấn & Chứng chỉ: Tốt nghiệp CĐ/ĐH chuyên ngành Bảo hộ lao động, Môi trường hoặc Kỹ thuật; có chứng chỉ An toàn lao động (NĐ 44/2016) và PCCC."
-    ],
-    "certs": [
-     "Đào tạo & Hướng dẫn an toàn: Tổ chức huấn luyện an toàn định kỳ, đào tạo an toàn đầu vào cho nhân sự mới/nhà thầu và thực hiện nói chuyện an toàn đầu giờ (Toolbox Talk).",
-     "Học vấn & Chứng chỉ: Tốt nghiệp CĐ/ĐH chuyên ngành Bảo hộ lao động, Môi trường hoặc Kỹ thuật; có chứng chỉ An toàn lao động (NĐ 44/2016) và PCCC."
-    ]
-   },
-   "tags": [
-    "An toàn lao động",
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:yreJ5GxGqz",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-hse-yreJ5GxGqz",
@@ -9742,46 +9630,6 @@
    "firstSeenAt": "2026-10-25T00:25:52.481Z",
    "fetchedAt": "2026-10-25T00:25:52.481Z",
    "verifiedAt": "2026-10-25T00:25:52.481Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3650590",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/ky-su-hse-hai-phong/3650590",
-   "title": "KỸ SƯ HSE - HẢI PHÒNG",
-   "company": "CÔNG TY CỔ PHẦN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ XÂY DỰNG ĐỨC TÍN",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/c23449815267669e65dfbbf31a8aee53.png",
-   "locations": [
-    "Hải Phòng"
-   ],
-   "salary": {
-    "min": 15000000,
-    "max": 20000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": 12,
-   "employmentType": "FULL_TIME",
-   "industry": "Xây dựng, An Toàn Lao Động",
-   "datePosted": "2026-10-15",
-   "validThrough": "2026-11-14T23:59:59+00:00",
-   "description": "- Giám sát công tác an toàn lao động tại công trình\n- Kiểm tra, nhắc nhở, đảm bảo tuân thủ quy định an toàn\n- Tổ chức huấn luyện ATLĐ cho công nhân\n- Lập hồ sơ an toàn, báo cáo định kỳ\n- Xử lý, báo cáo các sự cố phát sinh (nếu có)\n- Làm việc tại công trình dự án SNC ( KCN PHÚC ĐIỀN , CẨM GIÀNG, HẢI DƯƠNG)\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Tốt nghiệp chuyên ngành liên quan (Bảo hộ lao động, Xây dựng…)\n- Có kinh nghiệm HSE tại công trình là lợi thế\n- Nắm vững quy định về an toàn lao động\n- Chịu khó, có trách nhiệm, có thể đi công trình",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp chuyên ngành liên quan (Bảo hộ lao động, Xây dựng…)"
-    ],
-    "certs": [
-     "Tổ chức huấn luyện ATLĐ cho công nhân"
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
