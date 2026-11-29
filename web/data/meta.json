@@ -3,8 +3,8 @@
   "apple": {
    "name": "Apple iTunes API",
    "ok": true,
-   "count": 144,
-   "at": "2026-11-29T06:05:24.691Z",
+   "count": 148,
+   "at": "2026-11-29T20:01:52.360Z",
    "errors": [],
    "note": "API công khai chính thức; chỉ iOS (App Store VN)."
   },
@@ -12,7 +12,7 @@
    "name": "Pocket Gamer + TouchArcade RSS",
    "ok": true,
    "count": 3,
-   "at": "2026-11-29T06:05:24.691Z",
+   "at": "2026-11-29T20:01:52.360Z",
    "errors": [
     "toucharcade: https://toucharcade.com/feed/: HTTP 503"
    ],
@@ -21,24 +21,25 @@
   "careerlink": {
    "name": "CareerLink.vn",
    "ok": false,
-   "count": 45,
-   "at": "2026-11-29T06:05:24.691Z",
+   "count": 41,
+   "at": "2026-11-29T20:01:52.360Z",
    "errors": [],
    "note": "JSON-LD JobPosting trên trang công khai, robots.txt cho phép, tốc độ thấp."
   },
   "job123": {
    "name": "123job.vn",
-   "ok": false,
-   "count": 729,
-   "at": "2026-11-29T06:05:24.691Z",
+   "ok": true,
+   "count": 780,
+   "at": "2026-11-29T20:01:52.360Z",
    "errors": [
-    "search \"hse\" p1: https://123job.vn/tuyen-dung?q=hse&page=1: HTTP 403",
-    "search \"ehs\" p1: https://123job.vn/tuyen-dung?q=ehs&page=1: HTTP 403",
-    "search \"an toàn lao động\" p1: https://123job.vn/tuyen-dung?q=an%20to%C3%A0n%20lao%20%C4%91%E1%BB%99ng&page=1: HTTP 403",
-    "Nguồn không phản hồi liên tiếp – dừng để không gây tải."
+    "không có JobPosting: https://123job.vn/viec-lam/chuyen-vien-hse-an-toan-lao-dong-wDWZoEY0qe",
+    "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-an-toan-ehs-j9KQoz71qA",
+    "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-quan-he-lao-dong-ehs-4qQ4oj4orX",
+    "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-an-toan-lao-dong-ehs-0q770p2vq8",
+    "không có JobPosting: https://123job.vn/viec-lam/nhan-vien-an-toan-lao-dong-ehs-JD60wkX5rn"
    ],
    "note": "JSON-LD JobPosting + thông tin lương/kinh nghiệm trên trang công khai, robots.txt cho phép, tốc độ thấp."
   }
  },
- "generatedAt": "2026-11-29T06:05:24.691Z"
+ "generatedAt": "2026-11-29T20:01:52.360Z"
 }
