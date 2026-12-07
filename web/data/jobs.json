@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:58:24.937Z",
+ "generatedAt": "2026-12-07T06:46:07.177Z",
  "items": [
   {
    "id": "careerlink:3659219",
@@ -8526,117 +8526,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "careerlink:3630654",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-ehs/3630654",
-   "title": "Nhân Viên EHS",
-   "company": "CÔNG TY TNHH UJU VINA THÁI NGUYÊN",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/ca88634235af9669ffb08b9eac015e69.png",
-   "locations": [
-    "Thái Nguyên"
-   ],
-   "salary": null,
-   "expMonths": 24,
-   "employmentType": "FULL_TIME",
-   "industry": "Môi trường / Xử lý chất thải, An Toàn Lao Động",
-   "datePosted": "2026-09-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "- Phụ trách an toàn vệ sinh lao động và phòng cháy chữa cháy. \n- Vận hành hệ thống xử lý nước thải. \n- Quản lý hóa chất và các thủ tục pháp lý về hóa chất. \n- Quản lý môi trường, phế liệu, chất thải. \n- Sắp xếp, quản lý hồ sơ, giấy tờ và các công việc khác khi phát sinh\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Tốt nghiệp Cao đẳng trở lên. \n- Có từ 02 năm kinh nghiệm ở vị trí tương đương. \n- Thành thạo tin học văn phòng.",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Cao đẳng trở lên."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-25T00:25:52.481Z",
-   "fetchedAt": "2026-10-25T00:25:52.481Z",
-   "verifiedAt": "2026-10-25T00:25:52.481Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3658784",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/hse-junior-engineer-ky-su-hse-tieng-anh/3658784",
-   "title": "HSE Junior Engineer / Kỹ Sư HSE (Tiếng Anh)",
-   "company": "China Steel and Nippon Steel Vietnam Joint Stock Company (CSVC)",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/f66e77e8289cfe75d098c9fd88ae85c2.png",
-   "locations": [
-    "Hồ Chí Minh",
-    "Bà Rịa - Vũng Tàu"
-   ],
-   "salary": {
-    "min": 10500000,
-    "max": 14000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Hóa chất / Sinh hóa / Thực phẩm, Môi trường / Xử lý chất thải, An Toàn Lao Động",
-   "datePosted": "2026-10-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "* Working place: CSVC Head office - BRVT\n* Working time: Office hrs (Mon ~ Fri)\n* Job Description:\n1. Updating HSE regulations and procedures in accordance with applicable requirements.\n2. Preparing and developing training materials and schedules for HSE training and emergency response drills.\n3. Managing firefighting equipment and coordinating hazardous waste treatment activities.\n4. Preparing HSE documentation and equipment for government inspections.\n5. Conducting HSE patrols, investigations, surveys, and measurements; monitoring and tracking HSE-related issues.\n6. Performing other tasks as assigned by the Manager.\n* Kinh nghiệm / Kỹ năng chi tiết:\n* Background:\n- Bachelor degree of Chemical, Occupational Safety, Environmental, Energy, Electrical Engineering Technology, Mechanical, ...\n* Abilities and Skills:\n- Good English communication skills (TOEIC 550 or equivalent), Chinese and/or Japanese is a plus.\n- Living in Ba Ria - Vung Tau is preferred.\n- Self-improving continuously.\n- Work in long term for Company.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3658118",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-hse-tuyen-gap/3658118",
-   "title": "Nhân Viên HSE ( Tuyển Gấp)",
-   "company": "Công Ty CP Đầu Tư Và Phát Triển Thái Dương",
-   "companyLogo": "https://static.careerlink.vn/image/d86815b63c4cf2565de6cdb52a82983c",
-   "locations": [
-    "Hưng Yên"
-   ],
-   "salary": {
-    "min": 10000000,
-    "max": 14000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": 12,
-   "employmentType": "FULL_TIME",
-   "industry": "Sản xuất / Vận hành sản xuất, Môi trường / Xử lý chất thải, An Toàn Lao Động",
-   "datePosted": "2026-10-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "- Đánh giá và đề xuất biện pháp đảm bảo an toàn lao động, môi trường\n - Xây dựng tiêu chuẩn chính sách về an toàn lao động và bảo vệ sức khỏe\n - Giám sát nhắc nhở CNV tuân thủ quy định về an toàn, sức khỏe và môi trường lao động trong doanh nghiệp.\n - Tuân thủ tất cả các quy định và quy chuẩn về an toàn lao động và bảo vệ môi trường\n - Nhận diện, phân tích và đánh giá những rủi ro tiềm ẩn trong môi trường làm việc và đưa ra giải pháp.\n - Thực hiện các biện pháp kiểm soát rủi ro để giảm thiểu nguy cơ xảy ra tai nạn lao động\n - Báo cáo kịp thời về các sự cố an toàn lao động và bảo vệ môi trường cho cấp quản lý, đề xuất phương án xử lý.\n - Thực hiện các công việc khác khi được phân công.\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Ứng viên tốt nghiệp từ trung cấp các chuyên ngành Điện, tự động hóa, môi trường, phòng cháy chữa cháy....\n - Có kinh nghiệm 1-2 năm ở vị trí tương đương\n - Khả năng quan sát, phân tích đánh giá và giải quyết vấn đề.\n - Trung thực, tỉ mỷ, ham học hỏi.\n - Kỹ năng tổng hợp báo cáo\n - Có thể đi theo ca sản xuất",
-   "requirements": {
-    "degree": [
-     "Ứng viên tốt nghiệp từ trung cấp các chuyên ngành Điện, tự động hóa, môi trường, phòng cháy chữa cháy...."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:mrEQZ5JYra",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/ky-su-moi-truong-chuyen-trach-quan-ly-chat-thai-y-te-van-hanh-xlnt-mrEQZ5JYra",
@@ -10556,39 +10445,6 @@
    "firstSeenAt": "2026-10-25T00:25:52.481Z",
    "fetchedAt": "2026-10-25T00:25:52.481Z",
    "verifiedAt": "2026-10-25T00:25:52.481Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3658585",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/macc-nhan-vien-an-toan-lao-dong-con-cuong-nghe-an/3658585",
-   "title": "[MACC] Nhân Viên An Toàn Lao Động (Con Cuông - Nghệ An)",
-   "company": "Công Ty Cổ Phần Tập Đoàn Minh Anh (MIAN GROUP)",
-   "companyLogo": "https://static.careerlink.vn/image/fa276bb95d73a2063a45c3b506e3665b",
-   "locations": [
-    "Nghệ An"
-   ],
-   "salary": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "An Toàn Lao Động",
-   "datePosted": "2026-10-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "- Kiểm soát, giám sát các vấn đề An toàn lao động, An toàn PCCC, An toàn điện, An toàn hóa chất, Môi trường,...\n- Tổ chức thực hiện đánh giá rủi ro, nhận diện mối nguy tất cả các khu vực làm việc trong nhà máy\n- Xây dựng và thực hiện kế hoạch ứng phó các tình huống khẩn cấp như sự cố môi trường, sự cố tràn hóa chất, sự cố hỏa hoạn cháy nổ, sự cố sập đổ nhà xưởng, sự cố tai nạn lao động nặng,…\n- Đào tạo, hướng dẫn, phổ biến quy định an toàn lao động cho cán bộ công nhân viên công ty\n- Phổ biến các quy định pháp luật mới và cập nhật tính hiệu lực của các văn bản pháp luật liên quan đến ATLĐ - Sức khỏe - Môi trường - PCCC...\n- Tiếp và trình hồ sơ liên quan cho đoàn đánh giá nhà máy hoặc cơ quan chức năng\n- Các công việc liên quan khác theo yêu cầu của quản lý trực tiếp.\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Tốt nghiệp Cao đẳng trở lên chuyên ngành Bảo hộ lao động, An toàn lao động, Môi trường,...\n- Có ít nhất 1 năm kinh nghiệm trong lĩnh vực quản lý An toàn (HSE) hoặc ít nhất 5 năm kinh nghiệm trong ngành may mặc nếu không có bằng cấp liên quan như tiêu chí trên",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Cao đẳng trở lên chuyên ngành Bảo hộ lao động, An toàn lao động, Môi trường,...",
-     "Có ít nhất 1 năm kinh nghiệm trong lĩnh vực quản lý An toàn (HSE) hoặc ít nhất 5 năm kinh nghiệm trong ngành may mặc nếu không có bằng cấp liên quan như tiêu chí trên"
-    ],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -13931,46 +13787,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "careerlink:3657861",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-hse-noi-that-khong-yeu-cau-kinh-nghiem-hn/3657861",
-   "title": "NHÂN VIÊN HSE NỘI THẤT - KHÔNG YÊU CẦU KINH NGHIỆM (HN)",
-   "company": "CÔNG TY CP TMDV ĐẤT MỚI (ALC CORP)",
-   "companyLogo": "https://blob-careerlinkvn.careerlink.vn/company_logos/44909d303c9e57dc72adc3386b303693.png",
-   "locations": [
-    "Hà Nội"
-   ],
-   "salary": {
-    "min": 10000000,
-    "max": 13000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "An Toàn Lao Động",
-   "datePosted": "2026-10-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "- Phổ biến, hướng dẫn tất cả các nhân sự (nhân sự ALC, thầu phụ, công nhật, defect) tại công trình thực hiện đúng các qui định, quy trình liên quan đến công tác ATLĐ - PCCC – VSMT- 5S trong quá trình thi công tại các Công trường.\n- Thường xuyên kiểm tra, đôn đốc, nhắc nhở tất cả các nhân sự (nhân sự ALC, thầu phụ, công nhật, defect) việc thực hiện công tác ATLĐ - PCCC – VSMT- 5S đã được triển khai và phổ biến.\n- Theo dõi, đôn đốc công tác cấp phát, và thực hiện mặc đồng phục của công ty và đồ Bảo hộ lao động của tất cả các nhân sự (nhân sự ALC, thầu phụ, công nhật, defect).\n- Theo dõi, kiểm tra an toàn máy móc thiết bị của các tổ đội thầu phụ của công ty thi công trên công trường. Đảm bảo các máy móc, thiết bị đang sử dụng trên công trường đủ tiêu chuẩn để hoạt động bằng cách kiểm tra và thử nghiệm thiết bị định kỳ.\n- Theo dõi, kiểm tra định kỳ các bình PCCC của công ty tại công trình\n- Thực hiện các thủ tục đăng ký máy móc, thiết bị, hàng hóa, công nhân ra vào công trình theo đúng yêu cầu của dự án và các giấy tờ liên quan.\n- Ghi chép, lưu trữ tài liệu, sổ nhật ký an toàn… liên quan đến công tác an toàn tại công trường.\n- Phối hợp với Ban Chỉ huy công trường kiểm tra các hồ sơ pháp lý về ATLĐ - PCCC – VSMT\n- Điều chỉnh, khắc phục những vấn đề liên quan đến công tác ATLĐ - PCCC - VSMT do CĐT/ TVGS yêu cầu.\n- Phối hợp với các bên liên quan để giải quyết và đề xuất các biện pháp xử lý tình huống hoặc đưa ra các biện pháp phòng ngừa tai nạn trong thi công.\n- Điều tra các tai nạn, tìm ra nguyên nhân, đề xuất những biện pháp cải tiến\n- Xây dựng các quy chế, nội qui, các nguyên tắc và các chỉ tiêu về quản lý và đảm bảo ATLĐ và vệ sinh môi trường cho con người, máy móc, thiết bị, dụng cụ thi công theo các tiêu chuẩn và qui định nhà nước.\n- Xây dựng kế hoạch, quy trình, biểu mẫu, biên soạn tài liệu hướng dẫn công tác ATLĐ - PCCC – VSMT\n- Lập kế hoạch, thực hiện huấn luyện an toàn lao động, phổ biến an toàn lao động định kỳ cho tất cả các nhân sự (nhân sự ALC, thầu phụ, công nhật, defect)\n- Báo cáo định kỳ cho Ban giám đốc về công tác ATLĐ - PCCC – VSMT- 5S tại công trình.\n- Các công việc khác theo sự phân công của cấp trên\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Tốt nghiêp Đại học chuyên ngành xây dựng, môi trường, bảo hộ lao động.\n- Không yêu cầu kinh nghiệm, chấp nhận sinh viên mới ra trường/ đang chờ bằng\n- Thành thạo tin học văn phòng\n- Khả năng làm việc độc lập, làm việc nhóm, xử lí tình huống tốt\n- Chịu được áp lực cao trong công việc, làm việc ngoài giờ khi có yêu cầu từ cấp trên.\n- Có khả năng di chuyển theo dự án đang thi công (làm việc tại dự án)",
-   "requirements": {
-    "degree": [
-     "Tốt nghiêp Đại học chuyên ngành xây dựng, môi trường, bảo hộ lao động."
-    ],
-    "certs": [
-     "Lập kế hoạch, thực hiện huấn luyện an toàn lao động, phổ biến an toàn lao động định kỳ cho tất cả các nhân sự (nhân sự ALC, thầu phụ, công nhật, defect)"
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-10-24T00:33:45.056Z",
-   "fetchedAt": "2026-10-24T00:33:45.056Z",
-   "verifiedAt": "2026-10-24T00:33:45.056Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "careerlink:3659296",
    "source": "CareerLink",
    "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-an-toan-lao-dong-eesh/3659296",
@@ -13992,47 +13808,6 @@
      "Tốt nghiệp cao đẳng/ đại học các chuyên ngành liên quan. Ưu tiên sinh viên ngành Kỹ Thuật mới ra trường"
     ],
     "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-10-25T00:25:52.481Z",
-   "fetchedAt": "2026-10-25T00:25:52.481Z",
-   "verifiedAt": "2026-10-25T00:25:52.481Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "careerlink:3659151",
-   "source": "CareerLink",
-   "sourceUrl": "https://www.careerlink.vn/tim-viec-lam/nhan-vien-an-toan-lao-dong-luong-tu-20-30-trieu/3659151",
-   "title": "Nhân Viên An Toàn Lao Động (Lương từ 20 - 30 Triệu)",
-   "company": "CÔNG TY TNHH TƯ VẤN THIẾT KẾ VÀ XÂY DỰNG KIẾN TRÚC THỊNH PHÁT",
-   "companyLogo": "https://www.careerlink.vn/web/images/common/no-logo.png",
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": {
-    "min": 20000000,
-    "max": 30000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "expMonths": 12,
-   "employmentType": "FULL_TIME",
-   "industry": "Xây dựng, Kiến trúc, An Toàn Lao Động",
-   "datePosted": "2026-10-23",
-   "validThrough": "2026-11-22T23:59:59+00:00",
-   "description": "* SỐ LƯỢNG: 01\n- Giám sát, kiểm tra công tác an toàn lao động, vệ sinh lao động tại công trình.\n- Phổ biến, huấn luyện và hướng dẫn quy định về ATLĐ cho công nhân và nhà thầu phụ.\n- Kiểm tra, nhắc nhở việc trang bị và sử dụng bảo hộ lao động.\n- Làm tài liệu, hồ sơ an toàn lao động theo quy định của dự án và pháp luật hiện hành.\n- Báo cáo định kỳ/tình huống về tình hình an toàn lao động cho cấp quản lý.\n- Phối hợp xử lý khi có sự cố, tai nạn lao động.\n* Kinh nghiệm / Kỹ năng chi tiết:\n- Tốt nghiệp Trung cấp/Cao đẳng/Đại học chuyên ngành An toàn lao động, Xây dựng hoặc các ngành liên quan.\n- Có chứng chỉ/bằng cấp về an toàn lao động.\n- Ưu tiên ứng viên có kinh nghiệm giám sát an toàn tại công trình xây dựng.\n- Kỹ năng giao tiếp, nhắc nhở, xử lý tình huống tốt.\n- Trung thực, cẩn thận, có tinh thần trách nhiệm cao.",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Trung cấp/Cao đẳng/Đại học chuyên ngành An toàn lao động, Xây dựng hoặc các ngành liên quan.",
-     "Có chứng chỉ/bằng cấp về an toàn lao động."
-    ],
-    "certs": [
-     "Phổ biến, huấn luyện và hướng dẫn quy định về ATLĐ cho công nhân và nhà thầu phụ.",
-     "Có chứng chỉ/bằng cấp về an toàn lao động."
-    ]
    },
    "tags": [
     "An toàn lao động"
