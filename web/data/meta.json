@@ -3,16 +3,16 @@
   "apple": {
    "name": "Apple iTunes API",
    "ok": true,
-   "count": 157,
-   "at": "2026-12-07T06:46:07.177Z",
+   "count": 155,
+   "at": "2026-12-08T01:28:13.045Z",
    "errors": [],
    "note": "API công khai chính thức; chỉ iOS (App Store VN)."
   },
   "news": {
    "name": "Pocket Gamer + TouchArcade RSS",
-   "ok": false,
-   "count": 0,
-   "at": "2026-12-07T06:46:07.177Z",
+   "ok": true,
+   "count": 1,
+   "at": "2026-12-08T01:28:13.045Z",
    "errors": [
     "toucharcade: https://toucharcade.com/feed/: HTTP 503"
    ],
@@ -21,8 +21,8 @@
   "careerlink": {
    "name": "CareerLink.vn",
    "ok": false,
-   "count": 11,
-   "at": "2026-12-07T06:46:07.177Z",
+   "count": 5,
+   "at": "2026-12-08T01:28:13.045Z",
    "errors": [],
    "note": "JSON-LD JobPosting trên trang công khai, robots.txt cho phép, tốc độ thấp."
   },
@@ -30,7 +30,7 @@
    "name": "123job.vn",
    "ok": false,
    "count": 927,
-   "at": "2026-12-07T06:46:07.177Z",
+   "at": "2026-12-08T01:28:13.045Z",
    "errors": [
     "search \"hse\" p1: https://123job.vn/tuyen-dung?q=hse&page=1: HTTP 403",
     "search \"ehs\" p1: https://123job.vn/tuyen-dung?q=ehs&page=1: HTTP 403",
@@ -40,5 +40,5 @@
    "note": "JSON-LD JobPosting + thông tin lương/kinh nghiệm trên trang công khai, robots.txt cho phép, tốc độ thấp."
   }
  },
- "generatedAt": "2026-12-07T06:46:07.177Z"
+ "generatedAt": "2026-12-08T01:28:13.045Z"
 }
