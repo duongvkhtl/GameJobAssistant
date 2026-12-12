@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:27:19.132Z",
+ "generatedAt": "2026-12-12T05:20:29.205Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -4707,38 +4707,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:0q770p2vq8",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-lao-dong-ehs-0q770p2vq8",
-   "title": "Nhân Viên An Toàn Lao Động EHS",
-   "company": "WNC - Công Ty TNHH NEWEB Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2024/03/04/2024_03_04______4ed2672129aa23ab3d0c0a9cdf5287ca.jpg",
-   "locations": [
-    "Hà Nam"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-21",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "- Đảm bảo tuân thủ quy định về bảo vệ môi trường, an toàn trong nhà máy- Kiểm tra, giám sát thực hiện quản lý bảo vệ môi trường tránh ô nhiễm- Xây dựng phương án dự phòng sự cố ô nhiễm, cháy nổ, tai nạn lao động, giảm thương vong và thiệt hại- Đẩy mạnh và thường xuyên rà soát các kế hoạch để đảm bảo hoàn thành mục tiêu hàng năm- Đối ứng audit các vấn đề liên quan",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-11-19T20:07:37.438Z",
-   "fetchedAt": "2026-11-23T06:17:49.972Z",
-   "verifiedAt": "2026-11-23T06:17:49.972Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:5qmEL11Zq8",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-an-toan-lao-dong-hse-buon-ma-thuot-5qmEL11Zq8",
@@ -6503,38 +6471,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:4q3Lp6P5D2",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-hse-kiem-pccc-4q3Lp6P5D2",
-   "title": "NHÂN VIÊN HSE KIÊM PCCC",
-   "company": "CÔNG TY TNHH BAO BÌ SHENG SHING VIỆT NAM",
-   "companyLogo": null,
-   "locations": [
-    "Bà Rịa Vũng Tàu"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "An toàn lao động",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "- Triển khai và giám sát công tác An toàn – Sức khỏe – Môi trường (HSE) tại nhà máy/công trường.\n- Nhận diện các mối nguy, đánh giá rủi ro và đề xuất biện pháp phòng ngừa tai nạn lao động.\n- Theo dõi, kiểm soát việc thực hiện các quy định về an toàn lao động, vệ sinh lao động và môi trường.\n- Phụ trách công tác PCCC & CNCH: kiểm tra hệ thống, thiết bị PCCC, lối thoát hiểm, biển báo và phương tiện chữa cháy.\n- Lập và cập nhật hồ sơ, phương án, nội quy, quy trình liên quan đến PCCC và HSE.\n- Thực hiện các công việc khác theo phân công của cấp trên.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-29T12:43:03.737Z",
-   "fetchedAt": "2026-11-11T19:23:15.480Z",
-   "verifiedAt": "2026-11-11T19:23:15.480Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:29ALjJZpDJ",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/hse-supervisor-machine-safety-29ALjJZpDJ",
@@ -6775,39 +6711,6 @@
    "firstSeenAt": "2026-10-11T00:27:13.506Z",
    "fetchedAt": "2026-11-20T06:09:34.318Z",
    "verifiedAt": "2026-11-20T06:09:34.318Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:JD60wYK7rn",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ehs-engineer-ky-su-an-toan-suc-khoe-moi-truong-JD60wYK7rn",
-   "title": "EHS Engineer/ Kỹ Sư An Toàn- Sức Khoẻ- Môi Trường",
-   "company": "Svp Vietnam Co.,Ltd",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/03/17/2023_03_17______3486b21c78f4f14c3639fbf1cc312952.png",
-   "locations": [
-    "Hải Phòng"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-10",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "Mức độ phù hợp và xếp hạng của bạn so với ứng viên khác như thế nào?",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-11T00:27:13.506Z",
-   "fetchedAt": "2026-11-18T20:08:39.134Z",
-   "verifiedAt": "2026-11-18T20:08:39.134Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -11277,40 +11180,6 @@
    ],
    "relevance": 86,
    "firstSeenAt": "2026-11-21T18:50:34.990Z",
-   "fetchedAt": "2026-11-21T18:50:34.990Z",
-   "verifiedAt": "2026-11-21T18:50:34.990Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:P9YV2bB1ra",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-hse-P9YV2bB1ra",
-   "title": "Chuyên Viên HSE",
-   "company": "Công ty TNHH MTV Sen Vàng Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2024/02/03/2024_02_03______1768968d98f4f5fafac43992ff57a5ae.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "QA-QC/ Thẩm định/ Giám định, Môi trường",
-   "datePosted": "2026-11-21",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "* Công tác PCCC- Xây dựng, hoàn thiện quy định, quy trình PCCC nội bộ.\n- Quản lý, kiểm tra thiết bị, tài sản PCCC và hồ sơ báo cáo cho cơ quan nhà nước.\n- Giám sát vận hành, kiểm tra định kỳ hệ thống và thiết bị PCCC.\n- Phụ trách tập huấn, phối hợp diễn tập PCCC.* Công tác An toàn lao động (ATLĐ – VSLĐ)- Xây dựng kế hoạch, quy trình, quy định ATLĐ hằng năm.\n- Thực hiện báo cáo, đánh giá rủi ro, huấn luyện ATLĐ.\n- Giám sát ATLĐ – VSLĐ, triển khai 5S, điều tra tai nạn lao động.\n- Quản lý thiết bị, công cụ cần kiểm định/đăng kiểm.* Công tác Môi trường- Thực hiện quan trắc, báo cáo môi trường, chất thải, phí môi trường theo quy định.\n- Xây dựng quy định, quy trình kiểm soát môi trường nội bộ.\n- Quản lý hóa chất nguy hiểm, chất thải rắn/nguy hại.\n- Báo cáo định kỳ cho Trưởng phòng và Ban TGĐ.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Thực hiện báo cáo, đánh giá rủi ro, huấn luyện ATLĐ."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "Môi trường"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-11-10T19:28:28.969Z",
    "fetchedAt": "2026-11-21T18:50:34.990Z",
    "verifiedAt": "2026-11-21T18:50:34.990Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
@@ -20305,39 +20174,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:JDajzdbX9G",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ky-su-thiet-ke-moi-truong-co-kinh-nghiem-JDajzdbX9G",
-   "title": "Kỹ Sư Thiết Kế Môi Trường Có Kinh Nghiệm",
-   "company": "Công Ty TNHH Môi Trường Tầm Nhìn Xanh",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/09/06/2023_09_06______3917a57574a8e9ac3a597aee3f0c92d3.png",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "CONTRACTOR",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-25",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "Mô tả công việc- Lập báo giá và bóc tách vật tư, thiết bị.\n- Lập bản vẽ sơ đồ công nghệ, bản vẽ thiết kế nước cấp, nước thải\n- Thực hiện các công việc khác theo sự phân công của trưởng phòng.\n- Có khả năng làm việc nhóm, làm việc độc lập, sẵn sàng chịu được áp lực công việc cao, có trách nhiệm.\n- Trao đổi thêm khi phỏng vấn.\nYêu cầu ứng viên- Thành thạo Word, Excel, PowerPoint, Auto Cad ( bắt buộc ) và các phần mềm chuyên ngành.\n- Kinh nghiệm từ 1 năm trở lên tại vị trí thiết kế môi trường\nQuyền lợi được hưởng- Có cơ hội tiếp cận các công nghệ xử lý nước tiên tiến của tập đoàn.\n- Có cơ hội làm việc trực tiếp với các chuyên gia nước ngoài tại các dự án của tập đoàn trong và ngoài nước.\n- Có cơ hội tham gia khóa đào tạo nghiệp vụ quốc tế tại các chi nhánh của tập đoàn tại nước ngoài.",
-   "requirements": {
-    "degree": [
-     "Yêu cầu ứng viên- Thành thạo Word, Excel, PowerPoint, Auto Cad ( bắt buộc ) và các phần mềm chuyên ngành."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "Môi trường"
-   ],
-   "relevance": 70,
-   "firstSeenAt": "2026-10-25T00:30:48.995Z",
-   "fetchedAt": "2026-11-08T12:40:20.793Z",
-   "verifiedAt": "2026-11-08T12:40:20.793Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:dr8ZGkALD4",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/ky-su-thiet-ke-moi-truong-khong-can-kinh-nghiem-dr8ZGkALD4",
@@ -25684,41 +25520,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:2rgPzJ7XqG",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/bd774-to-truong-hse-2rgPzJ7XqG",
-   "title": "BD774-Tổ trưởng HSE",
-   "company": "Công ty CP Kết nối nhân lực Worklink Việt Nam",
-   "companyLogo": null,
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "QA-QC/ Thẩm định/ Giám định",
-   "datePosted": "2026-11-19",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "• Điều tra nguyên nhân, tìm đối sách các vấn đề về ATLĐ, ATGT\n• Huấn luyện, lập cảnh báo, nhận diện rủi ro, giám sát nhà thầu.\n• Thực hiện tuần tra an toàn định kỳ.\n• Đối ứng thanh tra PCCC.\n• Tổ chức các buổi đào tạo an toàn.\n• Quản lý và theo dõi việc tuân thủ pháp luật về an toàn, môi trường, hóa chất.\n• Khắc phục các vấn đề về an toàn, 5S…\n• Quản lý và cấp phát bảo hộ lao động cho các bộ phận.\n• Các công việc khác theo yêu cầu của quản lý.\nNote: đi hiện trường nhiều, cần UV có kinh nghiệm cứng cả hiện trường và hồ sơ, xưởng sử dụng hóa chất để xử lý nước thải nhiều\nYêu cầu\nCó kinh nghiệm làm việc trong môi trường công ty sản xuất.\nCó từ 1- 2 năm kinh nghiệm tại vị trí tương đương.\nCó kỹ năng giao tiếp tốt, kỹ năng giải quyết vấn đề, khả năng làm việc độc lập và chịu áp lực cao.\nAm hiểu các quy định pháp luật về an toàn, Sức khỏe và Môi trường tại Việt Nam.\nNgoại ngữ: tiếng Anh hoặc tiếng Nhật (giao tiếp tốt)\nTốt nghiệp Đại học, ưu tiên chuyên ngành Bảo hộ lao động/ Kỹ sư môi trường...\nGiới tính: Nam\nQuyền lợi\nTăng lương hàng năm\nDu lịch công ty\nPhụ cấp chức vụ, thâm niên\nHưởng các chế độ bảo hiểm xã hội theo quy định nhà nước\nThỏa thuận: 19- 22 triệu gross\nLương tháng 13",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Đại học, ưu tiên chuyên ngành Bảo hộ lao động/ Kỹ sư môi trường..."
-    ],
-    "certs": [
-     "Huấn luyện, lập cảnh báo, nhận diện rủi ro, giám sát nhà thầu."
-    ]
-   },
-   "tags": [
-    "HSE/EHS"
-   ],
-   "relevance": 68,
-   "firstSeenAt": "2026-11-19T06:25:42.128Z",
-   "fetchedAt": "2026-11-19T06:25:42.128Z",
-   "verifiedAt": "2026-11-19T06:25:42.128Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:2rgPzKX1qG",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/la117-nhan-vien-hse-tieng-anh-giao-tiep-2rgPzKX1qG",
@@ -28243,37 +28044,6 @@
    "firstSeenAt": "2026-11-28T19:43:06.370Z",
    "fetchedAt": "2026-11-28T19:43:06.370Z",
    "verifiedAt": "2026-11-28T19:43:06.370Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:4qQ4oj4orX",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-quan-he-lao-dong-ehs-4qQ4oj4orX",
-   "title": "Nhân Viên Quan Hệ Lao Động EHS",
-   "company": "WNC - Công Ty TNHH NEWEB Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2024/03/04/2024_03_04______4ed2672129aa23ab3d0c0a9cdf5287ca.jpg",
-   "locations": [
-    "Hà Nam"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Quan hệ đối ngoại, Nhân sự",
-   "datePosted": "2026-11-21",
-   "validThrough": "2026-11-27T23:59:59+07:00",
-   "description": "- Lên kế hoạch tổ chức hội nghị người lao động- Khảo sát sự hài lòng của CBNV- Thực hiện khen thưởng, ký luật- Lên kế hoạch tổ chức các hoạt động gắn kết người lao động: du lịch, ngày hội gia đình, tất niên,…",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-11-09T13:00:31.518Z",
-   "fetchedAt": "2026-11-23T06:17:49.972Z",
-   "verifiedAt": "2026-11-23T06:17:49.972Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
