@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:20:29.205Z",
+ "generatedAt": "2026-12-13T04:00:04.319Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -8937,38 +8937,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:PDbozlPL9R",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-quan-ly-an-toan-moi-truong-PDbozlPL9R",
-   "title": "Nhân Viên Quản Lý An Toàn Môi Trường",
-   "company": "CÔNG TY CỔ PHẦN CHĂN NUÔI CP VIỆT NAM",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2019/09/18/2019_09_18______8e818b62dcbbbd07369f328c0706b198.gif",
-   "locations": [
-    "Đồng Nai"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-29",
-   "validThrough": "2026-11-28T23:59:59+07:00",
-   "description": "Cập nhật luật và các quy định pháp luật liên quan, đánh giá việc tuân thủ của nhà máy.\nChuẩn bị các loại hồ sơ, tài liệu cần thiết khi đánh giá.\nKiểm tra và thực hiện hệ thống SHE&EN của nhà máy: PCCC, an toàn vệ sinh lao động, đánh giá rủi ro, bảo hộ lao động, quan trắc môi trường làm việc, đo kiểm môi trường, quản lý chất thải, khí thải, nước thải.\nTheo dõi, quản lý và đưa ra phương án khắc phục các vấn đề nguồn thải, chất thải nguy hại, chất thải rắn công nghiệp theo đúng tiêu chuẩn nhà nước quy định.\nTổ chức các buổi đào tạo kiến thức cho công nhân viên nhà máy về an toàn vệ sinh lao động theo luật nhà nước và sự cố khẩn cấp, rủi ro về an toàn vệ sinh lao động, bệnh nghề nghiệp, khía cạnh môi trường và hoạt động bảo vệ môi trường.\nTổng kết kết quả thực hiện hàng tháng và các dữ liệu môi trường có liên quan.\nGiám sát, ghi nhận, lập kế hoạch đánh giá các chỉ tiêu môi trường định kỳ.\nĐánh giá rủi ro, đưa ra biện pháp kiểm soát, kế hoạch cấp phát PPE.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-29T12:43:03.737Z",
-   "fetchedAt": "2026-10-29T12:43:03.737Z",
-   "verifiedAt": "2026-10-29T12:43:03.737Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:3q2732QJDM",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-hse-nha-may-3q2732QJDM",
@@ -11507,38 +11475,6 @@
    "firstSeenAt": "2026-10-25T00:30:48.995Z",
    "fetchedAt": "2026-11-16T21:46:48.841Z",
    "verifiedAt": "2026-11-16T21:46:48.841Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:v91BP1V4rW",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-hse-v91BP1V4rW",
-   "title": "Nhân viên HSE",
-   "company": "Dovitec - Công Ty Cổ Phần Đồng Tiến",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2025/02/20/2025_02_20______881cc5d430416443aef1ef351adb5b79.png",
-   "locations": [
-    "Đồng Nai"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "An toàn lao động",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-11-28T23:59:59+07:00",
-   "description": "Tổ chức hoặc hỗ trợ đào tạo truyền thông nâng cao nhận thức về HSE\nTriển khai và giám sát công tác HSE tại nhà máy theo quy định pháp luật và công ty\nKiểm tra hiện trường nhận diện rủi ro và đề xuất biện pháp phòng ngừa tai nại sự cố\nTham gia điều tra sự cố, giám sát HSE của nhà thầu và hỗ trợ công tác ứng phó khẩn cấp\nQuản lý hồ sơ, báo cáo HSE theo dõi công tác ATVSLĐ, PCCC",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-10-29T12:43:03.737Z",
-   "fetchedAt": "2026-11-18T20:08:39.134Z",
-   "verifiedAt": "2026-11-18T20:08:39.134Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -18460,39 +18396,6 @@
    "firstSeenAt": "2026-11-19T06:25:42.128Z",
    "fetchedAt": "2026-11-19T06:25:42.128Z",
    "verifiedAt": "2026-11-19T06:25:42.128Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:BqP4ownQqz",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-lao-dong-BqP4ownQqz",
-   "title": "Nhân Viên An Toàn Lao Động",
-   "company": "Công Ty Cổ Phần Hương Liệu Việt Hương",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/24/2023_02_24______136603b323365da231680120c1ef794f.jpg",
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-11-28T23:59:59+07:00",
-   "description": "Mô tả công việc\n- Quản lý hồ sơ, thực hiện đánh giá nội bộ hàng năm, thực hiện các hành động khắc phục khi phát hiện các nội dung không phù hợp tiêu chuẩn. Thực hiện báo cáo về ATLĐ, Môi trường, PCCC.\n- Quản lý an toàn máy móc, an toàn cháy nổ trong công ty, kiểm tra việc sử dụng bảo hộ lao động, an toàn trong công việc của CBNV và nhà thầu, ngăn chặn các nguy cơ mất an toàn trong lao động.\n- Xây dựng kế hoạch An toàn vệ sinh lao động hàng năm, Quy định về ATLĐ\n- Lập kế hoạch và kiểm tra trang thiết bị bảo hộ lao động.\n- Chịu trách nhiệm đào tạo cho tất cả các nhân viên về an toàn, môi trường, an toàn cháy nổ.\n- Theo dõi phát sinh chất thải , Quản lý kho chất thải nguy hại, rác sinh hoạt\n- Thực hiện và giám sát các chương trình ATVSLĐ, Môi trường, PCCC của công ty để đảm bảo tất cả các nhân viên tuân thủ quy định của ATVSLĐ, Môi trường, PCCC\nYêu cầu ứng viên\n- Tốt nghiệp đại học chuyên ngành Môi trường, Bảo hộ lao động….\n- Có kinh nghiệm trong nhà máy sản xuất thực phẩm, hóa chất từ 02 năm trở lên tại vị trí Nhân viên an toàn lao động\nQuyền lợi được hưởng\n- Tố chức tiệc vào 8/3, 20/10, tất niên...\n- Qùa sinh nhật, tết trung thu, tết nguyên đán,...\n- Thưởng lễ: 1/1, 30/4, 2/9,...\n- Lương thỏa thuận theo năng lực ứng viên\n- Các chế độ khác theo Luật lao động.\n- Thưởng tháng lương 13, và thưởng thâm niên 14, 14.5\n- Tham gia BHXH, BHYT, BHTN đầy đủ\n- Tiền đồng phục\n- Phép năm 12 ngày/năm và theo thâm niên",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp đại học chuyên ngành Môi trường, Bảo hộ lao động…."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 76,
-   "firstSeenAt": "2026-10-25T00:30:48.995Z",
-   "fetchedAt": "2026-11-19T20:07:37.438Z",
-   "verifiedAt": "2026-11-19T20:07:37.438Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -25473,41 +25376,6 @@
     ],
     "certs": [
      "Có chứng chỉ An toàn lao động nhóm 2."
-    ]
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 68,
-   "firstSeenAt": "2026-10-25T00:30:48.995Z",
-   "fetchedAt": "2026-11-19T20:07:37.438Z",
-   "verifiedAt": "2026-11-19T20:07:37.438Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:P9YVoWYlra",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-an-toan-lao-dong-P9YVoWYlra",
-   "title": "Chuyên Viên An Toàn Lao Động",
-   "company": "Công Ty TNHH Taisun Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______87fa8173c5398980d7a9f18687ffc676.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-11-28T23:59:59+07:00",
-   "description": "Quyền lợi được hưởng\nThống kê, báo cáo công tác an toàn, vệ sinh lao động định kỳ theo qui định của pháp luật hiện hành.\nXây dựng nội quy, quy trình, biện pháp bảo đảm an toàn lao động, vệ sinh lao động, môi trường lao động, phòng chống cháy nổ của Công ty.\nĐánh giá rủi ro, nhận diện các mối nguy hiểm, điều kiện không an toàn, các công việc không an toàn và đề xuất biện pháp khắc phục – phòng ngừa.\nLập biên bản tự kiểm tra ATVSLĐ theo qui định.\nQuản lý và theo dõi việc khai báo, kiểm định máy, thiết bị, vật tư, chất có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động.\nTổ chức và thực hiện điều tra tai nạn lao động, sự cố kỹ thuật gây mất an toàn, vệ sinh lao động và cập nhật hồ sơ theo quy định của pháp luật.\nGiám sát, kiểm soát yếu tố nguy hiểm, yếu tố có hại. Theo dõi và đề xuất việc đo kiểm hệ thống chống sét, môi trường lao động, bơm bình chữa cháy đúng hạn định.\nPhổ biến nội quy, quy định của Công ty về an toàn, vệ sinh lao động cho CNV mới, nhà thầu, khách tham quan... và giám sát sự tuân thủ.\nGiám sát/ kiểm tra sự tuân thủ các nội quy, quy định của Công nhân viên Công ty về ATLĐ, 5S và phòng cháy chữa cháy (PCCC). Lập biên bản và đề xuất xử lý kỷ luật các trường hợp vi phạm.\nLập và gửi hồ sơ yêu cầu bồi thường tai nạn lao động cho công ty bảo hiểm khi có phát sinh tai nạn lao động.\nThường xuyên đôn đốc kiểm tra các phương tiện PCCC để đảm bảo luôn trong tình trạng sẵn sàng hoạt động.\nTổ chức hoạt động thông tin, tuyên truyền, huấn luyện về an toàn, vệ sinh lao động; sơ cứu, cấp cứu, phòng, chống bệnh nghề nghiệp cho CNV Công ty. Lập và cập nhật hồ sơ theo dõi công tác huấn luyện sơ cấp cứu, huấn luyện an toàn vệ sinh lao động, vệ sinh môi trường lao động theo qui định hiện hành.\nYêu cầu ứng viên\nChịu được áp lực cao trong công việc, có tinh thần làm việc nhóm tốt.\nCó ít nhất 2 năm kinh nghiệm vị trí tương đương.\nLàm việc chi tiết, cẩn thận, kỹ năng giao tiếp tốt.\nTiếng anh giao tiếp.\nSử dụng thành thạo vi tính văn phòng.\nTốt nghiệp Cao đẳng trở lên các ngành có liên quan đến bảo hộ lao động/ môi trường/ cơ khí/ điện.\nMô tả công việc\nThưởng lương tháng 13;\nHưởng tiền phúc lợi khi kết hôn, ma chay (1.000.000VNĐ- 3.000.000VNĐ);\nTổ chức du lịch hoặc phát tiền phúc lợi hằng năm;\nTặng phẩm hằng tháng cho Con của CBCNV (1 tháng tuổi đến 24 tháng tuổi) và CBCNV.\nThưởng thành tích cá nhân và bộ phận theo quí;\nTổ chức và phát quà cho CBCNV có sinh nhật trong quí;\nĐóng Bảo hiểm trên tổng tiền Lương, tham gia bảo hiểm 24/24;\nThưởng trung thu, thưởng 1/5;",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Cao đẳng trở lên các ngành có liên quan đến bảo hộ lao động/ môi trường/ cơ khí/ điện."
-    ],
-    "certs": [
-     "Tổ chức hoạt động thông tin, tuyên truyền, huấn luyện về an toàn, vệ sinh lao động; sơ cứu, cấp cứu, phòng, chống bệnh nghề nghiệp cho CNV Công ty. Lập và cập nhật hồ sơ theo dõi công tác huấn luyện sơ cấp cứu, huấn luyện an toàn vệ sinh lao động, vệ sinh môi trường lao động theo qui định hiện hành."
     ]
    },
    "tags": [
