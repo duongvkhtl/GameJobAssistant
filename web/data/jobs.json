@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:39:28.026Z",
+ "generatedAt": "2026-12-16T20:51:14.706Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -7338,40 +7338,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:vrzBG8zdr0",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/giam-sat-an-toan-lao-dong-hse-vrzBG8zdr0",
-   "title": "Giám Sát An Toàn Lao Động (HSE)",
-   "company": "CÔNG TY CỔ PHẦN CƠ ĐIỆN LẠNH SEAREE",
-   "companyLogo": null,
-   "locations": [
-    "Đà Nẵng"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-02T23:59:59+07:00",
-   "description": "Lập quy trình, quy định về an toàn lao động, vệ sinh lao động, phòng cháy chữa cháy, phòng chống tai nạn.\nLàm báo cáo và công văn nhắc nhở các nhà thầu phụ, đội thi công thực hiện Nội quy công trường, an toàn lao động và vệ sinh môi trường.\nLập phương án và thực hiện xử lý vật tư thiết bị an toàn thu hồi hoặc không phù hợp.\nPhối hợp quyết những công việc liên quan tới các cơ quan chức năng tại công trường (chính quyền sở tại, thanh tra giao thông, xây dựng, cấp thoát nước).\nTổ chức thẩm định và nghiệm thu các điều kiện an toàn, phòng cháy chữa cháy, các thiết bị yêu cầu nghiêm ngặt về an toàn, bảo hộ lao động.\nKết hợp với công ty bảo vệ để đảm bảo an ninh, an toàn cho công trường, hướng dẫn bảo vệ xử lý những tình huống gây mất an toàn, an ninh trên công trường.\nLập các biển báo, căng dây các khu vực nguy hiểm đề phòng xảy ra tai nạn, che chắn tại các vị trí nguy hiểm.\nLập kế hoạch, thực hiện huấn luyện, đào tạo, phổ biến an toàn lao động định kỳ cho cán bộ công nhân viên trong toàn công trường.\nPhụ trách các vấn đề liên quan đến an toàn, bảo hộ lao động, phòng cháy chữa cháy và môi trường. Thực hiện nhiệm vụ và báo cáo trực tiếp PM.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Lập kế hoạch, thực hiện huấn luyện, đào tạo, phổ biến an toàn lao động định kỳ cho cán bộ công nhân viên trong toàn công trường."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-10-28T12:43:56.648Z",
-   "verifiedAt": "2026-10-28T12:43:56.648Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:0q77eOm8q8",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/thuc-tap-sinh-an-toan-lao-dong-hse-0q77eOm8q8",
@@ -8655,43 +8621,6 @@
    "firstSeenAt": "2026-10-10T15:14:50.541Z",
    "fetchedAt": "2026-11-16T21:46:48.841Z",
    "verifiedAt": "2026-11-16T21:46:48.841Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:3q2732QJDM",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-hse-nha-may-3q2732QJDM",
-   "title": "Chuyên Viên HSE Nhà Máy",
-   "company": "Công ty cổ phần nông nghiệp BAF Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2018/08/31/2018_08_31______c4af9a1e3f0850add45006c65cff9d09.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "An toàn lao động",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-12-02T23:59:59+07:00",
-   "description": "Yêu cầu ứng viên\nĐề xuất và hỗ trợ Trưởng phòng xây dựng kế hoạch an toàn vệ sinh lao động, môi trường và phòng cháy chữa cháy hàng năm của nhà máy.\nThống kê, phân tích, điều tra , báo cáo sự cố, tai nạn lao động & tình huống sự cố ...\nLập báo cáo liên quan HSE nộp đến cơ quan chức năng định kì theo quy định pháp luật, thực hiện kiểm kê khí nhà kính theo hướng dẫn.\nCập nhật, phân tích và đánh giá tuân thủ pháp luật An toàn, an ninh, môi trường, phòng cháy chữa cháy.\nTổ chức diễn tập PCCC & CNCH, ứng phó sự cố, sơ cấp cứu, tai nạn lao động, an ninh tại Nhà máy.\nPhân tích nhu cầu và tổ chức huấn luyện, hướng dẫn An toàn, an ninh, môi trường, phòng cháy chữa cháy cho người lao động, nhân viên mới, nhà thầu, khách hàng, khách tham quan, nhà cung cấp ...\nLập kế hoạch và thực hiện công tác giám sát, duy trì kiểm tra môi trường, 5S, an toàn, phòng cháy chữa cháy định kì hằng tháng.\nXây dựng và duy trì hệ thống quản lý chất lượng, tiêu chuẩn Global Gap, an toàn, an ninh, môi trường, phòng cháy chữa cháy.\nGiám sát sự tuân thủ các quy định/quy trình An toàn, 5S, an ninh, môi trường, phòng cháy chữa cháy của các phòng ban, nhà thầu,...\nQuyền lợi được hưởng\nKỹ năng giao tiếp, đàm phán, thương lượng.\nKỹ năng làm việc độc lập.\nKỹ năng văn phòng (microsoft office).\nTốt nghiệp cao đẳng trở lên ngành Môi trường, An toàn lao động.\nCó kinh nghiệm làm công tác HSE từ 1 đến 3 năm trở lên. Có thể đi công tác khi cần\nKỹ năng tổng hợp, báo cáo.\nCó hiểu biết về pháp luật an toàn vệ sinh lao động, môi trường và phòng cháy chữa cháy.\nCó kinh nghiệm áp dụng hệ thống ISO 14001, 45001, 9001, Global Gap và kiểm kê khí nhà kính.\nMô tả công việc\nDu lịch: Tổ chức du lịch, team building hằng năm hoặc theo quý.\nChế độ bảo hiểm: Tham gia đầy đủ BHXH, BHYT, BHTN theo quy định nhà nước; có thể kèm thêm bảo hiểm sức khỏe cao cấp tùy theo vị trí.\nLaptop: Được cấp phát laptop phục vụ công việc.\nChế độ thưởng: Thưởng theo hiệu quả công việc, thưởng lễ Tết, thưởng dự án hoặc thưởng đột xuất.\nTăng lương: Xét tăng lương định kỳ hàng năm hoặc theo hiệu suất công việc.\nĐào tạo: Tham gia các khóa đào tạo chuyên môn, kỹ năng mềm, hỗ trợ học phí nâng cao trình độ.\nNghỉ phép năm: 12 ngày phép/năm theo luật lao động, cộng thêm ngày nghỉ theo thâm niên hoặc chính sách riêng của công ty.\nChăm sóc sức khỏe: Khám sức khỏe định kỳ hằng năm; hỗ trợ chi phí y tế hoặc gói bảo hiểm sức khỏe riêng.\nPhụ cấp cơm 30.000vnđ/ ngày công thực tế đi làm",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp cao đẳng trở lên ngành Môi trường, An toàn lao động."
-    ],
-    "certs": [
-     "Phân tích nhu cầu và tổ chức huấn luyện, hướng dẫn An toàn, an ninh, môi trường, phòng cháy chữa cháy cho người lao động, nhân viên mới, nhà thầu, khách hàng, khách tham quan, nhà cung cấp ...",
-     "Có kinh nghiệm áp dụng hệ thống ISO 14001, 45001, 9001, Global Gap và kiểm kê khí nhà kính."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-10-24T00:38:09.126Z",
-   "fetchedAt": "2026-11-12T06:15:08.460Z",
-   "verifiedAt": "2026-11-12T06:15:08.460Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -12513,41 +12442,6 @@
    "firstSeenAt": "2026-10-28T12:43:56.648Z",
    "fetchedAt": "2026-11-07T12:42:39.816Z",
    "verifiedAt": "2026-11-07T12:42:39.816Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:2rgPza7dqG",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-hse-trang-trai-chan-nuoi-o-noi-tru-2rgPza7dqG",
-   "title": "Chuyên Viên HSE Trang Trại Chăn Nuôi [Ở NỘI TRÚ]",
-   "company": "Công ty cổ phần nông nghiệp BAF Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2018/08/31/2018_08_31______c4af9a1e3f0850add45006c65cff9d09.jpg",
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Nông - Lâm - Ngư nghiệp",
-   "datePosted": "2026-10-25",
-   "validThrough": "2026-12-02T23:59:59+07:00",
-   "description": "Mô tả công việc- Xây dựng hệ thống quản lý an toàn lao động và môi trường tại trang trại, bảo đảm môi trường làm việc an toàn và lành mạnh.\n- Tổ chức đào tạo về an toàn lao động và môi trường cho nhân viên mới và đào tạo chuyên đề cho nhân viên tại cơ sở.\n- Hướng dẫn, kiểm tra, rà soát và phòng ngừa rủi ro tại các trang trại được phân công phụ trách. Thực hiện kiểm tra mỗi quý một lần hoặc theo yêu cầu thực tế.\n- Đánh giá việc tuân thủ các quy định về an toàn lao động và môi trường. Đề xuất biện pháp khắc phục các vấn đề phát hiện trong quá trình kiểm tra.\n- Thực hiện các nhiệm vụ liên quan theo sự phân công của Ban lãnh đạo và Trưởng bộ phận.\nYêu cầu ứng viên\n- Có kinh nghiệm áp dụng hệ thống ISO 14001, 45001, 9001, Global Gap và kiểm kê khí nhà kính.\n- Kỹ năng tổng hợp, báo cáo.\n- Nam, Tốt nghiệp cao đẳng trở lên ngành Môi trường, An toàn lao động.\n- Kỹ năng giao tiếp, đàm phán, thương lượng.\n- Kỹ năng làm việc độc lập.\n- Có kinh nghiệm làm công tác HSE từ 6 tháng trở lên. Có khả năng ở nội trú trong trại, 1- 2 tháng về phép một lần ( 4- 8 ngày).\n- Kỹ năng văn phòng (microsoft office).\n- Có hiểu biết về pháp luật an toàn vệ sinh lao động, môi trường và phòng cháy chữa cháy.\nQuyền lợi được hưởng- Được tham gia các chương trình đào tạo offline, online để phát triển kỹ năng chuyên môn.\n- Được đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp theo quy định của pháp luật.\n- Được tham gia các hoạt động tập thể, teambuilding, du lịch, văn hóa, văn nghệ, thể thao và các chương trình khác do Công ty tổ chức.\n- Phụ cấp 1.050.000đ/tháng\n- Mức lương cạnh tranh, phù hợp với năng lực và kinh nghiệm.\n- Môi trường làm việc chuyên nghiệp, năng động và thân thiện.\n- Thưởng các ngày lễ, tết, lương tháng 13 và các chế độ phúc lợi khác theo quy định Công ty.",
-   "requirements": {
-    "degree": [
-     "Nam, Tốt nghiệp cao đẳng trở lên ngành Môi trường, An toàn lao động."
-    ],
-    "certs": [
-     "Có kinh nghiệm áp dụng hệ thống ISO 14001, 45001, 9001, Global Gap và kiểm kê khí nhà kính."
-    ]
-   },
-   "tags": [
-    "HSE/EHS"
-   ],
-   "relevance": 84,
-   "firstSeenAt": "2026-10-25T00:30:48.995Z",
-   "fetchedAt": "2026-10-31T00:48:39.623Z",
-   "verifiedAt": "2026-10-31T00:48:39.623Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -28332,37 +28226,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:29Ggo0PA9E",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-kinh-doanh-moi-truong-29Ggo0PA9E",
-   "title": "Chuyên Viên Kinh Doanh Môi Trường",
-   "company": "Công ty TNHH Đầu Tư Xây Dựng và Công Nghệ Môi Trường Dương Nhật",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______0916f3df8061f947c780aa4a3cf01539.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Nhân viên kinh doanh",
-   "datePosted": "2026-10-11",
-   "validThrough": "2026-12-02T23:59:59+07:00",
-   "description": "- Tiếp cận, duy trì và phát triển các mối quan hệ với các Khách hàng tiềm năng (Chủ đầu tư, các đơn vị Tư vấn, Các cơ quan ban ngành…).\n- Theo dõi, nắm bắt diễn biến trong quá trình thực hiện dự án để gia tăng cơ hội trúng thầu.\n- Thu thập thông tin, tìm kiếm Khách hàng dự án là các Doanh nghiệp, Nhà máy có nhu cầu đầu tư xây dựng các công trình xử lý môi trường.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Môi trường"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-10-18T12:29:15.804Z",
-   "fetchedAt": "2026-11-06T12:53:57.676Z",
-   "verifiedAt": "2026-11-06T12:53:57.676Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:y9BwYoOerA",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-kinh-doanh-moi-truong-y9BwYoOerA",
@@ -28665,42 +28528,6 @@
    "firstSeenAt": "2026-10-25T12:27:01.443Z",
    "fetchedAt": "2026-10-25T12:27:01.443Z",
    "verifiedAt": "2026-10-25T12:27:01.443Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:j9KQo2xnqA",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/quan-ly-an-toan-lao-dong-j9KQo2xnqA",
-   "title": "Quản Lý An Toàn Lao Động",
-   "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
-   "companyLogo": null,
-   "locations": [
-    "Hà Nội"
-   ],
-   "salary": {
-    "min": 20000000,
-    "max": 50000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "salaryText": "20 - 50 triệu",
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-10-12",
-   "validThrough": "2026-12-02T23:59:59+07:00",
-   "description": "Mức độ phù hợp và xếp hạng của bạn so với ứng viên khác như thế nào?",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-10-18T00:31:22.681Z",
-   "fetchedAt": "2026-10-24T12:27:23.590Z",
-   "verifiedAt": "2026-10-24T12:27:23.590Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
