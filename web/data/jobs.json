@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T05:51:23.210Z",
+ "generatedAt": "2026-12-22T18:52:38.161Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -7306,47 +7306,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:v90o6knoDk",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-moi-truong-suc-khoe-hse-v90o6knoDk",
-   "title": "Nhân Viên An Toàn Môi Trường Sức Khỏe (HSE)",
-   "company": "CÔNG TY TNHH SUNTONE INDUSTRY VIỆT NAM",
-   "companyLogo": null,
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": {
-    "min": 12000000,
-    "max": 15000000,
-    "currency": "VND",
-    "unit": "MONTH"
-   },
-   "salaryText": "12 - 15 triệu",
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-08T23:59:59+07:00",
-   "description": "Tiến hành đánh giá rủi ro, nhận diện mối nguy và đưa ra các biện pháp kiểm soát, phòng ngừa tai nạn lao động, bệnh nghề nghiệp và các sự cố môi trường.\nTổ chức các buổi huấn luyện, đào tạo về HSE cho cán bộ, công nhân viên mới và định kỳ, nâng cao nhận thức về an toàn lao động và bảo vệ môi trường.\nCập nhật các quy định, luật pháp mới về HSE và đề xuất điều chỉnh các quy trình nội bộ cho phù hợp.\nĐảm bảo hệ thống thiết bị an toàn, phòng cháy chữa cháy hoạt động tốt và được bảo trì định kỳ.\nPhối hợp với các phòng ban liên quan để duy trì và cải tiến hệ thống quản lý HSE (ví dụ: ISO 45001, ISO 14001).\nXây dựng, triển khai và giám sát việc thực hiện các quy trình, quy định, kế hoạch về An toàn- Sức khỏe- Môi trường (HSE) phù hợp với luật pháp Việt Nam và tiêu chuẩn của công ty.\nThường xuyên kiểm tra, giám sát tình hình tuân thủ các quy định HSE tại các khu vực làm việc, nhà xưởng, kho bãi.\nThực hiện điều tra, phân tích nguyên nhân các sự cố, tai nạn lao động, bệnh nghề nghiệp (nếu có) và đề xuất biện pháp khắc phục, phòng ngừa tái diễn.\nLập báo cáo định kỳ và đột xuất về tình hình HSE, các sự cố và giải pháp đã thực hiện cho Ban Giám đốc và các cơ quan chức năng.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Tổ chức các buổi huấn luyện, đào tạo về HSE cho cán bộ, công nhân viên mới và định kỳ, nâng cao nhận thức về an toàn lao động và bảo vệ môi trường.",
-     "Phối hợp với các phòng ban liên quan để duy trì và cải tiến hệ thống quản lý HSE (ví dụ: ISO 45001, ISO 14001)."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-10-20T12:36:28.050Z",
-   "verifiedAt": "2026-10-20T12:36:28.050Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:KqLaOxdYD1",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/hse-officer-nhan-vien-an-toan-khong-yeu-cau-kinh-nghiem-KqLaOxdYD1",
@@ -11685,37 +11644,6 @@
    "firstSeenAt": "2026-11-21T06:01:28.324Z",
    "fetchedAt": "2026-11-24T08:54:20.651Z",
    "verifiedAt": "2026-11-24T08:54:20.651Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:LDlWzzA6q6",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-xu-ly-nuoc-thai-di-linh-lam-dong-LDlWzzA6q6",
-   "title": "NHÂN VIÊN XỬ LÝ NƯỚC THẢI - DI LINH, LÂM ĐỒNG",
-   "company": "công ty tnhh công nghệ sinh học sài gòn xanh",
-   "companyLogo": "https://cdn.jobshay.com/123job/uploads/2023/02/07/2023_02_07______768916d755567a920e91eddebe8040de.png",
-   "locations": [
-    "Lâm Đồng"
-   ],
-   "salary": null,
-   "salaryText": "Đang cập nhật",
-   "expMonths": 12,
-   "employmentType": "FULL_TIME",
-   "industry": "Kỹ thuật",
-   "datePosted": "2026-10-14",
-   "validThrough": "2026-12-08T23:59:59+07:00",
-   "description": "1 Chịu trách nhiệm giám sát và xử lý toàn bộ các vấn đề môi trường về nước thải, nước mưa, nước sinh hoạt\n- Kiểm tra giám sát – thu gom – xử lý nước thải, nước mưa phát sinh hàng ngày tại nhà máy, đảm bảo thực hiện đúng việc phát sinh và lưu chứa – xử lý nước thải.\n- Ngăn chặn, tố giác đến các bộ phận có liên quan các hành vi gây ảnh hưởng đến môi trường nước tại nhà máy, làm ảnh hưởng tới Môi trường nhà máy.\n- Kiểm tra giám sát – vệ sinh các hệ thống xử lý nước cấp sinh hoạt, sản xuất của nhà máy.\n- Tham mưu các biện pháp quản lý- nâng cấp- cải tiến hạ tầng- công nghệ- trang thiết bị đảm bảo công tác xử lý nước tại nhà máy phù hợp với hiện trạng và định hướng trong tương lai\n2 Tiến hành ghi chép nhật ký vận hành xử lý nước thải, sổ theo dõi lưu lượng xả thải, lưu lượng khai thác nước ngầm hàng ngày.\n- Thống kê lưu lượng khai thác nước ngầm hàng ngày .\n- Cung cấp số liệu kê khai đóng phí tài nguyên (phí khai thác nước ngầm), phí bảo vệ môi trường (phí xả thải) theo đúng quy định.\n- Thống kê ghi chép nhật ký vận hành xử lý nước thải hàng ngày, sổ theo dõi lưu lượng xả thải hàng ngày.\n3 Triển khai công việc cho đội ngủ nhân sự vận hành nắm và thực hiện.\n- Tổ chức thu gom xử lý toàn bộ lượng nước thải phát sinh trong nhà máy.\n- Giám sát và quản lý hệ thống tuyến cống thu gom nước mưa, nước thải trong nhà máy, đảm bảo luôn thu gom và hoạt động tốt.\n4 Hướng dẫn giải quyết sự cố phát sinh trong ca vận hành.\n- Tìm hiểu nguyên nhân, đưa ra hướng giải quyết nhanh và hiệu quả. Hướng dẫn và hỗ trợ công nhân thực hiện\n5 Đảm bảo công nghệ luôn hoạt động hiệu quả, kết quả phân tích hàng tháng luôn đạt so với quy chuẩn yêu cầu.\n- Đảm bảo kết quả xử lý nước thải luôn đạt chuẩn theo quy định yêu cầu.\n6 Giám sát các ca vận hành về chất lượng và an toàn lao động.\n- Thường xuyên theo dõi chất lượng nước thải, đánh giá mức độ ô nhiễm.\n- Nhắc nhở CBCNV thực hiện đúng ATLĐ.\n7 Thực hiện đăng ký ca trực cho CBCNV\n- Sắp xếp lịch trực trong tháng, đăng ký ca trực cho CBCNV trên hệ thống của Công ty.\n8 Phối hợp- hướng dẫn theo chỉ đạo để giải quyết các sự cố liên quan.\n- Phối hợp với các cá nhân có liên quan để hoàn thành các đợt quan trắc định kỳ, quan trắc của các sở ban ngành các mẫu có liên quan đạt hiệu quả tốt.\n- Phối hợp với các Bộ phận có liên quan giải quyết các sự cố liên quan đến công tác thu gom – xử lý nước thải, nước mưa nhiễm bẩn.\n9 Thực hiện các công việc khác do quản lý trực tiếp giao.\n- Ngoài những công việc hàng ngày thì sẽ thực hiện các công việc khác được do Quản lý Nhà máy giao.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 84,
-   "firstSeenAt": "2026-10-19T00:28:43.769Z",
-   "fetchedAt": "2026-10-22T00:33:42.217Z",
-   "verifiedAt": "2026-10-22T00:33:42.217Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -27478,37 +27406,6 @@
    "firstSeenAt": "2026-10-25T12:27:01.443Z",
    "fetchedAt": "2026-10-25T12:27:01.443Z",
    "verifiedAt": "2026-10-25T12:27:01.443Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:mrEQoOm0ra",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ky-su-xay-dung-giam-sat-hien-truong-qs-qc-shop-drawing-trac-dac-an-toan-lao-dong-mrEQoOm0ra",
-   "title": "Kỹ Sư Xây Dựng (Giám Sát Hiện Trường, QS, QC, Shop-drawing, Trắc Đạc, An Toàn Lao Động, ...)",
-   "company": "công ty cổ phần vinaconex 25",
-   "companyLogo": "https://cdn.jobshay.com/123job/uploads/2023/02/07/2023_02_07______a9729510e8c5b5661ae7189006a5d5e3.png",
-   "locations": [
-    "Hải Phòng"
-   ],
-   "salary": null,
-   "salaryText": "Đang cập nhật",
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Xây dựng",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-08T23:59:59+07:00",
-   "description": "Tổ chức, điều phối các nhà thầu phụ, tổ đội thi công Xây dựng và hạ tầng kỹ thuật.\nChi tiết công việc sẽ được thảo luận khi phỏng vấn.\nTriển khai thiết kế, shop drawing, bóc tách khối lượng, hoàn thiện hồ sơ hoàn công, quản lý dự án, quản lý chất lượng, kỹ thuật, lập biện pháp thi công, và trực tiếp hoàn thiện các hồ sơ thanh quyết toán của nhà thầu với CĐT.\nQuản lý thi công, tổ chức triển khai giám sát thi công xây dựng tại dự án.\nThực hiện làm việc, phối kết hợp với đơn vị TVGS, Ban QLDA trong việc triển khai thi công xây dựng.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-10-18T00:31:22.681Z",
-   "fetchedAt": "2026-10-21T00:31:55.965Z",
-   "verifiedAt": "2026-10-21T00:31:55.965Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   }
  ]
