@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T04:44:20.148Z",
+ "generatedAt": "2026-12-27T17:51:08.660Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -6603,40 +6603,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:LqkEz5YM93",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ky-su-an-toan-lao-dong-hse-LqkEz5YM93",
-   "title": "Kỹ Sư An Toàn Lao Động (HSE)",
-   "company": "Công Ty TNHH Tư Vấn Thiết Kế Xây Dựng Điện Thành Đạt",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______7f84e8bf7cd004db3e1d7f507e72ff79.png",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Kiểm soát kỹ thuật, công nhân đủ điều kiện về ATLĐ trên công trường.\nKiểm tra và giải quyết sự cố công trường.\nHuấn luyện an toàn lao động cho công nhân, cán bộ công trường.\nMột số công việc được giao khác sẽ trao đổi trực tiếp trong buổi phỏng vấn.\nKiểm soát trang thiết bị đủ điều kiện đưa vào thi công.\nBáo cáo về tình hình thực hiện An toàn lao động tại công trình.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Huấn luyện an toàn lao động cho công nhân, cán bộ công trường."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-11-16T05:19:14.428Z",
-   "verifiedAt": "2026-11-16T05:19:14.428Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:0q77eOm8q8",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/thuc-tap-sinh-an-toan-lao-dong-hse-0q77eOm8q8",
@@ -6744,38 +6710,6 @@
    "firstSeenAt": "2026-10-17T12:29:24.278Z",
    "fetchedAt": "2026-10-24T12:27:23.590Z",
    "verifiedAt": "2026-10-24T12:27:23.590Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:KqLaOxdYD1",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/hse-officer-nhan-vien-an-toan-khong-yeu-cau-kinh-nghiem-KqLaOxdYD1",
-   "title": "HSE Officer (Nhân Viên An Toàn) - Không Yêu Cầu Kinh Nghiệm",
-   "company": "Công Ty TNHH Boustead Projects (Việt Nam)",
-   "companyLogo": "https://cdn1.123job.vn/123job/uploads/2025/12/17/2025_12_17______cc2d7cc77a48d5dfa4c65d93a37b4940.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": "Đang cập nhật",
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Nhân viên kinh doanh",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Thực hiện kiểm tra an toàn hiện trường, theo dõi việc tuân thủ quy định an toàn, PPE và vệ sinh công trường.\nHỗ trợ tổ chức Safety Induction, Toolbox Meeting và quản lý hồ sơ đào tạo an toàn.\nPhối hợp với đội ngũ dự án, nhà thầu và các bên liên quan để đảm bảo tuân thủ yêu cầu an toàn.\nChuẩn bị, quản lý hồ sơ HSE, báo cáo an toàn, checklist, giấy phép làm việc và các tài liệu liên quan.\nHỗ trợ triển khai và giám sát các hoạt động HSE tại công trường theo yêu cầu của công ty và dự án.\nTheo dõi, báo cáo các điều kiện không an toàn, sự cố/near- miss và việc thực hiện biện pháp khắc phục.\nThực hiện các công việc khác theo phân công của EHS Manager/Site Management.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-10-20T12:36:28.050Z",
-   "verifiedAt": "2026-10-20T12:36:28.050Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -6945,40 +6879,6 @@
    "firstSeenAt": "2026-12-05T06:33:54.469Z",
    "fetchedAt": "2026-12-05T06:33:54.469Z",
    "verifiedAt": "2026-12-05T06:33:54.469Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:JD60w3warn",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ehs-executive-JD60w3warn",
-   "title": "EHS Executive",
-   "company": "Công ty TNHH UPL Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2024/02/17/2024_02_17______97a9bd81c6bb560aed66580cdc237ca5.png",
-   "locations": [
-    "Đồng Nai"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Thư ký - Trợ lý, Môi trường",
-   "datePosted": "2026-11-20",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Compliance & Regulations\nMaintain all required permits, licenses, and documentation.\nMonitor and ensure adherence to local, national, and international EHS laws and regulations.\nRisk Assessment & Safety Programs\nDevelop and implement safety programs, emergency response plans, and environmental initiatives.\nConduct hazard identification and risk assessments regularly.\nTraining & Awareness\nOrganize EHS training sessions for employees and contractors.\nPromote a culture of safety and environmental responsibility.\nIncident Management\nInvestigate accidents, near misses, and environmental incidents.\nPrepare reports and recommend corrective actions.\nAudits & Inspections\nPerform regular workplace inspections and audits.\nEnsure corrective actions are implemented promptly.\nSustainability & Environmental Management\nMonitor waste management, emissions, and resource usage.\nDrive initiatives to reduce environmental footprint.\nQualifications & Skills:\nBachelor’s degree in environmental science, Occupational Health & Safety, Chemistry, Engineering, or related field.\nAbility to lead safety programs and influence organizational culture.\nKnowledge of EHS regulations and standards (ISO 14001, ISO 45001 preferred).\nStrong analytical, English communication, and problem- solving skills.\nExperience:\nMinimum 2–3 years in EHS roles within manufacturing or industrial environments.\nKPIs & Performance Metrics:\nZero Lost Time Injuries (LTI) per year.\n100% compliance with legal and company EHS requirements.\nCompletion of all EHS training for employees and contractors.\nReduction in environmental impact (e.g., waste, energy consumption by %)\nTimely closure of audit findings (within 10- 20 days).\nHình thức: Nhân viên chính thức\nKinh nghiệm: 2 Năm\nĐịa điểm: Đồng Nai\nNgành nghề: Sản xuất / Vận hành sản xuất, Nông nghiệp, Hóa học\nCấp bậc: Nhân viên",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Knowledge of EHS regulations and standards (ISO 14001, ISO 45001 preferred)."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "Môi trường"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-11-20T19:44:41.806Z",
-   "fetchedAt": "2026-12-02T10:21:42.012Z",
-   "verifiedAt": "2026-12-02T10:21:42.012Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -12681,37 +12581,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:vrzBLlgdr0",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ky-thuat-moi-truong-vrzBLlgdr0",
-   "title": "Kỹ Thuật Môi Trường",
-   "company": "Công ty TNHH Môi trường xanh Phúc Nguyên",
-   "companyLogo": null,
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Kỹ thuật, Môi trường",
-   "datePosted": "2026-11-25",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Khảo sát hiện trạng, thu thập số liệu phục vụ thiết kế hệ thống xử lý nước thải, khí thải cho khách hàng.\nTriển khai bản vẽ kỹ thuật, bản vẽ thi công, bản vẽ hoàn công bằng AutoCAD.\nGiám sát thi công, lắp đặt, chạy thử và bàn giao hệ thống xử lý.\nVận hành, kiểm tra, bảo trì và xử lý sự cố hệ thống xử lý nước thải, khí thải.\nLập thuyết minh, báo cáo kỹ thuật; phối hợp hỗ trợ bộ phận tư vấn lập hồ sơ môi trường.\nTính toán, thiết kế công nghệ và bóc tách khối lượng, lập dự toán hệ thống xử lý nước thải, khí thải.\nThực hiện các công việc khác theo phân công của Ban Lãnh đạo.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Môi trường"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-11-25T21:15:14.600Z",
-   "fetchedAt": "2026-11-25T21:15:14.600Z",
-   "verifiedAt": "2026-11-25T21:15:14.600Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:W9pXLd389p",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/truong-phong-cao-cap-quan-ly-xay-dung-an-toan-va-moi-truong-W9pXLd389p",
@@ -12971,41 +12840,6 @@
    "firstSeenAt": "2026-11-24T08:54:20.651Z",
    "fetchedAt": "2026-11-24T08:54:20.651Z",
    "verifiedAt": "2026-11-24T08:54:20.651Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:1qwOdZZNq8",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/ky-su-moi-truong-xu-ly-nuoc-thai-khi-thai-1qwOdZZNq8",
-   "title": "Kỹ Sư Môi Trường (Xử Lý Nước Thải, Khí Thải,...)",
-   "company": "Công ty tnhh giải pháp môi trường hana",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______21587410cc0955d398e4ffa02baa9baf.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-24",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Mô tả công việcBạn là kỹ sư môi trường yêu thích công nghệ xử lý nước, muốn được trực tiếp tham gia thiết kế và triển khai các công trình xử lý môi trường thực tế?\nHãy gia nhập Công ty TNHH Giải Pháp Môi Trường HANA – doanh nghiệp hơn 10 năm kinh nghiệm trong lĩnh vực thiết kế, thi công và chuyển giao công nghệ xử lý nước cấp, nước thải và khí thải,...\nChúng tôi đang tìm kiếm Kỹ sư môi trường có thể tham gia thiết kế công nghệ hoặc giám sát thi công các hệ thống xử lý môi trường.\nKỹ sư thiết kế công nghệ\n- Lựa chọn thiết bị, vật tư phù hợp với hệ thống\n- Thiết kế công nghệ hệ thống xử lý nước thải, nước cấp và khí thải\n- Phối hợp với các bộ phận liên quan trong quá trình thiết kế và triển khai dự án\n- Đề xuất các giải pháp công nghệ tối ưu chi phí đầu tư và vận hành\n- Tham gia hỗ trợ kỹ thuật trong quá trình thi công và vận hành hệ thống\nKỹ sư giám sát thi công\n- Tổ chức và giám sát thi công các công trình xử lý môi trường\n- Tham gia nghiệm thu và bàn giao công trình\n- Điều phối nhân lực và tiến độ thi công\n- Báo cáo tiến độ và đề xuất giải pháp kỹ thuật khi có phát sinh\n- Quản lý vật tư, nhân công và chi phí công trình\n- Làm việc với chủ đầu tư, tư vấn giám sát và các nhà thầu liên quan\nYêu cầu ứng viênTốt nghiệp Đại học ngành Công nghệ môi trường\nƯu tiên ứng viên đã từng tham gia: thiết kế, thi công, vận hành, hệ thống xử lý nước thải/ nước cấp/ khí thải\nTham gia kiểm tra vật tư thiết bị, trình phương án kỹ thuật phù hợp cho từng công trình.\nThành thạo các phần mềm chuyên ngành như: AutoCAD, 3D, Revit\nPhối hợp cùng đội thi công và khách hàng trong quá trình triển khai dự án\nCó kinh nghiệm từ 1 – 2 năm trở lên trong lĩnh vực xử lý môi trường (chấp nhận sinh viên mới tốt nghiệp có tố chất học hỏi)\nHiểu biết về công nghệ, vật tư và thiết bị ngành môi trường\nQuyền lợi được hưởngTham gia đầy đủ BHXH – BHYT – BHTN\nCơ hội phát triển lên các vị trí:\n- Đội trưởng thi công- Giám sát công trình- Trưởng bộ phận kỹ thuật\nPhúc lợi: Sinh nhật, lễ Tết\nĐược đào tạo thực tế tại các công trình xử lý môi trường\nHỗ trợ chi phí đi lại, nhà nghỉ và công tác phí khi đi công trình\nCác chế độ khác theo luật lao động\nThu nhập:\n- Kỹ sư công nghệ: 15 – 20 triệu/tháng- Kỹ sư giám sát: 9 – 15 triệu/tháng\nThưởng theo dự án và doanh thu",
-   "requirements": {
-    "degree": [
-     "Yêu cầu ứng viênTốt nghiệp Đại học ngành Công nghệ môi trường",
-     "Thành thạo các phần mềm chuyên ngành như: AutoCAD, 3D, Revit",
-     "Có kinh nghiệm từ 1 – 2 năm trở lên trong lĩnh vực xử lý môi trường (chấp nhận sinh viên mới tốt nghiệp có tố chất học hỏi)"
-    ],
-    "certs": []
-   },
-   "tags": [
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-10-25T12:27:01.443Z",
-   "fetchedAt": "2026-11-08T12:40:20.793Z",
-   "verifiedAt": "2026-11-08T12:40:20.793Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -13336,38 +13170,6 @@
    "firstSeenAt": "2026-10-18T12:29:15.804Z",
    "fetchedAt": "2026-11-18T06:25:53.489Z",
    "verifiedAt": "2026-11-18T06:25:53.489Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:0q77eJRpq8",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-hse-0q77eJRpq8",
-   "title": "Nhân Viên HSE",
-   "company": "Công Ty Trách Nhiệm Hữu Hạn Sumirubber Viet Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/03/20/2023_03_20______21d7bb201e2a8bbfa191c16976f03b53.jpg",
-   "locations": [
-    "Hải Phòng"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "An toàn lao động",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "Thực hiện đào tạo ATLĐ- PCCC- MT cho công nhân viên và nhà thầu.\nThực hiện các hoạt động về PCCC (đào tạo, diễn tập, kiểm tra thiết bị chữa cháy, báo cáo…).\nKiểm tra, giám sát sự tuân thủ quy định.\nBáo cáo tháng, báo cáo định kỳ tới cơ quan chức năng theo quy định.\nThực hiện các hoạt động An toàn lao động, Phòng cháy chữa cháy, Môi trường trong nhà máy.\nThực hiện cải tiến, hình ảnh hóa, đối ứng các sự cố khẩn cấp.\nĐiều tra hóa chất tới NCC, trả lời yêu cầu khách hàng & Quản lý, đánh giá NCC.\nĐối ứng với thanh, kiểm tra của khách hàng, tập đoàn, cơ quan quản lý nhà nước.\nTrao đổi, thông tin với các bộ phận liên quan về các hoạt động ATLĐ- PCCC- MT.\nXây dựng văn hóa an toàn trong công ty.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-10-28T12:43:56.648Z",
-   "fetchedAt": "2026-11-17T07:00:42.627Z",
-   "verifiedAt": "2026-11-17T07:00:42.627Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -13889,37 +13691,6 @@
    "firstSeenAt": "2026-11-30T06:48:52.760Z",
    "fetchedAt": "2026-12-04T13:14:26.436Z",
    "verifiedAt": "2026-12-04T13:14:26.436Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:n9Rw2gzYrb",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-van-hanh-he-thong-xu-ly-nuoc-thai-n9Rw2gzYrb",
-   "title": "Nhân Viên Vận Hành Hệ Thống Xử Lý Nước Thải",
-   "company": "Công Ty TNHH Quốc Tế UNILEVER Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2018/09/06/2018_09_06______79586783109a054ea33d98110eab6e98.png",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Kỹ thuật ứng dụng, Kỹ thuật",
-   "datePosted": "2026-12-06",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "- Kỹ thuật viên Vận hành Hệ thống Xử lý Nước thải chịu trách nhiệm vận hành, giám sát và tối ưu hiệu suất hệ thống xử lý nước thải tại Nhà máy Unilever Củ Chi.\n- Ngoài việc theo dõi thông số và đảm bảo chất lượng nước sau xử lý, vị trí này còn tham gia xử lý sự cố kỹ thuật cơ bản, bảo trì thiết bị và đề xuất các cải tiến nhằm nâng cao hiệu quả vận hành, đồng thời đảm bảo tuân thủ các tiêu chuẩn về An toàn, Sức khỏe và Môi trường (HSE).\nTRÁCH NHIỆM CÔNG VIỆC:\nVận hành hệ thống xử lý nước thải theo đúng quy trình và tiêu chuẩn an toàn.\n- Theo dõi các thông số vận hành và chất lượng nước sau xử lý.\n- Ghi nhận dữ liệu vận hành và thực hiện bàn giao ca đầy đủ.\nBảo trì & Xử lý sự cố\n- Đảm bảo hệ thống luôn trong tình trạng hoạt động ổn định.\n- Xử lý các sự cố vận hành ban đầu và phối hợp với đội bảo trì khi cần.\n- Kiểm tra, vệ sinh và bảo dưỡng thiết bị định kỳ.\nCải tiến\n- Tham gia các hoạt động cải tiến nhằm nâng cao hiệu quả vận hành.\n- Đề xuất các giải pháp tiết kiệm năng lượng, hóa chất và chi phí vận hành.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Chất thải/Nước thải"
-   ],
-   "relevance": 76,
-   "firstSeenAt": "2026-11-22T19:14:26.572Z",
-   "fetchedAt": "2026-12-06T06:20:01.886Z",
-   "verifiedAt": "2026-12-06T06:20:01.886Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -17431,37 +17202,6 @@
    ],
    "relevance": 68,
    "firstSeenAt": "2026-11-24T08:54:20.651Z",
-   "fetchedAt": "2026-12-06T06:20:01.886Z",
-   "verifiedAt": "2026-12-06T06:20:01.886Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:PDboMn0j9R",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/giam-sat-an-toan-lao-dong-PDboMn0j9R",
-   "title": "Giám Sát An Toàn Lao Động",
-   "company": "Công ty CP Xây Dựng và Lắp Máy Trung Nam",
-   "companyLogo": null,
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-12-06",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "- Giám sát, kiểm tra hàng ngày việc tuân thủ các nội quy, quy chế, quy trình, biện pháp bảo đảm ATVSLĐ, PCCC của người lao động và nhà thầu trên công trường.\n- Thực hiện nhận diện mối nguy, phân tích và đánh giá rủi ro liên quan đến ATLD trong từng khu vực sản xuất/thi công.\n- Kiểm tra và theo dõi việc cấp phát, sử dụng Phương tiện Bảo vệ Cá nhân (PTBVCN) và sự tuân thủ của người lao động.\n- Kiểm tra, giám sát an toàn máy móc, thiết bị, vật tư có yêu cầu nghiêm ngặt về ATVSLĐ tại hiện trường.\n- Lập biên bản xử lý các trường hợp vi phạm nội quy ATLD theo quy định của Công ty/Dự án.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 68,
-   "firstSeenAt": "2026-11-15T18:39:44.460Z",
    "fetchedAt": "2026-12-06T06:20:01.886Z",
    "verifiedAt": "2026-12-06T06:20:01.886Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
@@ -22080,37 +21820,6 @@
    "firstSeenAt": "2026-10-28T12:43:56.648Z",
    "fetchedAt": "2026-11-18T20:08:39.134Z",
    "verifiedAt": "2026-11-18T20:08:39.134Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:yreJMxyJqz",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-ehs-yreJMxyJqz",
-   "title": "Nhân Viên EHS",
-   "company": "Công ty TNHH DK UIL Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2018/08/31/2018_08_31______d63c73a63973f638eee5ea20b56b9be1.jpg",
-   "locations": [
-    "Bắc Ninh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Ngành nghề khác, Thư ký - Trợ lý",
-   "datePosted": "2026-11-27",
-   "validThrough": "2026-12-13T23:59:59+07:00",
-   "description": "- Phát triển hoặc điều chỉnh chương trình bằng C, Python phục vụ kiểm tra, thu thập dữ liệu, kết nối thiết bị qua TCP/IP, SDK.\n- Sử dụng các thư viện Json, Log… để xử lý dữ liệu phục vụ đánh giá chất lượng.\n- Hỗ trợ triển khai hệ thống machine vision (kiểm tra ngoại quan, nhận diện lỗi tự động).\n- Thực hiện các báo cáo chất lượng hằng ngày/tuần/tháng theo yêu cầu của cấp trên.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-10-11T00:27:13.506Z",
-   "fetchedAt": "2026-12-04T13:14:26.436Z",
-   "verifiedAt": "2026-12-04T13:14:26.436Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
