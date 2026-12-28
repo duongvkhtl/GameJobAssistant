@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T05:09:28.603Z",
+ "generatedAt": "2026-12-28T22:04:34.322Z",
  "items": [
   {
    "id": "job123:v91BA20YrW",
@@ -5498,41 +5498,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:JDaj5RyE9G",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/truong-phong-hse-an-toan-moi-truong-biet-tieng-trung-co-ho-tro-ky-tuc-xa-JDaj5RyE9G",
-   "title": "Trưởng Phòng HSE / An Toàn- Môi Trường (Biết Tiếng Trung) - Có Hỗ Trợ Ký Túc Xá",
-   "company": "Công ty tnhh cocreation grass corporation việt nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2019/09/18/2019_09_18______631683aecfb9716ac7c17b6e78e41bcc.jpg",
-   "locations": [
-    "Tây Ninh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường, Thư ký - Trợ lý",
-   "datePosted": "2026-11-24",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Mô tả công việc:\n- Xây dựng, triển khai và giám sát hệ thống quản lý an toàn, sức khỏe và môi trường (HSE) tại nhà máy theo tiêu chuẩn quốc tế và quy định pháp luật Việt Nam.\n- Đánh giá rủi ro, nhận diện các mối nguy tiềm ẩn trong quá trình vận hành sản xuất và đưa ra biện pháp khắc phục kịp thời.\n- Tổ chức các khóa đào tạo về an toàn lao động, phòng cháy chữa cháy và bảo vệ môi trường cho đội ngũ nhân viên định kỳ.\n- Trực tiếp làm việc với các cơ quan chức năng về các vấn đề liên quan đến môi trường, giấy phép xả thải và báo cáo HSE định kỳ.\n- Sử dụng tiếng Trung trong giao tiếp công việc và báo cáo trực tiếp cho ban lãnh đạo nước ngoài.\nYêu cầu công việc:\n- Tốt nghiệp Đại học trở lên các chuyên ngành về Môi trường, Bảo hộ lao động hoặc các ngành kỹ thuật liên quan.\n- Thành thạo tiếng Trung (nghe, nói, đọc, viết) để phục vụ công việc báo cáo và làm việc với đối tác.\n- Có ít nhất 2 năm kinh nghiệm ở vị trí TP HSE tương đương tại các nhà máy sản xuất quy mô lớn.\n- Am hiểu sâu sắc về các quy định pháp luật Việt Nam liên quan đến an toàn lao động, phòng cháy chữa cháy và xử lý chất thải.\n- Kỹ năng giải quyết vấn đề tốt, tư duy logic, cẩn thận và có trách nhiệm cao trong công việc.",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Đại học trở lên các chuyên ngành về Môi trường, Bảo hộ lao động hoặc các ngành kỹ thuật liên quan."
-    ],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-11-24T22:03:05.791Z",
-   "fetchedAt": "2026-11-24T22:03:05.791Z",
-   "verifiedAt": "2026-11-24T22:03:05.791Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:v90o6V0ODk",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/can-tho-ky-su-an-toan-hse-engineer-v90o6V0ODk",
@@ -6395,40 +6360,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:59y7eAv1qL",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-lao-dong-hse-ha-noi-59y7eAv1qL",
-   "title": "Nhân Viên An Toàn Lao Động (HSE) - Hà Nội",
-   "company": "TỔ CHỨC GIÁO DỤC VÀ ĐÀO TẠO APOLLO VIỆT NAM",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______9ac555e6f0568454a9dcbaa7dd6cfca9.png",
-   "locations": [
-    "Thừa Thiên Huế"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Quyền lợi được hưởng\nTổ chức diễn tập sự cố khẩn cấp/phối hợp tổ chức diễn tập PCCC cho nhân viên\nHướng dẫn và tổ chức đào tạo nội bộ cho nhân viên về HSE tại trung tâm và văn phòng làm việc\nTổng hợp các dữ liệu báo cáo về an toàn, theo dõi việc xử lý và tổng kết đánh giá để đưa ra các cải tiến trong quy trình hướng đến mục tiêu an toàn cao nhất tại trung tâm\nKiểm soát nội bộ các quy trình, vận hành đảm bảo an toàn\nHỗ trợ xây dựng hệ thống quản lý an toàn nội bộ và các quy trình vận hành để đảm bảo sự an toàn\nGiám sát chất lượng dịch vụ bảo vệ nội bộ và thuê ngoài tại các trung tâm\nXây dựng hệ thống quản lý và lưu trữ hồ sơ về PCCC tại trung tâm đảm bảo đúng quy định pháp luật\nCác công việc khác được giao bởi Trưởng phòng Tuân thủ và An toàn\nMô tả công việc\nCó kiến thức và khả năng đánh giá các tiêu chuẩn về an toàn và rủi ro\nCó tiêu chuẩn cao trong các vấn đề an toàn\nCó kỹ năng sắp xếp khoa học, logic\nTối thiểu 2 năm kinh nghiệm làm việc trong lĩnh vực HSE\nKỹ năng Tiếng Anh (giao tiếp, viết)\nỨng viên có kiến thức về HSE, quy trình PCCC là một lợi thế\nLinh hoạt, giao tiếp khéo léo\nTin học văn phòng: word, excel, powerpoint, …thành thạo\nTốt nghiệp Đại học\nPhù hợp với văn hóa công ty: Đam mê, chính trực, trách nhiệm, cải tiến và hợp tác\nYêu cầu ứng viên\nFull statutory insurance plus private health insurance.\nDynamic, supportive, and compliance- driven work culture.\nCompetitive compensation with 13th month bonus.\nAnnual leave: 18 days/year.\nEducation allowance for family members.\nProfessional training & development opportunities.",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Đại học"
-    ],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-24T00:38:09.126Z",
-   "fetchedAt": "2026-11-15T18:39:44.460Z",
-   "verifiedAt": "2026-11-15T18:39:44.460Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:o9jyM6VwDR",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-hse-o9jyM6VwDR",
@@ -6600,38 +6531,6 @@
    "firstSeenAt": "2026-10-24T12:27:23.590Z",
    "fetchedAt": "2026-11-15T18:39:44.460Z",
    "verifiedAt": "2026-11-15T18:39:44.460Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:0q77eOm8q8",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/thuc-tap-sinh-an-toan-lao-dong-hse-0q77eOm8q8",
-   "title": "Thực Tập Sinh An Toàn Lao Động (HSE)",
-   "company": "CÔNG TY CỔ PHẦN SẢN XUẤT VÀ THƯƠNG MẠI DNP",
-   "companyLogo": null,
-   "locations": [
-    "Bà Rịa Vũng Tàu"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "INTERN",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Hỗ trợ giám sát 5S các tuyến đường nội bộ của nhà máy.\nHỗ trợ giám sát an toàn của công nhân viên và nhà thầu.\nNhận diện các mối nguy, các hành vi vi phạm quy định PCCC, an toàn lao động.\nThực hiện các công việc khác theo phân công của quản lý.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 100,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-10-28T12:43:56.648Z",
-   "verifiedAt": "2026-10-28T12:43:56.648Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -7426,40 +7325,6 @@
    "firstSeenAt": "2026-10-28T12:43:56.648Z",
    "fetchedAt": "2026-11-23T23:34:01.942Z",
    "verifiedAt": "2026-11-23T23:34:01.942Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:dr8ZGxvvD4",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-an-toan-suc-khoe-moi-truong-dr8ZGxvvD4",
-   "title": "Chuyên viên An toàn - Sức khỏe - Môi trường",
-   "company": "BETRIMEX - Công Ty Cổ Phần Xuất Nhập Khẩu Bến Tre",
-   "companyLogo": null,
-   "locations": [
-    "Bến Tre"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường",
-   "datePosted": "2026-11-21",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "An toàn\nTổng hợp dữ liệu đào tạo, xây dựng bản tin truyền thông SHE hàng tuần\nKiểm tra hồ sơ, giám sát hoạt động của mạng lưới ATVSV, ghi nhận và theo dõi khắc phục điểm không phù hợp\nTham gia điều tra, thống kê sự cố, tai nạn theo quy trình\nHướng dẫn, giám sát trang bị bảo hộ và hoạt động PCCC tại các đơn vị\nLên kế hoạch mua sắm phương tiện bảo vệ cá nhân và quản lý kho bảo hộ\nNhận diện mối nguy, đánh giá rủi ro định kỳ; kiểm tra, giám sát an toàn tại BTM và với nhà thầu\nQuản lý hồ sơ pháp lý liên quan đến ATVSLĐ\nTriển khai kế hoạch, phổ biến chính sách, quy định và tiêu chuẩn về SHE\nBiên soạn, soát xét, đào tạo quy trình SHE; tổ chức đào tạo định kỳ (ATVSLĐ, nhóm 4, SHE Talk, hội nhập)\nPhối hợp lập báo cáo định kỳ (6 tháng, năm) gửi cơ quan chức năng\nĐịnh danh, sơ đồ hóa và bảo trì hệ thống PCCC\nMôi trường\nTriển khai quy trình, hướng dẫn, quy định về môi trường cho các đơn vị\nPhối hợp kê khai, đóng phí bảo vệ môi trường; lập báo cáo định kỳ gửi cơ quan chức năng\nTheo dõi chất lượng môi trường (không khí, nước); hướng dẫn thu gom, phân loại, xử lý chất thải đúng quy định\nQuản lý hồ sơ pháp lý môi trường, đảm bảo tuân thủ yêu cầu pháp lý và tiêu chuẩn tối thiểu\nTổ chức đánh giá, phân loại điều kiện lao động và lập báo cáo\nPhối hợp tổ chức khám sức khỏe định kỳ cho CBNV\nCông việc khác\nTổ chức họp nội bộ, lập báo cáo công việc định kỳ\nPhối hợp mua sắm, thuê dịch vụ đúng tiến độ\nTham gia kiểm tra, duy trì 5S và vệ sinh công nghiệp\nChuẩn bị hồ sơ, tham gia đánh giá của khách hàng/cơ quan chức năng; phối hợp xử lý điểm không phù hợp sau đánh giá\nThực hiện các công việc khác theo phân công của Trưởng bộ phận\nThành thạo kỹ năng tin học (Word, Excel, PowerPoint, ...)\nTốt nghiệp Cao đẳng/Đại học chuyên ngành Bảo hộ lao động, Công nghệ Hóa học, Công nghệ Thực phẩm, Môi trường hoặc các ngành kỹ thuật có liên quan\nÍt nhất 1 năm kinh nghiệm công việc SHE\nKỹ năng giao tiếp tốt, xử lý tình huống tốt\nCó khả năng đào tạo, tổ chức lớp\nTiếng Anh: đọc, viết cơ bản\nChấp nhận đi công tác\nKhả năng biên soạn tài liệu, quy trình SHE\nĐịa điểm: Bến Tre\nHình thức: Nhân viên chính thức\nNgành nghề: Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp, An toàn lao động\nCấp bậc: Nhân viên\nKinh nghiệm: 2 Năm",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Cao đẳng/Đại học chuyên ngành Bảo hộ lao động, Công nghệ Hóa học, Công nghệ Thực phẩm, Môi trường hoặc các ngành kỹ thuật có liên quan"
-    ],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 94,
-   "firstSeenAt": "2026-11-21T06:01:28.324Z",
-   "fetchedAt": "2026-11-21T06:01:28.324Z",
-   "verifiedAt": "2026-11-21T06:01:28.324Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -8774,43 +8639,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:LqkEL20k93",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-an-toan-lao-dong-ve-sinh-moi-truong-du-an-tai-phu-thuong-ha-noi-LqkEL20k93",
-   "title": "Chuyên Viên An Toàn Lao Động – Vệ Sinh Môi Trường (Dự án tại Phú Thượng, Hà Nội)",
-   "company": "Công ty Cổ phần Bolt Holdings",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2025/07/07/2025_07_07______431e602e4bfe0a0fb451355a4dfb8560.jpg",
-   "locations": [
-    "Hà Nội"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường, Ngành nghề khác",
-   "datePosted": "2026-11-30",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "- Theo dõi, tổng hợp số liệu và thực hiện các báo cáo định kỳ/đột xuất về công tác ATLĐ – VSMT tại dự án\n- Tham gia giám sát và kiểm tra việc tuân thủ các quy định An toàn lao động – Vệ sinh môi trường tại công trường\n- Kiểm soát hồ sơ thiết bị ô tô, máy đào, lu, ủi và người vận hành.... của các nhà thầu thi công trong dự án theo đúng quy định của PL và yêu cầu của công ty.\n- Kiểm tra/xác nhận/quản lý hồ sơ tài liệu: pháp lý, biện pháp; các tài liệu HSE; kế hoạch đảm bảo HSE\n- Phối hợp làm việc với các bên liên quan (Nhà thầu, TVGS…) trong công tác đảm bảo an toàn tại công trường\n- Kiểm soát vật tư – thiết bị/ nhân công ra vào của các đơn vị tham gia trong dự án\n- Điều phối, kiểm soát HSE trong và ngoài (phạm vi giáp ranh) dự án đảm bảo ATLĐ, VSMT, PCCC, ANTT và hình ảnh dự án\n- Tham gia lập biên bản hiện trường, ghi nhận vi phạm và phối hợp xử lý các vấn đề liên quan đến an toàn lao động.\n- Phối hợp với lực lượng bảo vệ dự án, làm việc với CQ địa phương về các thủ tục liên quan tới an ninh trật tự, ATLĐ và VSMT trong dự án.\n- Nhận diện các nguy cơ mất an toàn tại công trường, đề xuất biện pháp kiểm soát và phòng ngừa rủi ro\n- Tổ chức và phối hợp triển khai đào tạo nhận thức, hướng dẫn thực hiện công tác HSE; phối hợp các bên liên quan tổ chức tập huấn, cấp các chứng chỉ HSE theo quy định pháp luật cho người lao động tại dự án\n- Theo dõi, kiểm tra việc thực hiện các biện pháp ATLĐ – VSMT của nhà thầu, kịp thời nhắc nhở và báo cáo các vi phạm\n- Kiểm tra hệ thống biển báo, rào chắn, thiết bị bảo hộ lao động, thiết bị tại các khu vực thi công\n- Thực hiện các công việc khác theo phân công của Trưởng Ban Quản lý Dự án\n* Kinh nghiệm / Kỹ năng chi tiết:\n• Kinh nghiệm: ít nhất 03 năm kinh nghiệm trong lĩnh vực An toàn lao động tại công trình xây dựng. Ưu tiên ứng viên đã làm việc tại phía Chủ đầu tư/TVQLDA/TVGS tại các dự án quy mô lớn (khu đô thị, cao tầng, nghỉ dưỡng…)\n• Năng lực chuyên môn:\n- Am hiểu thực tế công trường, quy trình thi công và quản lý an toàn\n- Có kiến thức về nhận diện, đánh giá và kiểm soát rủi ro\n- Tốt nghiệp Đại học chuyên ngành An toàn lao động, Bảo hộ lao động, Môi trường, Xây dựng hoặc các ngành liên quan\n- Nắm vững các quy định pháp luật về ATLĐ, VSMT, PCCC và các tiêu chuẩn an toàn\n- Có chứng chỉ An toàn lao động/VSMT\n- Sử dụng tốt tin học văn phòng",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Đại học chuyên ngành An toàn lao động, Bảo hộ lao động, Môi trường, Xây dựng hoặc các ngành liên quan"
-    ],
-    "certs": [
-     "Tổ chức và phối hợp triển khai đào tạo nhận thức, hướng dẫn thực hiện công tác HSE; phối hợp các bên liên quan tổ chức tập huấn, cấp các chứng chỉ HSE theo quy định pháp luật cho người lao động tại dự án",
-     "Có chứng chỉ An toàn lao động/VSMT"
-    ]
-   },
-   "tags": [
-    "An toàn lao động",
-    "Môi trường"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-11-29T20:04:40.416Z",
-   "fetchedAt": "2026-11-29T20:04:40.416Z",
-   "verifiedAt": "2026-11-29T20:04:40.416Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:4qQ45M7JrX",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-moi-truong-4qQ45M7JrX",
@@ -9495,37 +9323,6 @@
    "firstSeenAt": "2026-11-10T19:28:28.969Z",
    "fetchedAt": "2026-11-17T07:00:42.627Z",
    "verifiedAt": "2026-11-17T07:00:42.627Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:BqP4omdyqz",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-van-hanh-moi-truong-BqP4omdyqz",
-   "title": "Nhân Viên Vận Hành Môi Trường",
-   "company": "CÔNG TY CỔ PHẦN KỸ THUẬT MÔI TRƯỜNG KỶ NGUYÊN",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/24/2023_02_24______00471ecd1803d6c632af448ec1230caa.png",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Môi trường",
-   "datePosted": "2026-10-25",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Mô tả công việc\nTheo dõi các thông số vận hành, tình trạng thiết bị và chất lượng nước.\nThực hiện kiểm tra, vệ sinh và bảo dưỡng thiết bị theo kế hoạch.\nPhối hợp xử lý khi hệ thống, thiết bị có sự cố bất thường.\nGhi chép đầy đủ nhật ký vận hành, thông số kỹ thuật và các sự cố phát sinh.\nVận hành, theo dõi và kiểm tra hệ thống xử lý nước thải tại nhà máy theo quy trình.\nThực hiện các công việc khác theo sự phân công của Trưởng ca/Quản lý.\nYêu cầu ứng viênCó sức khỏe tốt, nhiệt tình, năng động, chịu khó.\nSẵn sàng phối hợp và hỗ trợ công việc khi có yêu cầu.\nCó tinh thần trách nhiệm, tuân thủ quy trình và an toàn lao động.\nCó khả năng làm việc theo ca/kíp.\nQuyền lợi được hưởngCơ hội phát triển: thăng tiến lên Kỹ thuật viên/ Trưởng nhóm vận hành.\nLàm việc tại TP.HCM/ Sóc Trăng\nChế độ: BHXH, BHYT, BHTN, nghỉ phép, đào tạo chuyên môn, kỹ thuật.\nThu nhập từ 9- 12 triệu (theo năng lực).\nPhụ cấp: cơm trưa, nhà ở, xăng xe.\nCác chế độ phúc lợi khác: sức khỏe, sinh nhật, đồng phục, du lịch định kỳ.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Môi trường"
-   ],
-   "relevance": 86,
-   "firstSeenAt": "2026-10-25T00:30:48.995Z",
-   "fetchedAt": "2026-11-11T19:23:15.480Z",
-   "verifiedAt": "2026-11-11T19:23:15.480Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -10680,39 +10477,6 @@
    "firstSeenAt": "2026-11-18T20:08:39.134Z",
    "fetchedAt": "2026-11-22T05:36:54.733Z",
    "verifiedAt": "2026-11-22T05:36:54.733Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:29ALj0R3DJ",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/to-truong-hse-22-trieu-binh-duong-xe-dua-don-tu-becamex-29ALj0R3DJ",
-   "title": "Tổ Trưởng HSE - 22 Triệu - Bình Dương - Xe Đưa Đón Từ Becamex",
-   "company": "Công ty Cổ Phần Kết Nối Nhân Lực Worklink Việt Nam",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2020/02/13/2020_02_13______d496927ab0741ab4a7580a9e94106efb.png",
-   "locations": [
-    "Bình Dương"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Vận tải - Lái xe/ Tài xế",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Đối ứng thanh tra PCCC.\nTổ chức các buổi đào tạo an toàn.\nKhắc phục các vấn đề về an toàn, 5S.\nHuấn luyện, lập cảnh báo, nhận diện rủi ro và giám sát nhà thầu.\nĐiều tra nguyên nhân, tìm đối sách cho các vấn đề về an toàn lao động, an toàn giao thông.\nQuản lý, theo dõi việc tuân thủ pháp luật về an toàn, môi trường và hóa chất.\nQuản lý và cấp phát bảo hộ lao động cho các bộ phận.\nThực hiện tuần tra an toàn định kỳ.\nThực hiện các công việc khác theo yêu cầu của quản lý.\nLưu ý: Công việc thường xuyên đi hiện trường; yêu cầu ứng viên có kinh nghiệm vững cả về hiện trường và hồ sơ HSE. Nhà máy sử dụng nhiều hóa chất để xử lý nước thải.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Huấn luyện, lập cảnh báo, nhận diện rủi ro và giám sát nhà thầu."
-    ]
-   },
-   "tags": [
-    "HSE/EHS"
-   ],
-   "relevance": 84,
-   "firstSeenAt": "2026-10-28T12:43:56.648Z",
-   "fetchedAt": "2026-11-07T12:42:39.816Z",
-   "verifiedAt": "2026-11-07T12:42:39.816Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -12714,38 +12478,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:ArX85z3ZrV",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/hse-specialist-ArX85z3ZrV",
-   "title": "HSE Specialist",
-   "company": "DSV - Contract Logistics",
-   "companyLogo": null,
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "QA-QC/ Thẩm định/ Giám định, Môi trường",
-   "datePosted": "2026-11-25",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "General Description\nThe role is responsible for implementing and maintaining Health, Safety, Environment (HSE) programs at assigned warehouse or projects.\nThe role ensures compliance with company standards, customer requirements, applicable regulations, and international management system standards, while driving continuous improvement, risk management, and operational excellence.\nResponsibilities\n- Support emergency preparedness, crisis management, and business continuity activities.\n- Ensure compliance with dangerous goods and other applicable operational safety requirements.\n- Coordinate HSE training programs and maintain training records.\n- Liaise with relevant stakeholders, customers, contractors, and authorities on HSE matters.\n- Other assignments as requested by the Line Manager.\n- Support incident reporting, investigation, risk assessments, and corrective actions.\n- Conduct HSE audits, inspections, and legal compliance assessments, including follow- up actions.\n- Provide recommendations and reports to support continuous improvement of HSE performance.\n- Prepare periodic HSE reports as required.\n- Implement and maintain HSE policies, standards, and procedures across assigned operations and sites.",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "HSE/EHS",
-    "Môi trường"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-11-25T21:15:14.600Z",
-   "fetchedAt": "2026-11-25T21:15:14.600Z",
-   "verifiedAt": "2026-11-25T21:15:14.600Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:g9d15ogdrk",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-an-toan-ve-sinh-lao-dong-g9d15ogdrk",
@@ -13170,40 +12902,6 @@
    "firstSeenAt": "2026-10-10T15:44:18.162Z",
    "fetchedAt": "2026-11-14T17:47:11.329Z",
    "verifiedAt": "2026-11-14T17:47:11.329Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:JDajzWGo9G",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/nhan-vien-hse-JDajzWGo9G",
-   "title": "Nhân Viên HSE",
-   "company": "CÔNG TY CỔ PHẦN NHỰA HOA SEN",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______72223f20681ef7118a61418af7b05a3f.jpg",
-   "locations": [
-    "Hồ Chí Minh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "An toàn lao động",
-   "datePosted": "2026-10-17",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Đo lường và đánh giá môi trường làm việc; làm việc với các cơ quan có liên quan về VSLĐ- ATLĐ và PCCC.\nĐào tạo và huấn luyện cho tất cả nhân viên để đảm bảo ATLĐ.\nQuản lý và triển khai các hoạt động liên quan đến công tác An toàn lao động (ATLĐ), Vệ sinh lao động (VSLĐ), Phòng chống cháy nổ (PCCN) của Công ty đảm bảo tuân thủ theo Quy định của Pháp luật Việt Nam.\nKiểm toán viên cho thủ tục ISO.\nCác công việc liên quan khác theo sự phân công của cấp trên.\nĐánh giá rủi ro an toàn lao động.\nKhảo sát, nhận dạng mối nguy, phân tích những rủi ro liên quan đến công tác ATLĐ tại khu vực sản xuất, từ đó đề xuất các giải pháp khắc phục kịp thời.\nTư vấn và hướng dẫn nhân viên tuân thủ các quy định về ATLĐ.\nTheo dõi, điều tra và báo cáo tai nạn lao động. Đề xuất giải pháp phòng ngừa tai nạn lao động.",
-   "requirements": {
-    "degree": [],
-    "certs": [
-     "Đào tạo và huấn luyện cho tất cả nhân viên để đảm bảo ATLĐ."
-    ]
-   },
-   "tags": [
-    "HSE/EHS",
-    "An toàn lao động"
-   ],
-   "relevance": 78,
-   "firstSeenAt": "2026-10-17T12:29:24.278Z",
-   "fetchedAt": "2026-10-27T12:42:24.083Z",
-   "verifiedAt": "2026-10-27T12:42:24.083Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -20573,41 +20271,6 @@
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
-   "id": "job123:yDNQNLRaqz",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/chuyen-vien-an-toan-lao-dong-nhan-viec-ngay-yDNQNLRaqz",
-   "title": "Chuyên Viên An Toàn Lao Động - Nhận Việc Ngay",
-   "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ THI CÔNG HẠ TẦNG VINALPHA",
-   "companyLogo": null,
-   "locations": [
-    "Hà Tĩnh"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-27",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Mô tả công việc:\n- Xử lý sự cố mất ATLĐ trong phạm vi khu vực được phân công.\n- Triển khai lắp đặt các biển báo/biển cấm/quy định ATLĐ và các công việc liên quan đến thương hiệu, hình ảnh của Công ty.\n- Kiểm tra, đánh giá những nguy cơ tiềm ẩn rủi ro gây mất ATLĐ & VSMT và PCCN\n- Lập biên bản vi phạm xử lý các lỗi không tuân thủ quy định về ATLĐ- PCC- VSMT\n- Kiểm tra việc tuân thủ các biện pháp an toàn trong quá trình sử dụng máy móc thiết bị\n- Kiểm tra việc thực hiện các công tác bảo đảm an toàn\n- Báo cáo cho Chỉ huy trưởng và Trưởng nhóm An toàn lao động về việc tạm dừng thi công trong trường hợp có rủi ro cao về mất an toàn trong khu vực được phân công\n- Thực hiện các hoạt động tuyên truyền, phổ biến các quy định về ATLĐ & VSMT và PCCN của Công ty, Nhà nước.\n- Thực hiện kiểm tra, giám sát công tác đảm bảo ATLĐ & VSMT và PCCN. Giám sát việc thi công các biện pháp đảm bảo ATLD, VSMT theo BP đã được phê duyệt.\nYêu cầu công việc:\n- Tốt nghiệp Đại học trở lên các chuyên ngành về Bảo hộ lao động, Kỹ thuật xây dựng hoặc các ngành liên quan.\n- Có ít nhất 2 năm kinh nghiệm thực tế trong công tác quản lý an toàn lao động tại các công trình xây dựng lớn.\n- Am hiểu sâu sắc về Luật An toàn, vệ sinh lao động và các tiêu chuẩn kỹ thuật hiện hành tại Việt Nam.\n- Kỹ năng giao tiếp tốt, có khả năng thuyết phục và xử lý tình huống nhanh nhạy tại hiện trường.\n- Sử dụng thành thạo các phần mềm tin học văn phòng và có chứng chỉ hành nghề an toàn lao động theo quy định.",
-   "requirements": {
-    "degree": [
-     "Tốt nghiệp Đại học trở lên các chuyên ngành về Bảo hộ lao động, Kỹ thuật xây dựng hoặc các ngành liên quan."
-    ],
-    "certs": [
-     "Sử dụng thành thạo các phần mềm tin học văn phòng và có chứng chỉ hành nghề an toàn lao động theo quy định."
-    ]
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 68,
-   "firstSeenAt": "2026-11-28T19:43:06.370Z",
-   "fetchedAt": "2026-11-28T19:43:06.370Z",
-   "verifiedAt": "2026-11-28T19:43:06.370Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
    "id": "job123:3qZakLdar4",
    "source": "123job.vn",
    "sourceUrl": "https://123job.vn/viec-lam/can-bo-an-toan-lao-dong-ha-noi-3qZakLdar4",
@@ -21516,40 +21179,6 @@
    "firstSeenAt": "2026-11-16T05:19:14.428Z",
    "fetchedAt": "2026-11-22T19:14:26.572Z",
    "verifiedAt": "2026-11-22T19:14:26.572Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:BqP4ompQqz",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/truong-tram-van-hanh-xu-ly-nuoc-thai-wwtp-supervisor-luong-tu-15-25-trieu-kcn-minh-hung-BqP4ompQqz",
-   "title": "Trưởng Trạm Vận Hành Xử Lý Nước Thải (WWTP Supervisor) - Lương Từ 15 - 25 Triệu - KCN Minh Hưng",
-   "company": "Công Ty Cổ Phần Hoá Chất Và Môi Trường Vũ Hoàng",
-   "companyLogo": "https://cdn1.123job.vn/123job/uploads/2026/03/06/2026_03_06______e6d74b75e88122c8d0226b3ff3cad3e8.jpg",
-   "locations": [
-    "Đồng Nai"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Kỹ thuật",
-   "datePosted": "2026-10-25",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "Mô tả công việc• Quản lý điều hành trạm xử lý nước thải công suất 3,000 m3/ngày\n• Giám sát chất lượng nước, khối lượng vật tư ra vào trạm\n• Lập kế hoạch, đề xuất công việc và báo cáo cho Trưởng phòng\n• Tổ chức, sắp xếp và quản lý nhân sự vận hành\n• Xử lý các công việc của trạm\n• Chi tiết công việc trao đổi khi phỏng vấn.\n• Địa điểm làm việc: KCN Minh Hưng- Bình Phước cũ\nYêu cầu ứng viên• Có thể sử dụng Word, Excel,\n• Kỹ năng quản lý, xử lý công việc nhanh\n• Trình độ: Tốt nghiệp Đại học hoặc Cao đẳng chuyên ngành môi trường, hóa hoặc điện CN\n• Nam giới, tối thiểu 02 năm kinh nghiệm. Ưu tiên các ứng viên có kinh nghiệm vận hành xử lý nước thải.\n• Có tinh thần trách nhiệm cao\nQuyền lợi được hưởng• Xét tăng lương định kỳ\n• Lương, phụ cấp: thỏa thuận theo năng lực, kinh nghiệm.\n• Tham gia BHXH,BHYT,BHTN theo quy định của pháp luật.\n• Cơ hội làm việc trong môi trường chuyên nghiệp, năng động, thân thiện.\n• Thưởng lương tháng 13++, thưởng lễ, tết.",
-   "requirements": {
-    "degree": [
-     "Trình độ: Tốt nghiệp Đại học hoặc Cao đẳng chuyên ngành môi trường, hóa hoặc điện CN"
-    ],
-    "certs": []
-   },
-   "tags": [
-    "Chất thải/Nước thải",
-    "ISO"
-   ],
-   "relevance": 68,
-   "firstSeenAt": "2026-10-29T12:43:03.737Z",
-   "fetchedAt": "2026-10-29T12:43:03.737Z",
-   "verifiedAt": "2026-10-29T12:43:03.737Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -23063,37 +22692,6 @@
    "firstSeenAt": "2026-11-29T20:04:40.416Z",
    "fetchedAt": "2026-11-29T20:04:40.416Z",
    "verifiedAt": "2026-11-29T20:04:40.416Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:4qQ45GnLrX",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/phu-quoc-chuyen-vien-an-toan-lao-dong-du-an-park-hyatt-4qQ45GnLrX",
-   "title": "Phú Quốc - Chuyên Viên An Toàn Lao Động - Dự Án Park Hyatt",
-   "company": "BIM Group",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2018/09/06/2018_09_06______96d20cf0ff6b1753f10669c2cbfbd621.png",
-   "locations": [
-    "Kiên Giang"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "OTHER",
-   "industry": "Ngành nghề khác",
-   "datePosted": "2026-11-30",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "An toàn lao động"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-12-01T01:22:27.203Z",
-   "fetchedAt": "2026-12-01T01:22:27.203Z",
-   "verifiedAt": "2026-12-01T01:22:27.203Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
@@ -25040,37 +24638,6 @@
    "firstSeenAt": "2026-10-10T16:23:52.938Z",
    "fetchedAt": "2026-11-16T21:46:48.841Z",
    "verifiedAt": "2026-11-16T21:46:48.841Z",
-   "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
-  },
-  {
-   "id": "job123:G9xYwoPorN",
-   "source": "123job.vn",
-   "sourceUrl": "https://123job.vn/viec-lam/da-nang-nhan-vien-kinh-doanh-b2b-moi-truonghoa-chat-G9xYwoPorN",
-   "title": "[ Đà Nẵng ] Nhân Viên Kinh Doanh B2B (Môi Trường/Hóa Chất)",
-   "company": "Công Ty TNHH Kỹ Thuật Công Nghệ Môi Trường Long Trường Vũ",
-   "companyLogo": "https://cdn.123job.vn/123job/uploads/2023/02/07/2023_02_07______8909f78630d148e715def79f37a421cb.jpg",
-   "locations": [
-    "Đà Nẵng"
-   ],
-   "salary": null,
-   "salaryText": null,
-   "expMonths": null,
-   "employmentType": "FULL_TIME",
-   "industry": "Nhân viên kinh doanh",
-   "datePosted": "2026-11-02",
-   "validThrough": "2026-12-14T23:59:59+07:00",
-   "description": "- Tìm kiếm, tiếp cận và mở rộng khách hàng mới trong các khu công nghiệp, nhà máy, building, nhà thầu M&E, tư vấn thiết kế\n- Khai thác thông tin hệ thống cooling / chiller / boiler và các vấn đề khách hàng đang gặp phải\n- Cập nhật thông tin khách hàng, cơ hội dự án và tiến độ làm việc\n- Xây dựng quan hệ với các đầu mối như kỹ thuật, bảo trì, vận hành, mua hàng, quản lý dự án\n- Chăm sóc và phát triển khách hàng có tiềm năng lâu dài\n- Theo dõi pipeline dự án từ giai đoạn tiếp cận đến khi chốt\n- Phối hợp với bộ phận kỹ thuật / Technical Business Manager để tư vấn giải pháp phù hợp",
-   "requirements": {
-    "degree": [],
-    "certs": []
-   },
-   "tags": [
-    "Môi trường"
-   ],
-   "relevance": 60,
-   "firstSeenAt": "2026-10-24T12:27:23.590Z",
-   "fetchedAt": "2026-11-18T06:25:53.489Z",
-   "verifiedAt": "2026-11-18T06:25:53.489Z",
    "verification": "Dữ liệu đọc trực tiếp từ trang tuyển dụng gốc (JSON-LD JobPosting)"
   },
   {
