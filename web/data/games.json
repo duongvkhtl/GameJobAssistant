@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:41:47.487Z",
+ "generatedAt": "2026-12-30T05:22:05.203Z",
  "items": [
   {
    "id": "apple:6825089494",
@@ -42,7 +42,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/double-issue/id6825089494",
    "updatedAt": "2026-11-18T08:00:00Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6831992880",
@@ -78,7 +78,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/hepta-daily-puzzles/id6831992880",
    "updatedAt": "2026-11-27T17:24:17Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6778349652",
@@ -129,7 +129,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/inugrams/id6778349652",
    "updatedAt": "2026-11-18T08:00:00Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6817645832",
@@ -145,9 +145,9 @@
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-12-29",
+   "releaseDate": "2026-12-30",
    "releaseDateKind": "release",
-   "status": "released",
+   "status": "upcoming",
    "regions": [
     "App Store VN"
    ],
@@ -168,9 +168,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/%E4%B8%89%E5%9C%8B%E5%B9%BB%E6%83%B3%E9%8C%84-%E9%96%8B%E5%B1%80%E9%80%815%E6%98%9F%E9%97%9C%E7%BE%BD/id6817645832",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/%E4%B8%89%E5%9C%8B%E5%B9%BB%E6%83%B3%E9%8C%84-%E9%96%8B%E5%B1%80%E9%80%815%E6%98%9F%E9%97%9C%E7%BE%BD/id6817645832",
-   "updatedAt": "2026-12-29T08:00:00Z",
+   "updatedAt": "2026-12-30T08:00:00Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6814643282",
@@ -222,13 +222,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/water-magic-toddler-coloring/id6814643282",
    "updatedAt": "2026-12-27T15:51:02Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6821174565",
    "kind": "store",
    "name": "Mus: juego de cartas online",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/6f/86/fb6f86fb-6feb-c8c4-70d8-576c863746b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/e5/74/04e57472-9468-4bd5-5312-69787c916a4c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
    "genre": "Board",
    "genres": [
     "Games",
@@ -277,7 +277,7 @@
     "UK"
    ],
    "supportsVietnamese": false,
-   "description": "El mus de toda la vida, ahora en tu iPhone. Juega gratis en línea con gente de toda España, monta una mesa con tus amigos o practica sin conexión contra la máquina.\n\nEN LÍNEA\n• Partida rápida: en segundos estás en una mesa de cuatro.\n• Clasificatorias con ranking, con señas o sin señas, y 20 segundos por turno. Si se te acaba el tiempo o pierdes la conexión, el modo AUTO juega por ti.\n• Mesas abiertas: entra en una que esté esperando o crea la tuya.\n\nCON AMIGOS\n• Añade compañeros, mira quién está conectado e invítales a tu mesa o a jugar de pareja.\n• Mira la partida de un compañero mientras ju",
+   "description": "El mus de toda la vida, ahora en tu iPhone. Juega gratis en línea con gente de toda España, monta una mesa con tus amigos o practica sin conexión contra la máquina.\n\nEN LÍNEA\n• Crea tu mesa y empieza cuando quieras: los sitios libres los ocupan bots.\n• Clasificatorias con ranking y 20 segundos por turno. Si se te acaba el tiempo o pierdes la conexión, el modo AUTO juega por ti.\n• Mesas abiertas: entra en una que esté esperando o abre la tuya.\n\nCON AMIGOS\n• Añade compañeros, mira quién está conectado e invítales a tu mesa o a jugar de pareja.\n• Mira la partida de un compañero mientras juega.\n• ",
    "developer": "NOVAJOTA APPS, S.L.",
    "rating": null,
    "price": "Free",
@@ -285,9 +285,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/mus-juego-de-cartas-online/id6821174565",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/mus-juego-de-cartas-online/id6821174565",
-   "updatedAt": "2026-11-20T17:51:49Z",
+   "updatedAt": "2026-12-29T11:05:51Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6754781620",
@@ -321,7 +321,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/rev-up-iq/id6754781620",
    "updatedAt": "2026-12-22T04:29:48Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822632396",
@@ -357,7 +357,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/rotate-color-rings-brain-game/id6822632396",
    "updatedAt": "2026-11-19T19:08:08Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6820780972",
@@ -393,7 +393,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/kleem-sudoku-the-zen-edition/id6820780972",
    "updatedAt": "2026-11-28T19:51:07Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6827805920",
@@ -421,7 +421,7 @@
    ],
    "supportsVietnamese": false,
    "description": "Little tangles. Big smiles.\n\nConnect every pair of faces. No crossings. No gaps.\n\nDesenreda turns each little tangle into a moment for yourself. Draw a rope from each face to its matching color. Ropes can't cross: drag over another and you cut it. Connect every pair and fill every cell to win. Every chapter brings a new idea: toys that block the way, bridges where two ropes can cross and walls you have to go around. Every level is generated and always has a solution.\n\nPLAY AT YOUR OWN PACE\n• Classic: no time limit. Take a breath and think it through.\n• Time attack: find the order before the co",
-   "developer": "Jean Paul Giudicelli",
+   "developer": "Gt Profesional Services S.R.L.",
    "rating": null,
    "price": "Free",
    "requirements": "iOS 15.0+",
@@ -430,7 +430,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/desenreda/id6827805920",
    "updatedAt": "2026-12-06T16:21:42Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834878236",
@@ -470,7 +470,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/find-the-cat-spot-hidden-cats/id6834878236",
    "updatedAt": "2026-12-21T23:43:07Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834942137",
@@ -507,7 +507,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/fundeep/id6834942137",
    "updatedAt": "2026-11-17T23:14:32Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823614456",
@@ -542,7 +542,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/echo-lightrunner/id6823614456",
    "updatedAt": "2026-11-17T22:58:18Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833986705",
@@ -585,7 +585,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/cozy-packing/id6833986705",
    "updatedAt": "2026-11-17T22:41:16Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833893698",
@@ -620,7 +620,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/odd-little-market/id6833893698",
    "updatedAt": "2026-11-17T22:12:26Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834200269",
@@ -673,13 +673,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gear-craft-merge/id6834200269",
    "updatedAt": "2026-11-17T22:09:51Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6829330797",
    "kind": "store",
-   "name": "Tempo Line",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/96/41/ea964124-797f-a51a-9b78-4d071cfa2f43/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "name": "Tempo Line: Rhythm Music Game",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/c0/e0/dfc0e0da-39bb-16d7-677c-fc1dd45d98b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "genre": "Music",
    "genres": [
     "Games",
@@ -699,17 +699,17 @@
     "EN"
    ],
    "supportsVietnamese": false,
-   "description": "Tempo Line is a one-tap rhythm runner. Your character runs forward automatically. Tap to turn at each corner in time with the music, and leave a trail that draws the shape of the song.\n\nExplore 60 levels across 12 worlds, each with its own soundtrack and low-poly scenery. Play to original music, familiar classical melodies and tracks by Kevin MacLeod.\n\n• Collect ten musical notes in every level, including notes on optional detours.\n• Earn stars for finishing, collecting every note and completing a run without crashing.\n• Unlock Presto to run the same route at a faster tempo.\n• Learn tricky sec",
+   "description": "Tap on the beat. The song draws the line.\n\nTempo Line is a one-tap rhythm and music game. Your character runs forward automatically; tap to turn at each corner, in time with the music. The trail you leave behind draws the shape of the song.\n\nA world for every song\nExplore 60 levels, each with its own soundtrack and low-poly world. Play classical favourites in our own arrangements, from Mozart and Beethoven to the Can-Can and In the Hall of the Mountain King, plus piano pieces, original music and tracks by Kevin MacLeod. Each region mixes easier levels with tougher challenges.\n\nMaster every bea",
    "developer": "Razaki Limited",
    "rating": null,
    "price": "Free",
    "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/tempo-line/id6829330797",
+   "storeUrl": "https://apps.apple.com/vn/app/tempo-line-rhythm-music-game/id6829330797",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/tempo-line/id6829330797",
-   "updatedAt": "2026-12-14T18:40:57Z",
+   "sourceUrl": "https://apps.apple.com/vn/app/tempo-line-rhythm-music-game/id6829330797",
+   "updatedAt": "2026-12-29T09:33:34Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6831068481",
@@ -756,7 +756,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/pluck-pollen/id6831068481",
    "updatedAt": "2026-12-25T19:59:19Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6816512007",
@@ -792,7 +792,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/brick-breaker-pixel-salvo/id6816512007",
    "updatedAt": "2026-12-22T06:55:19Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6832359380",
@@ -828,7 +828,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/quizzard-trivia-battles/id6832359380",
    "updatedAt": "2026-11-26T17:54:58Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823018478",
@@ -864,13 +864,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/in-out-bedroom-escape/id6823018478",
    "updatedAt": "2026-11-25T22:18:07Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6783469171",
    "kind": "store",
    "name": "Play Guess and Reveal",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/b5/67/f1b567a3-86b8-722a-1041-1635d3a4d0c1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/3e/15/643e15be-3be7-b4d0-936f-7f17c764ab23/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
    "genre": "Music",
    "genres": [
     "Music",
@@ -903,7 +903,7 @@
     "SV"
    ],
    "supportsVietnamese": false,
-   "description": "Turn your living room into a music quiz show. One player hosts, and friends join on nearby devices and buzz in to name the track. The host can reveal clues, launch multiple-choice quizzes or hangman, and award points as the game unfolds.\n\nThe host can use their Apple Music library or try the included demo playlist. Apple Music is separate from the app subscription. Players who join don't need Apple Music.\n\nPlay Guess and Reveal is free to download. Playing requires an auto-renewable monthly subscription for each participant. The price in your currency is shown before purchase. Your subscriptio",
+   "description": "You know the chorus, but can you name the artist? Buzz in, choose what to guess and reveal the answers one at a time.\n\nPLAY SOLO\nSet your scoring rules and target. Pick a playlist or album from your Apple Music library, browse the tracks and play them in order or shuffle them.\n\nGuess the artist, title, album or year. Reveal each answer and mark it right or wrong. The game keeps score using your rules. Need a hint? Listen again, try a multiple-choice question, play hangman or peek at the album cover for five seconds. Review your personal best and the tracks you played at the end of the game.\n\nC",
    "developer": "Sebastien HUBER",
    "rating": null,
    "price": "Free",
@@ -911,9 +911,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/play-guess-and-reveal/id6783469171",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/play-guess-and-reveal/id6783469171",
-   "updatedAt": "2026-12-15T01:07:34Z",
+   "updatedAt": "2026-12-29T18:01:02Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833991318",
@@ -950,7 +950,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/squeeze-2048/id6833991318",
    "updatedAt": "2026-11-17T23:14:46Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6829246936",
@@ -985,7 +985,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/acorn-catch/id6829246936",
    "updatedAt": "2026-11-17T22:43:40Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6821026631",
@@ -1021,7 +1021,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/across-the-table/id6821026631",
    "updatedAt": "2026-12-17T03:20:31Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834783277",
@@ -1058,7 +1058,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/aegis-last-fleet/id6834783277",
    "updatedAt": "2026-11-17T08:00:00Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834987368",
@@ -1091,7 +1091,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/asteroid-dodge-space-shooter/id6834987368",
    "updatedAt": "2026-12-02T15:28:07Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6827228559",
@@ -1126,7 +1126,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/aurelia-puzzle-pro/id6827228559",
    "updatedAt": "2026-12-23T06:54:48Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6831936316",
@@ -1162,7 +1162,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/boomshore-artillery-battles/id6831936316",
    "updatedAt": "2026-11-27T17:16:51Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6832721291",
@@ -1199,7 +1199,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/border-control-sim-aduania/id6832721291",
    "updatedAt": "2026-11-17T20:18:25Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833437648",
@@ -1236,7 +1236,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/boxorz/id6833437648",
    "updatedAt": "2026-11-17T22:40:12Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6819121436",
@@ -1273,7 +1273,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/building-inspector/id6819121436",
    "updatedAt": "2026-11-17T12:24:53Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6819226971",
@@ -1312,7 +1312,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/cage-rookie-mma-fighting/id6819226971",
    "updatedAt": "2026-12-17T16:36:43Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833546651",
@@ -1347,7 +1347,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/christmas-snow-globe/id6833546651",
    "updatedAt": "2026-12-10T13:09:57Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834590289",
@@ -1382,7 +1382,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/comet-shield-arcade/id6834590289",
    "updatedAt": "2026-11-17T22:33:58Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6826691647",
@@ -1437,7 +1437,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/cozy-game-box/id6826691647",
    "updatedAt": "2026-12-23T06:47:41Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818681836",
@@ -1474,7 +1474,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/creative-mahjong/id6818681836",
    "updatedAt": "2026-12-26T15:54:07Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6830397805",
@@ -1511,7 +1511,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/dont-say/id6830397805",
    "updatedAt": "2026-12-23T00:10:53Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6821021944",
@@ -1548,7 +1548,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/enemy-no-1/id6821021944",
    "updatedAt": "2026-12-10T09:30:50Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6827047370",
@@ -1587,7 +1587,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/eurasianwar/id6827047370",
    "updatedAt": "2026-11-17T17:04:14Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6835446505",
@@ -1634,7 +1634,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/fold-cat-desk-pet/id6835446505",
    "updatedAt": "2026-12-28T00:23:35Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6821018021",
@@ -1668,7 +1668,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/free-the-dead/id6821018021",
    "updatedAt": "2026-11-18T00:32:15Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833690164",
@@ -1703,7 +1703,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/glowline-light-the-lamps/id6833690164",
    "updatedAt": "2026-11-17T23:04:59Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6832295112",
@@ -1739,7 +1739,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/hexcursion-world-tour/id6832295112",
    "updatedAt": "2026-11-18T02:34:05Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6833380737",
@@ -1775,7 +1775,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/kfz-mechatroniker-ausbildung/id6833380737",
    "updatedAt": "2026-11-17T22:08:19Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818113434",
@@ -1811,7 +1811,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/last-samurai-takeshi/id6818113434",
    "updatedAt": "2026-12-03T13:57:29Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822546549",
@@ -1851,7 +1851,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/lumaglide-moonlit-garden/id6822546549",
    "updatedAt": "2026-12-15T08:38:08Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6825818778",
@@ -1892,7 +1892,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/moki-letter-adventure/id6825818778",
    "updatedAt": "2026-11-17T09:18:28Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818722357",
@@ -1960,7 +1960,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/nimblio/id6818722357",
    "updatedAt": "2026-11-17T15:36:32Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834880405",
@@ -1997,7 +1997,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/onarnauta/id6834880405",
    "updatedAt": "2026-12-17T21:54:12Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6826946994",
@@ -2033,7 +2033,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/one-more-box/id6826946994",
    "updatedAt": "2026-11-17T13:57:22Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6829069935",
@@ -2069,7 +2069,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/only-flans/id6829069935",
    "updatedAt": "2026-11-17T09:45:52Z",
    "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6835311798",
@@ -2109,13 +2109,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/seraphfall-dark-action-rpg/id6835311798",
    "updatedAt": "2026-12-21T17:22:14Z",
    "firstSeenAt": "2026-12-13T04:00:04.319Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6824921322",
    "kind": "store",
    "name": "Riftborn: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/07/d4/7d07d464-9a61-5d38-ab9b-7213968e75cd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/b0/90/73b090c4-b933-8c52-b463-6b6c75ce582f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "genre": "Role-Playing",
    "genres": [
     "Games",
@@ -2163,9 +2163,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/riftborn-idle-rpg/id6824921322",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/riftborn-idle-rpg/id6824921322",
-   "updatedAt": "2026-12-28T06:53:24Z",
+   "updatedAt": "2026-12-29T21:09:29Z",
    "firstSeenAt": "2026-11-03T12:51:08.961Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6839865847",
@@ -2202,8 +2202,8 @@
    "description": "A horde of monsters has seized the king's realm.\nStripped of everything, all he has left is a battered old crown.\nBut this crown devours the power of every monster he slays.\n\n▶ DEVOUR TO GROW STRONGER\nThe power of fallen monsters is drawn into the crown and becomes the king's own.\nThe more power he gathers, the mightier the king looks.\n\n▶ JUST MOVE. AUTO BATTLE.\nNo complex controls. Get close to monsters and the king strikes on his own.\nFeel the rush of sweeping away entire hordes in a single blow.\n\n▶ SLASH, PIERCE, CRUSH: HIT THEIR WEAKNESS\nEvery monster has a weapon type it can't stand. Unlo",
    "developer": "Game Duo Co.,Ltd.",
    "rating": {
-    "value": 4.8,
-    "count": 153,
+    "value": 4.7,
+    "count": 156,
     "by": "App Store"
    },
    "price": "Free",
@@ -2213,7 +2213,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/devouring-king-action-rpg/id6839865847",
    "updatedAt": "2026-12-28T23:22:05Z",
    "firstSeenAt": "2026-12-21T20:52:40.003Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818945632",
@@ -2255,7 +2255,7 @@
    "developer": "DEVANYSOFT Co., Ltd.",
    "rating": {
     "value": 4.8,
-    "count": 72,
+    "count": 73,
     "by": "App Store"
    },
    "price": "Free",
@@ -2265,7 +2265,115 @@
    "sourceUrl": "https://apps.apple.com/vn/app/murim-rebirth/id6818945632",
    "updatedAt": "2026-12-23T03:00:07Z",
    "firstSeenAt": "2026-11-14T17:44:30.956Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6801344210",
+   "kind": "store",
+   "name": "Riftly: Idle Pixel Dungeon",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/8a/0a/008a0a44-dd1f-a574-95af-2e7103b3d89d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+   "genre": "Adventure",
+   "genres": [
+    "Games",
+    "Adventure",
+    "Role-Playing"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-09-04",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "NL",
+    "EN",
+    "FR",
+    "DE",
+    "HI",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "MS",
+    "PL",
+    "PT",
+    "RU",
+    "ZH",
+    "ES",
+    "SV",
+    "TH",
+    "ZH",
+    "TR",
+    "UK",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "Your world today becomes an adventure.\n\nPixel-art monsters. Battles told in prose.\nThey decide how to fight. You decide how far to go.\n\nPUSH ON, OR TURN BACK\nOne path forward. What waits ahead is hidden unless luck lets you read it.\nGo deeper and the haul grows, but so do the enemies.\nTurn back and you keep everything. There is no penalty for leaving.\nFall, and you lose the gold, the riftstones, and every piece of gear you found.\n\nYou can always see what you are betting. The only thing in your hands\nis whether to take the next step.\n\nTHEY DECIDE FOR THEMSELVES\n42 vocations, each learning diffe",
+   "developer": "Kyohei Hakka",
+   "rating": {
+    "value": 4.2,
+    "count": 16,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 17.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/riftly-idle-pixel-dungeon/id6801344210",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/riftly-idle-pixel-dungeon/id6801344210",
+   "updatedAt": "2026-12-29T18:35:26Z",
+   "firstSeenAt": "2026-10-10T14:05:46.653Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6761039504",
+   "kind": "store",
+   "name": "Three Kingdoms GO! – Idle RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/35/fc/3135fc61-d647-6239-d612-ae4473215678/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Simulation",
+   "genres": [
+    "Games",
+    "Simulation",
+    "Role-Playing",
+    "Entertainment"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-25",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "JA",
+    "KO",
+    "ZH",
+    "TH",
+    "ZH",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "▶ Merge, idle, and grow stronger!\nA Three Kingdoms idle RPG powered by merging!\n\nMerge weapons, merge again, and keep on merging — forever!\nGet stronger in the blink of an eye!\nBuild your Three Kingdoms army in charming pixel art. Start now!\n\nAuto battles that keep fighting even while you're away!\nOn your commute, at lunch, or before bed — just a few taps and unifying the Three Kingdoms is within reach!\nGet stronger just by idling. Three Kingdoms GO!\n\n■ FEATURES\n\n▶ Endless Weapon Merging – The Heart of Idle RPG Fun\nMerge identical weapons to evolve them into stronger ones!\nKeep merging to clai",
+   "developer": "Highbrow",
+   "rating": {
+    "value": 5,
+    "count": 22,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/three-kingdoms-go-idle-rpg/id6761039504",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/three-kingdoms-go-idle-rpg/id6761039504",
+   "updatedAt": "2026-12-24T01:23:26Z",
+   "firstSeenAt": "2026-11-28T06:44:54.271Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6803825299",
@@ -2320,115 +2428,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/chi%E1%BA%BFn-th%C3%BA-h%E1%BB%97n-chi%E1%BA%BFn/id6803825299",
    "updatedAt": "2026-12-17T06:44:51Z",
    "firstSeenAt": "2026-11-22T19:09:44.078Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6801344210",
-   "kind": "store",
-   "name": "Riftly: Idle Pixel Dungeon",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/b9/d0/d1b9d053-c5ed-65bc-35a3-af50381e2ade/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-   "genre": "Adventure",
-   "genres": [
-    "Games",
-    "Adventure",
-    "Role-Playing"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-09-04",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "AR",
-    "NL",
-    "EN",
-    "FR",
-    "DE",
-    "HI",
-    "ID",
-    "IT",
-    "JA",
-    "KO",
-    "MS",
-    "PL",
-    "PT",
-    "RU",
-    "ZH",
-    "ES",
-    "SV",
-    "TH",
-    "ZH",
-    "TR",
-    "UK",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Your world today becomes an adventure.\n\nPixel-art monsters. Battles told in prose.\nThey decide how to fight. You decide how far to go.\n\nPUSH ON, OR TURN BACK\nOne path forward. What waits ahead is hidden unless luck lets you read it.\nGo deeper and the haul grows, but so do the enemies.\nTurn back and you keep everything. There is no penalty for leaving.\nFall, and you lose the gold, the riftstones, and every piece of gear you found.\n\nYou can always see what you are betting. The only thing in your hands\nis whether to take the next step.\n\nTHEY DECIDE FOR THEMSELVES\n42 vocations, each learning diffe",
-   "developer": "Kyohei Hakka",
-   "rating": {
-    "value": 4.2,
-    "count": 16,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 17.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/riftly-idle-pixel-dungeon/id6801344210",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/riftly-idle-pixel-dungeon/id6801344210",
-   "updatedAt": "2026-12-28T23:34:57Z",
-   "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6761039504",
-   "kind": "store",
-   "name": "Three Kingdoms GO! – Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/35/fc/3135fc61-d647-6239-d612-ae4473215678/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Simulation",
-   "genres": [
-    "Games",
-    "Simulation",
-    "Role-Playing",
-    "Entertainment"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-11-25",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "JA",
-    "KO",
-    "ZH",
-    "TH",
-    "ZH",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "▶ Merge, idle, and grow stronger!\nA Three Kingdoms idle RPG powered by merging!\n\nMerge weapons, merge again, and keep on merging — forever!\nGet stronger in the blink of an eye!\nBuild your Three Kingdoms army in charming pixel art. Start now!\n\nAuto battles that keep fighting even while you're away!\nOn your commute, at lunch, or before bed — just a few taps and unifying the Three Kingdoms is within reach!\nGet stronger just by idling. Three Kingdoms GO!\n\n■ FEATURES\n\n▶ Endless Weapon Merging – The Heart of Idle RPG Fun\nMerge identical weapons to evolve them into stronger ones!\nKeep merging to clai",
-   "developer": "Highbrow",
-   "rating": {
-    "value": 5,
-    "count": 21,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/three-kingdoms-go-idle-rpg/id6761039504",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/three-kingdoms-go-idle-rpg/id6761039504",
-   "updatedAt": "2026-12-24T01:23:26Z",
-   "firstSeenAt": "2026-11-28T06:44:54.271Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6825037122",
@@ -2482,7 +2482,48 @@
    "sourceUrl": "https://apps.apple.com/vn/app/loot-master-idle-rpg/id6825037122",
    "updatedAt": "2026-12-18T01:49:34Z",
    "firstSeenAt": "2026-12-03T14:39:42.399Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6791432231",
+   "kind": "store",
+   "name": "Sword x Staff: KONOSUBA",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/f2/95/f9f2954f-9737-1b19-1505-362fd846bd38/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
+   "genres": [
+    "Games",
+    "Role-Playing",
+    "Adventure"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-04",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "Collab KONOSUBA chính thức ra mắt! Nhận Đồng Hành Kazuma miễn phí!\n\n◆Nội Dung Collab KONOSUBA Đã Đến! Nhận Ngay Vật Phẩm Collab Chỉ Với Một Chạm!◆\nAqua, Megumin, Darkness và Kazuma gia nhập đội hình đồng hành collab!\nKhám phá cốt truyện mới, nhận quà từ dị giới và diện trang phục collab độc quyền!\n\n◆Chinh Phục Phó Bản Nhẹ Nhàng, Chiến Đấu Cực Đã!◆\nLập đội dễ dàng, chiến đấu không áp lực và tận hưởng trọn vẹn niềm vui chiến thắng!\n\n◆AFK Vẫn Lên Cấp! Một Mình Vẫn Mạnh Lên!◆\nTự động tăng cấp, tự động săn quái ngay cả khi bạn đang nghỉ ngơi! Thu thập vô vàn phần thưởng mà không cần cày cuốc liên t",
+   "developer": "Valar Technology Joint Stock Company",
+   "rating": {
+    "value": 4.9,
+    "count": 9834,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 13.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/sword-x-staff-konosuba/id6791432231",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/sword-x-staff-konosuba/id6791432231",
+   "updatedAt": "2026-12-13T13:01:19Z",
+   "firstSeenAt": "2026-11-18T20:06:08.987Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6791394610",
@@ -2516,7 +2557,7 @@
    "developer": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
    "rating": {
     "value": 4.9,
-    "count": 482,
+    "count": 483,
     "by": "App Store"
    },
    "price": "Free",
@@ -2526,47 +2567,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/champion-forge-idle-rpg/id6791394610",
    "updatedAt": "2026-12-11T03:00:57Z",
    "firstSeenAt": "2026-10-24T12:24:43.501Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6805060854",
-   "kind": "store",
-   "name": "Mortal to Immortal: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/ad/f0/eaadf05f-943b-3b2c-7b4b-457971da0255/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
-   "genres": [
-    "Games",
-    "Role-Playing",
-    "Casual"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-19",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "From a mere mortal with nothing to an immortal who defies the heavens—your ascension begins now!\nExperience the ultimate ink-wash Xianxia idle RPG. Cultivate offline, master roguelike skill builds, and break through the realms to forge your legendary destiny.\n\nMortal to Immortal: Idle RPG perfectly blends relaxing AFK progression with hard-hitting fantasy combat. Whether you're actively battling fearsome bosses or cultivating offline, your power never stops growing. Gather resources, survive heavenly tribulations, and rise step by step to become a legendary immortal!\n\nCHOOSE YOUR DAO & MASTER ",
-   "developer": "ACING SURPLUS (HONG KONG) LIMITED",
-   "rating": {
-    "value": 4.7,
-    "count": 27,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.6+",
-   "storeUrl": "https://apps.apple.com/vn/app/mortal-to-immortal-idle-rpg/id6805060854",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/mortal-to-immortal-idle-rpg/id6805060854",
-   "updatedAt": "2026-11-26T02:23:52Z",
-   "firstSeenAt": "2026-12-02T10:18:57.020Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6788215554",
@@ -2610,7 +2611,7 @@
    "developer": "Toast.Co.,Ltd",
    "rating": {
     "value": 4.8,
-    "count": 501,
+    "count": 505,
     "by": "App Store"
    },
    "price": "Free",
@@ -2620,7 +2621,47 @@
    "sourceUrl": "https://apps.apple.com/vn/app/archer-castle-afk-idle-rpg/id6788215554",
    "updatedAt": "2026-12-28T00:57:44Z",
    "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6805060854",
+   "kind": "store",
+   "name": "Mortal to Immortal: Idle RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/ad/f0/eaadf05f-943b-3b2c-7b4b-457971da0255/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
+   "genres": [
+    "Games",
+    "Role-Playing",
+    "Casual"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-19",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "From a mere mortal with nothing to an immortal who defies the heavens—your ascension begins now!\nExperience the ultimate ink-wash Xianxia idle RPG. Cultivate offline, master roguelike skill builds, and break through the realms to forge your legendary destiny.\n\nMortal to Immortal: Idle RPG perfectly blends relaxing AFK progression with hard-hitting fantasy combat. Whether you're actively battling fearsome bosses or cultivating offline, your power never stops growing. Gather resources, survive heavenly tribulations, and rise step by step to become a legendary immortal!\n\nCHOOSE YOUR DAO & MASTER ",
+   "developer": "ACING SURPLUS (HONG KONG) LIMITED",
+   "rating": {
+    "value": 4.7,
+    "count": 27,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.6+",
+   "storeUrl": "https://apps.apple.com/vn/app/mortal-to-immortal-idle-rpg/id6805060854",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/mortal-to-immortal-idle-rpg/id6805060854",
+   "updatedAt": "2026-11-26T02:23:52Z",
+   "firstSeenAt": "2026-12-02T10:18:57.020Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6838600767",
@@ -2664,52 +2705,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/daoxin-idle-cultivation-rpg/id6838600767",
    "updatedAt": "2026-12-21T00:29:10Z",
    "firstSeenAt": "2026-12-03T14:39:42.399Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6790351494",
-   "kind": "store",
-   "name": "Blade & Shield Girl : Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/d4/ea/4dd4ea77-969e-268b-e960-fdd06406fb27/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
-   "genres": [
-    "Games",
-    "Role-Playing",
-    "Action",
-    "Entertainment"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-09-14",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "JA",
-    "KO",
-    "ZH",
-    "ZH"
-   ],
-   "supportsVietnamese": false,
-   "description": "An Infinite Growth RPG of Beautiful and Strong Knights!\n\n■ Ultimate Growth and Thrilling Impact!\nExperience the ultimate growth of an idle RPG along with thrilling impact through flashy visual effects!\n\n■ Diverse Skill Combinations!\nComplete various skill combinations through equipment and gem pairings!\nWipe out enemies all at once with powerful skills.\n\n■ Characters That Evolve as They Grow!\nChange your character's appearance through rank-ups!\nWith various outfit, weapon, and shield costumes available separately, you can customize your character in many different ways.\n\n■ Challenge the Bosses",
-   "developer": "CodeDragon Co., LTD.",
-   "rating": {
-    "value": 5,
-    "count": 2,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/blade-shield-girl-idle-rpg/id6790351494",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/blade-shield-girl-idle-rpg/id6790351494",
-   "updatedAt": "2026-10-15T06:11:14Z",
-   "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6776891493",
@@ -2748,7 +2744,7 @@
    "developer": "Ryong Game Co., Ltd",
    "rating": {
     "value": 4.9,
-    "count": 14,
+    "count": 15,
     "by": "App Store"
    },
    "price": "Free",
@@ -2758,7 +2754,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/dragon-knight-idle-rpg/id6776891493",
    "updatedAt": "2026-12-29T04:47:13Z",
    "firstSeenAt": "2026-12-06T19:58:24.937Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6817976860",
@@ -2814,7 +2810,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gorgonda-idle-pixel-afk-rpg/id6817976860",
    "updatedAt": "2026-12-21T13:08:12Z",
    "firstSeenAt": "2026-12-23T18:45:33.757Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6840331272",
@@ -2881,7 +2877,52 @@
    "sourceUrl": "https://apps.apple.com/vn/app/the-nth-hero-loot-rpg/id6840331272",
    "updatedAt": "2026-12-28T23:22:19Z",
    "firstSeenAt": "2026-12-26T17:26:39.886Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6790351494",
+   "kind": "store",
+   "name": "Blade & Shield Girl : Idle RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/d4/ea/4dd4ea77-969e-268b-e960-fdd06406fb27/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
+   "genres": [
+    "Games",
+    "Role-Playing",
+    "Action",
+    "Entertainment"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-09-14",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "JA",
+    "KO",
+    "ZH",
+    "ZH"
+   ],
+   "supportsVietnamese": false,
+   "description": "An Infinite Growth RPG of Beautiful and Strong Knights!\n\n■ Ultimate Growth and Thrilling Impact!\nExperience the ultimate growth of an idle RPG along with thrilling impact through flashy visual effects!\n\n■ Diverse Skill Combinations!\nComplete various skill combinations through equipment and gem pairings!\nWipe out enemies all at once with powerful skills.\n\n■ Characters That Evolve as They Grow!\nChange your character's appearance through rank-ups!\nWith various outfit, weapon, and shield costumes available separately, you can customize your character in many different ways.\n\n■ Challenge the Bosses",
+   "developer": "CodeDragon Co., LTD.",
+   "rating": {
+    "value": 5,
+    "count": 2,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/blade-shield-girl-idle-rpg/id6790351494",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/blade-shield-girl-idle-rpg/id6790351494",
+   "updatedAt": "2026-10-15T06:11:14Z",
+   "firstSeenAt": "2026-10-10T14:05:46.653Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6804674457",
@@ -2931,54 +2972,52 @@
    "sourceUrl": "https://apps.apple.com/vn/app/pyxis-afk-idle-dungeon-rpg/id6804674457",
    "updatedAt": "2026-12-22T22:36:21Z",
    "firstSeenAt": "2026-12-23T18:45:33.757Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6791432231",
+   "id": "apple:6801541379",
    "kind": "store",
-   "name": "Sword x Staff: KONOSUBA",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/f2/95/f9f2954f-9737-1b19-1505-362fd846bd38/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "name": "Epic Idle Journey: RPG Battle",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/ab/e7/61abe736-cae9-606e-1f8a-46262ca6b7ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Role-Playing",
    "genres": [
     "Games",
-    "Role-Playing",
-    "Adventure"
+    "Role-Playing"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-11-04",
+   "releaseDate": "2026-09-04",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "EN",
-    "VI"
+    "EN"
    ],
-   "supportsVietnamese": true,
-   "description": "Collab KONOSUBA chính thức ra mắt! Nhận Đồng Hành Kazuma miễn phí!\n\n◆Nội Dung Collab KONOSUBA Đã Đến! Nhận Ngay Vật Phẩm Collab Chỉ Với Một Chạm!◆\nAqua, Megumin, Darkness và Kazuma gia nhập đội hình đồng hành collab!\nKhám phá cốt truyện mới, nhận quà từ dị giới và diện trang phục collab độc quyền!\n\n◆Chinh Phục Phó Bản Nhẹ Nhàng, Chiến Đấu Cực Đã!◆\nLập đội dễ dàng, chiến đấu không áp lực và tận hưởng trọn vẹn niềm vui chiến thắng!\n\n◆AFK Vẫn Lên Cấp! Một Mình Vẫn Mạnh Lên!◆\nTự động tăng cấp, tự động săn quái ngay cả khi bạn đang nghỉ ngơi! Thu thập vô vàn phần thưởng mà không cần cày cuốc liên t",
-   "developer": "Valar Technology Joint Stock Company",
+   "supportsVietnamese": false,
+   "description": "Rise and fight for epic rewards, unstoppable power, and eternal glory in Epic Idle Journey — a roguelike idle RPG built for heroes who never stop moving forward.\n\nEvery path leads to adventure. Waves of fierce monsters lurk in the shadows, legendary loot and gold wait to be claimed, and an endless journey unfolds before you. Tap to play and watch your hero grow stronger with every step.\n\nPrepare for Battle\nCollect powerful gear, upgrade weapons and armor, and build a strategy no enemy can break.\n\nEarn Every Reward\nDefeat enemy knights for gold, unlock perks, and complete chapters to discover n",
+   "developer": "Freeplay LLC",
    "rating": {
-    "value": 4.9,
-    "count": 9790,
+    "value": 4.8,
+    "count": 1086,
     "by": "App Store"
    },
    "price": "Free",
-   "requirements": "iOS 13.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/sword-x-staff-konosuba/id6791432231",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/epic-idle-journey-rpg-battle/id6801541379",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/sword-x-staff-konosuba/id6791432231",
-   "updatedAt": "2026-12-13T13:01:19Z",
-   "firstSeenAt": "2026-11-18T20:06:08.987Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/epic-idle-journey-rpg-battle/id6801541379",
+   "updatedAt": "2026-10-17T00:42:27Z",
+   "firstSeenAt": "2026-10-10T14:05:46.653Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6762611733",
    "kind": "store",
    "name": "My Little Goddess: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/93/ec/1193ec2b-9833-bcc5-759d-56e48e8a7123/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/97/af/4c97afdf-f207-a893-dc0c-c1729087e2e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Role-Playing",
    "genres": [
     "Games",
@@ -3026,48 +3065,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/my-little-goddess-idle-rpg/id6762611733",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/my-little-goddess-idle-rpg/id6762611733",
-   "updatedAt": "2026-12-16T02:00:42Z",
+   "updatedAt": "2026-12-30T02:05:05Z",
    "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6801541379",
-   "kind": "store",
-   "name": "Epic Idle Journey: RPG Battle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/ab/e7/61abe736-cae9-606e-1f8a-46262ca6b7ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
-   "genres": [
-    "Games",
-    "Role-Playing"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-09-04",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Rise and fight for epic rewards, unstoppable power, and eternal glory in Epic Idle Journey — a roguelike idle RPG built for heroes who never stop moving forward.\n\nEvery path leads to adventure. Waves of fierce monsters lurk in the shadows, legendary loot and gold wait to be claimed, and an endless journey unfolds before you. Tap to play and watch your hero grow stronger with every step.\n\nPrepare for Battle\nCollect powerful gear, upgrade weapons and armor, and build a strategy no enemy can break.\n\nEarn Every Reward\nDefeat enemy knights for gold, unlock perks, and complete chapters to discover n",
-   "developer": "Freeplay LLC",
-   "rating": {
-    "value": 4.8,
-    "count": 1084,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/epic-idle-journey-rpg-battle/id6801541379",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/epic-idle-journey-rpg-battle/id6801541379",
-   "updatedAt": "2026-10-17T00:42:27Z",
-   "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6820433624",
@@ -3107,7 +3107,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/reaper-forge-idle-loot-rpg/id6820433624",
    "updatedAt": "2026-11-28T17:59:42Z",
    "firstSeenAt": "2026-11-22T19:09:44.078Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6803640658",
@@ -3147,49 +3147,48 @@
    "sourceUrl": "https://apps.apple.com/vn/app/realm-of-legends/id6803640658",
    "updatedAt": "2026-12-29T05:24:51Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6739772012",
+   "id": "apple:6830503761",
    "kind": "store",
-   "name": "Raise an Assassin: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/eb/fe/2febfe7d-1aaf-01d9-ff07-614ef53a389a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Simulation",
+   "name": "Idle Mecha Rider: Merge RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/1d/90/571d901a-fd37-c096-7edb-276666ade796/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
    "genres": [
     "Games",
+    "Role-Playing",
+    "Entertainment",
     "Simulation"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-10-30",
+   "releaseDate": "2026-12-11",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "EN",
-    "JA",
-    "KO",
-    "ZH"
+    "EN"
    ],
    "supportsVietnamese": false,
-   "description": "Official Launch on October 30th\n\nThe perfect harmony of pixel action and idle RPG gameplay! Become a legend through stealthy and deadly combat.\n\nExperience the very best of idle RPG gameplay—even in the middle of your busy day!\nRaise an Assassin combines pixel action with idle RPG mechanics, delivering exhilarating battles and nonstop progression. Defeat enemies across a variety of battlefields, surpass your limits, and become the ultimate assassin!\n\n◎ Experience Nonstop Progression!\nDefeat monsters, collect currency, and grow stronger with up to 24 hours of offline rewards.\nWalk the path of a",
-   "developer": "HyeonJun choi",
+   "description": "The world ended. Your mech didn't get the memo.\n\nPilot a giant walking war machine across a post-apocalyptic wasteland. Stomp through collapsed cities, blast waves of enemies and face bosses that need a lesson in manners. Keep walking. Keep shooting. Keep getting stronger.\n\nMERGE YOUR WAY TO MAYHEM\n\nBuy guns and merge identical weapons into something bigger, louder and deadlier. Turn a humble pea-shooter into devastating firepower. Unlock Auto Buy and Auto Merge to keep your arsenal growing.\n\nBUILD THE ULTIMATE MECH\n\nUpgrade your Armor, Chassis, Hydraulics, Power Cell, Shield, Cooling, Sensors",
+   "developer": "MAD PIXEL GAMES LTD",
    "rating": {
-    "value": 5,
-    "count": 2,
+    "value": 4.6,
+    "count": 10,
     "by": "App Store"
    },
    "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/raise-an-assassin-idle-rpg/id6739772012",
+   "requirements": "iOS 16.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/idle-mecha-rider-merge-rpg/id6830503761",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/raise-an-assassin-idle-rpg/id6739772012",
-   "updatedAt": "2026-12-23T02:01:17Z",
-   "firstSeenAt": "2026-12-12T05:20:29.205Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/idle-mecha-rider-merge-rpg/id6830503761",
+   "updatedAt": "2026-12-16T01:20:57Z",
+   "firstSeenAt": "2026-12-21T04:27:33.640Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6812189088",
@@ -3235,7 +3234,7 @@
    "developer": "Fansipan Limited",
    "rating": {
     "value": 4.9,
-    "count": 269,
+    "count": 271,
     "by": "App Store"
    },
    "price": "Free",
@@ -3245,7 +3244,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/age-of-stickman-idle-rpg/id6812189088",
    "updatedAt": "2026-11-18T00:06:42Z",
    "firstSeenAt": "2026-10-31T12:37:17.207Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6757690255",
@@ -3277,7 +3276,7 @@
    "developer": "LightCON Co., Ltd.",
    "rating": {
     "value": 4.8,
-    "count": 43,
+    "count": 45,
     "by": "App Store"
    },
    "price": "Free",
@@ -3287,87 +3286,49 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gale-knights-idle-rpg/id6757690255",
    "updatedAt": "2026-12-22T06:01:18Z",
    "firstSeenAt": "2026-10-24T12:24:43.501Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6830503761",
+   "id": "apple:6739772012",
    "kind": "store",
-   "name": "Idle Mecha Rider: Merge RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/1d/90/571d901a-fd37-c096-7edb-276666ade796/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
+   "name": "Raise an Assassin: Idle RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/7b/48/d47b481a-c702-1321-d7d6-9bb8be86338a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Simulation",
    "genres": [
     "Games",
-    "Role-Playing",
-    "Entertainment",
     "Simulation"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-12-11",
+   "releaseDate": "2026-10-30",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "EN"
+    "EN",
+    "JA",
+    "KO",
+    "ZH"
    ],
    "supportsVietnamese": false,
-   "description": "The world ended. Your mech didn't get the memo.\n\nPilot a giant walking war machine across a post-apocalyptic wasteland. Stomp through collapsed cities, blast waves of enemies and face bosses that need a lesson in manners. Keep walking. Keep shooting. Keep getting stronger.\n\nMERGE YOUR WAY TO MAYHEM\n\nBuy guns and merge identical weapons into something bigger, louder and deadlier. Turn a humble pea-shooter into devastating firepower. Unlock Auto Buy and Auto Merge to keep your arsenal growing.\n\nBUILD THE ULTIMATE MECH\n\nUpgrade your Armor, Chassis, Hydraulics, Power Cell, Shield, Cooling, Sensors",
-   "developer": "MAD PIXEL GAMES LTD",
+   "description": "Official Launch on October 30th\n\nThe perfect harmony of pixel action and idle RPG gameplay! Become a legend through stealthy and deadly combat.\n\nExperience the very best of idle RPG gameplay—even in the middle of your busy day!\nRaise an Assassin combines pixel action with idle RPG mechanics, delivering exhilarating battles and nonstop progression. Defeat enemies across a variety of battlefields, surpass your limits, and become the ultimate assassin!\n\n◎ Experience Nonstop Progression!\nDefeat monsters, collect currency, and grow stronger with up to 24 hours of offline rewards.\nWalk the path of a",
+   "developer": "HyeonJun choi",
    "rating": {
-    "value": 4.6,
-    "count": 9,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 16.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/idle-mecha-rider-merge-rpg/id6830503761",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/idle-mecha-rider-merge-rpg/id6830503761",
-   "updatedAt": "2026-12-16T01:20:57Z",
-   "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6775337835",
-   "kind": "store",
-   "name": "Cốt Vương Tập Sự AFK - OEG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/09/8d/bc098d5f-bf80-dbce-e319-9a488960a5bd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
-   "genres": [
-    "Games",
-    "Role-Playing"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-11-19",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Cốt Vương Tập Sự AFK - Sự phản công của cốt binh, từ bộ xương thành Ma Vương vực sâu! \n\nNgươi từng chỉ là cốt binh vô danh trên chiến trường; giờ đây, ngươi đã đội vương miện cốt vương, vung thanh kiếm xương cốt, dẫn đoàn quân vong linh chinh phạt thế giới! Đây là tựa game mobile dark fantasy kết hợp AFK, thẻ bài chiến thuật và xây dựng lãnh địa. Khi thần thánh là lời dối trá, trật tự mục nát, chúa tể bóng tối mới sẽ do chính tay bạn tạo nên!\n\n[Đặc sắc]\n\nPhúc lợi khủng x10 lượt miễn phí trọn đời\nĐầu game tặng ngay tướng SSS “Yêu Hồ” độc quyền, thắng ngay ở vạch xuất phát! Kèm phúc lợi \"rút thẻ",
-   "developer": "OEG STADIUM COMPANY LIMITED",
-   "rating": {
-    "value": 4.8,
-    "count": 2585,
+    "value": 5,
+    "count": 2,
     "by": "App Store"
    },
    "price": "Free",
    "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/c%E1%BB%91t-v%C6%B0%C6%A1ng-t%E1%BA%ADp-s%E1%BB%B1-afk-oeg/id6775337835",
+   "storeUrl": "https://apps.apple.com/vn/app/raise-an-assassin-idle-rpg/id6739772012",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/c%E1%BB%91t-v%C6%B0%C6%A1ng-t%E1%BA%ADp-s%E1%BB%B1-afk-oeg/id6775337835",
-   "updatedAt": "2026-12-02T02:12:16Z",
-   "firstSeenAt": "2026-12-05T19:58:55.124Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/raise-an-assassin-idle-rpg/id6739772012",
+   "updatedAt": "2026-12-29T10:06:23Z",
+   "firstSeenAt": "2026-12-12T05:20:29.205Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6835444082",
@@ -3405,7 +3366,7 @@
    "developer": "Game Duo Co.,Ltd.",
    "rating": {
     "value": 4.7,
-    "count": 406,
+    "count": 429,
     "by": "App Store"
    },
    "price": "Free",
@@ -3415,7 +3376,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/soul-stealer-devouring-blade/id6835444082",
    "updatedAt": "2026-12-25T05:06:54Z",
    "firstSeenAt": "2026-12-08T23:14:16.701Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6772253180",
@@ -3467,7 +3428,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/xianpath-idle-ascension/id6772253180",
    "updatedAt": "2026-11-29T19:58:02Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6741555643",
@@ -3516,7 +3477,91 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gunztower-pixel-dungeon-rpg/id6741555643",
    "updatedAt": "2026-12-29T04:22:46Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6804618149",
+   "kind": "store",
+   "name": "Fantamon: Idle RPG-Funtap",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/84/99/f0849932-1dee-53d1-9f47-c1a2d9da076e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
+   "genres": [
+    "Games",
+    "Role-Playing",
+    "Adventure"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-12-04",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "JA",
+    "ZH",
+    "TH",
+    "ZH",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "Xin chào, các nhà thách đấu toàn cầu! Bạn đã sẵn sàng lập đội với user từ Tokyo đến Texas chưa? \nTrong Fantamon: Idle RPG, bạn sẽ tham gia server toàn cầu, tranh tài thứ hạng và sát cánh cùng tổ đội 4 người-không rào cản ngôn ngữ, chỉ có niềm vui và sự kịch tính!\nChào mừng đến Fantamon: Idle RPG-Nơi “idle” không có nghĩa “đơn độc”! \n \nCùng nhau, FANTA! \n \nMÁY CHỦ TOÀN CẦU=SÔI ĐỘNG, KHÔNG NGỪNG CHIẾN ĐẤU\n• Tranh hạng toàn cầu và đánh bại đối thủ mọi múi giờ!\n•Lập đội hình 4 người-kết hợp vai trò, đổi chiến thuật linh hoạt và chinh phục mọi vùng đất, vừa chơi vừa trò chuyện Chat (Emoji là ngôn n",
+   "developer": "RED RIVER DIGITAL TECHNOLOGY DEVELOPMENT JOINT STOCK COMPANY",
+   "rating": {
+    "value": 4.8,
+    "count": 102,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/fantamon-idle-rpg-funtap/id6804618149",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/fantamon-idle-rpg-funtap/id6804618149",
+   "updatedAt": "2026-12-04T10:27:37Z",
+   "firstSeenAt": "2026-12-07T06:46:07.177Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6775337835",
+   "kind": "store",
+   "name": "Cốt Vương Tập Sự AFK - OEG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/09/8d/bc098d5f-bf80-dbce-e319-9a488960a5bd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "genre": "Role-Playing",
+   "genres": [
+    "Games",
+    "Role-Playing"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-19",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "Cốt Vương Tập Sự AFK - Sự phản công của cốt binh, từ bộ xương thành Ma Vương vực sâu! \n\nNgươi từng chỉ là cốt binh vô danh trên chiến trường; giờ đây, ngươi đã đội vương miện cốt vương, vung thanh kiếm xương cốt, dẫn đoàn quân vong linh chinh phạt thế giới! Đây là tựa game mobile dark fantasy kết hợp AFK, thẻ bài chiến thuật và xây dựng lãnh địa. Khi thần thánh là lời dối trá, trật tự mục nát, chúa tể bóng tối mới sẽ do chính tay bạn tạo nên!\n\n[Đặc sắc]\n\nPhúc lợi khủng x10 lượt miễn phí trọn đời\nĐầu game tặng ngay tướng SSS “Yêu Hồ” độc quyền, thắng ngay ở vạch xuất phát! Kèm phúc lợi \"rút thẻ",
+   "developer": "OEG STADIUM COMPANY LIMITED",
+   "rating": {
+    "value": 4.8,
+    "count": 2585,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/c%E1%BB%91t-v%C6%B0%C6%A1ng-t%E1%BA%ADp-s%E1%BB%B1-afk-oeg/id6775337835",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/c%E1%BB%91t-v%C6%B0%C6%A1ng-t%E1%BA%ADp-s%E1%BB%B1-afk-oeg/id6775337835",
+   "updatedAt": "2026-12-02T02:12:16Z",
+   "firstSeenAt": "2026-12-05T19:58:55.124Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6812604943",
@@ -3567,52 +3612,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/5-minute-hero-roguelite-rpg/id6812604943",
    "updatedAt": "2026-12-28T00:19:06Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6804618149",
-   "kind": "store",
-   "name": "Fantamon: Idle RPG-Funtap",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/84/99/f0849932-1dee-53d1-9f47-c1a2d9da076e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
-   "genres": [
-    "Games",
-    "Role-Playing",
-    "Adventure"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-04",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "JA",
-    "ZH",
-    "TH",
-    "ZH",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Xin chào, các nhà thách đấu toàn cầu! Bạn đã sẵn sàng lập đội với user từ Tokyo đến Texas chưa? \nTrong Fantamon: Idle RPG, bạn sẽ tham gia server toàn cầu, tranh tài thứ hạng và sát cánh cùng tổ đội 4 người-không rào cản ngôn ngữ, chỉ có niềm vui và sự kịch tính!\nChào mừng đến Fantamon: Idle RPG-Nơi “idle” không có nghĩa “đơn độc”! \n \nCùng nhau, FANTA! \n \nMÁY CHỦ TOÀN CẦU=SÔI ĐỘNG, KHÔNG NGỪNG CHIẾN ĐẤU\n• Tranh hạng toàn cầu và đánh bại đối thủ mọi múi giờ!\n•Lập đội hình 4 người-kết hợp vai trò, đổi chiến thuật linh hoạt và chinh phục mọi vùng đất, vừa chơi vừa trò chuyện Chat (Emoji là ngôn n",
-   "developer": "RED RIVER DIGITAL TECHNOLOGY DEVELOPMENT JOINT STOCK COMPANY",
-   "rating": {
-    "value": 4.8,
-    "count": 102,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/fantamon-idle-rpg-funtap/id6804618149",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/fantamon-idle-rpg-funtap/id6804618149",
-   "updatedAt": "2026-12-04T10:27:37Z",
-   "firstSeenAt": "2026-12-07T06:46:07.177Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6804233701",
@@ -3642,7 +3642,7 @@
    "developer": "Alphaquest Games LTDA",
    "rating": {
     "value": 4.9,
-    "count": 61,
+    "count": 69,
     "by": "App Store"
    },
    "price": "Free",
@@ -3652,7 +3652,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/loot-guild-idle-rpg/id6804233701",
    "updatedAt": "2026-12-26T07:46:11Z",
    "firstSeenAt": "2026-12-11T05:27:19.132Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6824882284",
@@ -3705,7 +3705,87 @@
    "sourceUrl": "https://apps.apple.com/vn/app/strixel-foodie-haven/id6824882284",
    "updatedAt": "2026-12-12T19:01:51Z",
    "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6814373193",
+   "kind": "store",
+   "name": "Thế giới nước sinh tồn",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/dd/1a/e5dd1a5a-2a05-995b-dac7-fb02c218b815/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Strategy",
+   "genres": [
+    "Games",
+    "Strategy",
+    "Simulation"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-15",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "Bè của bạn chính là nơi trú ẩn cuối cùng. Hãy nhặt nhạnh, khám phá và sinh tồn qua trận đại hồng thủy tận thế!\n\nHệ sinh thái toàn cầu đã sụp đổ. Thế giới hiện đại đã bị nhấn chìm hoàn toàn bởi đại dương vô tận, không chút khoan nhượng. Bạn và gia đình là những người may mắn sống sót — nhưng trong thế giới không còn đất liền này, các bạn chỉ còn biết bám víu vào một chiếc bè mong manh, trôi dạt vô định.\n\n[Nhặt Nhạnh. Sinh Tồn. Xây Dựng!]\nCủng Cố Pháo Đài Nổi Của Bạn — Thu thập mọi mảnh vụn trôi dạt mà bạn tìm thấy để gia cố nơi trú ẩn duy nhất trước cơn thịnh nộ của biển cả.\nChinh Phục Vực Sâu ",
+   "developer": "KAN ONLINE ENTERTAINMENT JOINT STOCK COMPANY",
+   "rating": {
+    "value": 4.7,
+    "count": 5099,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/th%E1%BA%BF-gi%E1%BB%9Bi-n%C6%B0%E1%BB%9Bc-sinh-t%E1%BB%93n/id6814373193",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/th%E1%BA%BF-gi%E1%BB%9Bi-n%C6%B0%E1%BB%9Bc-sinh-t%E1%BB%93n/id6814373193",
+   "updatedAt": "2026-12-28T11:45:33Z",
+   "firstSeenAt": "2026-11-28T06:44:54.271Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6799410081",
+   "kind": "store",
+   "name": "Bathhouse Tycoon: Korean Spa",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/f4/1b/58f41b72-4844-e4ce-ed4e-2ec4b2836038/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "genre": "Simulation",
+   "genres": [
+    "Games",
+    "Simulation",
+    "Casual"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-17",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "A neighbourhood bathhouse with just two hot tubs. Spend your takings to add a bulgama kiln, a diner and a sleeping room, expand your building, and grow past a water park into a full spa land.\n\n[Expand across 7 stages]\nStart as a local bathhouse and unlock a jjimjilbang, men's and women's saunas, body scrubs and massages, family lounges, a water park and finally a spa land. Each stage widens the building and opens new facilities. Even locked facilities appear in the shop, so your next goal is always in sight.\n\n[Build where the queues form]\nSome guests only soak, others sweat in the bulgama and ",
+   "developer": "Dumb Game Lab",
+   "rating": {
+    "value": 4.2,
+    "count": 10,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/bathhouse-tycoon-korean-spa/id6799410081",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/bathhouse-tycoon-korean-spa/id6799410081",
+   "updatedAt": "2026-12-24T06:20:20Z",
+   "firstSeenAt": "2026-11-26T21:02:34.225Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6820257271",
@@ -3756,87 +3836,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/needle-tycoon-idle-factory/id6820257271",
    "updatedAt": "2026-12-22T16:37:51Z",
    "firstSeenAt": "2026-12-23T05:06:33.629Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6814373193",
-   "kind": "store",
-   "name": "Thế giới nước sinh tồn",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/dd/1a/e5dd1a5a-2a05-995b-dac7-fb02c218b815/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Strategy",
-   "genres": [
-    "Games",
-    "Strategy",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-15",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Bè của bạn chính là nơi trú ẩn cuối cùng. Hãy nhặt nhạnh, khám phá và sinh tồn qua trận đại hồng thủy tận thế!\n\nHệ sinh thái toàn cầu đã sụp đổ. Thế giới hiện đại đã bị nhấn chìm hoàn toàn bởi đại dương vô tận, không chút khoan nhượng. Bạn và gia đình là những người may mắn sống sót — nhưng trong thế giới không còn đất liền này, các bạn chỉ còn biết bám víu vào một chiếc bè mong manh, trôi dạt vô định.\n\n[Nhặt Nhạnh. Sinh Tồn. Xây Dựng!]\nCủng Cố Pháo Đài Nổi Của Bạn — Thu thập mọi mảnh vụn trôi dạt mà bạn tìm thấy để gia cố nơi trú ẩn duy nhất trước cơn thịnh nộ của biển cả.\nChinh Phục Vực Sâu ",
-   "developer": "KAN ONLINE ENTERTAINMENT JOINT STOCK COMPANY",
-   "rating": {
-    "value": 4.7,
-    "count": 5064,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/th%E1%BA%BF-gi%E1%BB%9Bi-n%C6%B0%E1%BB%9Bc-sinh-t%E1%BB%93n/id6814373193",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/th%E1%BA%BF-gi%E1%BB%9Bi-n%C6%B0%E1%BB%9Bc-sinh-t%E1%BB%93n/id6814373193",
-   "updatedAt": "2026-12-28T11:45:33Z",
-   "firstSeenAt": "2026-11-28T06:44:54.271Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6799410081",
-   "kind": "store",
-   "name": "Bathhouse Tycoon: Korean Spa",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/f4/1b/58f41b72-4844-e4ce-ed4e-2ec4b2836038/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-   "genre": "Simulation",
-   "genres": [
-    "Games",
-    "Simulation",
-    "Casual"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-17",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "A neighbourhood bathhouse with just two hot tubs. Spend your takings to add a bulgama kiln, a diner and a sleeping room, expand your building, and grow past a water park into a full spa land.\n\n[Expand across 7 stages]\nStart as a local bathhouse and unlock a jjimjilbang, men's and women's saunas, body scrubs and massages, family lounges, a water park and finally a spa land. Each stage widens the building and opens new facilities. Even locked facilities appear in the shop, so your next goal is always in sight.\n\n[Build where the queues form]\nSome guests only soak, others sweat in the bulgama and ",
-   "developer": "Dumb Game Lab",
-   "rating": {
-    "value": 4.2,
-    "count": 10,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/bathhouse-tycoon-korean-spa/id6799410081",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/bathhouse-tycoon-korean-spa/id6799410081",
-   "updatedAt": "2026-12-24T06:20:20Z",
-   "firstSeenAt": "2026-11-26T21:02:34.225Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6802593257",
@@ -3876,7 +3876,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/idle-crystal-clicker/id6802593257",
    "updatedAt": "2026-11-30T23:24:32Z",
    "firstSeenAt": "2026-12-02T10:18:57.020Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6841007705",
@@ -3912,7 +3912,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/idle-rocket-launchpad/id6841007705",
    "updatedAt": "2026-12-24T05:50:10Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6820452501",
@@ -3956,7 +3956,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/yaksha-hunter-yokai-idle-rpg/id6820452501",
    "updatedAt": "2026-12-13T03:28:05Z",
    "firstSeenAt": "2026-12-08T23:14:16.701Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6836327122",
@@ -3996,7 +3996,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gas-station-simulator-idle/id6836327122",
    "updatedAt": "2026-12-24T08:32:38Z",
    "firstSeenAt": "2026-12-06T06:17:26.925Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6776496278",
@@ -4036,7 +4036,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/idle-td-ph%C3%B2ng-th%E1%BB%A7-h%E1%BA%AFc-%C3%A1m/id6776496278",
    "updatedAt": "2026-12-21T20:48:59Z",
    "firstSeenAt": "2026-11-29T20:01:52.360Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6757416717",
@@ -4078,7 +4078,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/grim-reaper-idle-medieval-arc/id6757416717",
    "updatedAt": "2026-12-17T05:03:10Z",
    "firstSeenAt": "2026-11-28T06:44:54.271Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818543669",
@@ -4116,7 +4116,7 @@
    "developer": "HYPERCELL SIA",
    "rating": {
     "value": 4.5,
-    "count": 43,
+    "count": 46,
     "by": "App Store"
    },
    "price": "Free",
@@ -4126,13 +4126,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/train-empire-idle-tycoon/id6818543669",
    "updatedAt": "2026-12-18T20:54:34Z",
    "firstSeenAt": "2026-11-29T06:05:24.691Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6819245956",
    "kind": "store",
    "name": "Coins Clicker Idle Collector",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/7b/25/537b25c5-6a40-1319-ce58-e2dd2e31b189/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/97/ba/6497ba0c-b6a8-ce5e-1bbf-46b12a0535c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Simulation",
    "genres": [
     "Games",
@@ -4157,7 +4157,7 @@
    "developer": "Dead Pixel",
    "rating": {
     "value": 4.8,
-    "count": 35,
+    "count": 37,
     "by": "App Store"
    },
    "price": "Free",
@@ -4165,9 +4165,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/coins-clicker-idle-collector/id6819245956",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/coins-clicker-idle-collector/id6819245956",
-   "updatedAt": "2026-12-11T20:19:23Z",
+   "updatedAt": "2026-12-29T08:31:00Z",
    "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6801753585",
@@ -4221,7 +4221,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/abyss-crawler-idle-loot-rpg/id6801753585",
    "updatedAt": "2026-12-11T07:45:05Z",
    "firstSeenAt": "2026-11-01T12:38:08.439Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6806210317",
@@ -4265,51 +4265,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/traffic-flow-idle-tycoon-game/id6806210317",
    "updatedAt": "2026-12-10T14:25:50Z",
    "firstSeenAt": "2026-12-22T18:52:38.161Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6844481112",
-   "kind": "store",
-   "name": "Bowling & Games - Idle Tycoon",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/25/98/da259876-2f9c-23ef-7be6-5ce8ffe15754/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Sports",
-   "genres": [
-    "Games",
-    "Sports",
-    "Entertainment",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-14",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "FR",
-    "DE",
-    "JA",
-    "KO",
-    "ZH",
-    "ES",
-    "ZH"
-   ],
-   "supportsVietnamese": false,
-   "description": "Run your own bowling alley in Bowling & Games - Idle Tycoon, the idle tycoon game where every strike pays. Start with one lane, open more, and grow a small alley into a family fun center full of darts, pool, arcade games, laser tag, and mini golf.\n\nCustomers walk in, rent shoes, bowl a game, grab a snack, and play the attractions. Every step earns cash. Tap a station to level it up, and watch the pins fly and the money roll in, even while you are away.\n\nOpen all six lanes\nUnlock lane after lane and level each one up. Speed doubles at levels 25, 50, and 100. A strike earns a tip on top of the g",
-   "developer": "Gryphon Games UG (haftungsbeschrankt)",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/bowling-games-idle-tycoon/id6844481112",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/bowling-games-idle-tycoon/id6844481112",
-   "updatedAt": "2026-12-24T07:34:38Z",
-   "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6811132548",
@@ -4356,7 +4312,51 @@
    "sourceUrl": "https://apps.apple.com/vn/app/idle-blade-smith-forge-rpg/id6811132548",
    "updatedAt": "2026-12-27T15:46:14Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6844481112",
+   "kind": "store",
+   "name": "Bowling & Games - Idle Tycoon",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/25/98/da259876-2f9c-23ef-7be6-5ce8ffe15754/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Sports",
+   "genres": [
+    "Games",
+    "Sports",
+    "Entertainment",
+    "Simulation"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-12-14",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "JA",
+    "KO",
+    "ZH",
+    "ES",
+    "ZH"
+   ],
+   "supportsVietnamese": false,
+   "description": "Run your own bowling alley in Bowling & Games - Idle Tycoon, the idle tycoon game where every strike pays. Start with one lane, open more, and grow a small alley into a family fun center full of darts, pool, arcade games, laser tag, and mini golf.\n\nCustomers walk in, rent shoes, bowl a game, grab a snack, and play the attractions. Every step earns cash. Tap a station to level it up, and watch the pins fly and the money roll in, even while you are away.\n\nOpen all six lanes\nUnlock lane after lane and level each one up. Speed doubles at levels 25, 50, and 100. A strike earns a tip on top of the g",
+   "developer": "Gryphon Games UG (haftungsbeschrankt)",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/bowling-games-idle-tycoon/id6844481112",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/bowling-games-idle-tycoon/id6844481112",
+   "updatedAt": "2026-12-24T07:34:38Z",
+   "firstSeenAt": "2026-12-21T04:27:33.640Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6779201235",
@@ -4403,7 +4403,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/superstore-story-3d/id6779201235",
    "updatedAt": "2026-12-27T10:00:20Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6805968262",
@@ -4450,7 +4450,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/ore-mining-refining/id6805968262",
    "updatedAt": "2026-12-17T13:16:59Z",
    "firstSeenAt": "2026-12-29T06:16:06.915Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6754907099",
@@ -4489,43 +4489,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/world-war-clash-strategy-game/id6754907099",
    "updatedAt": "2026-12-21T16:40:37Z",
    "firstSeenAt": "2026-12-12T05:20:29.205Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6838865946",
-   "kind": "store",
-   "name": "Hudut: World Conquest Strategy",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/47/cc/7047cc45-da62-69cd-35fd-966319d3e4ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Simulation",
-   "genres": [
-    "Games",
-    "Simulation",
-    "Strategy"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-09",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Lead a nation on a real world map and shape history in Hudut, a turn-based grand strategy game. Pick any of 190 countries, grow your economy, raise armies, forge alliances and redraw the borders of the world, one province at a time.\n\nA REAL WORLD MAP\n• 190 countries, over 1,800 land provinces and 1,600 sea zones\n• Real geography with relief, rivers, coasts and capitals\n• Every country starts with realistic population, economy and army size: small nations are weak, great powers are strong\n• Conquer Europe, Asia, Africa, the Americas and Oceania\n\nTURN-BASED WAR STRATEGY\n• Plan your moves, then w",
-   "developer": "Emin Zakizada",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/hudut-world-conquest-strategy/id6838865946",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/hudut-world-conquest-strategy/id6838865946",
-   "updatedAt": "2026-12-24T12:19:17Z",
-   "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834095085",
@@ -4565,7 +4529,104 @@
    "sourceUrl": "https://apps.apple.com/vn/app/frontline-real-time-strategy/id6834095085",
    "updatedAt": "2026-12-29T05:22:03Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6826324220",
+   "kind": "store",
+   "name": "Horde Rush",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/83/2a/75832aeb-d41c-e73c-80b0-000246c22a34/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Action",
+   "genres": [
+    "Games",
+    "Action",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-03",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "JA",
+    "KO",
+    "ZH",
+    "ES",
+    "ZH"
+   ],
+   "supportsVietnamese": false,
+   "description": "The orcs are coming. Thousands of them.\n\nIn Horde Rush, an endless orc horde floods through the gates at the top of a canyon and rushes for your base. \nEvery orc that gets through costs you. \nYour job: build an army that holds the line.\n\nHOLD THE CANYON\nThe horde moves like a living flood. It squeezes through narrow passes, splits around rocks and piles up against your soldiers. Place your army where it counts and watch the line hold as wave after wave crashes into it.\n\nBUILD YOUR ARMY\nStart with a handful of warriors and grow a real army. Earn gold from every orc you defeat and spend it on mo",
+   "developer": "LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONIM SIRKETI",
+   "rating": {
+    "value": 4.9,
+    "count": 75,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/horde-rush/id6826324220",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/horde-rush/id6826324220",
+   "updatedAt": "2026-12-23T15:22:25Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6835928487",
+   "kind": "store",
+   "name": "Warsweeper: Orc Strategy",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/75/af/5b75af54-8f9d-1078-42c6-48ea95a22b7f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Puzzle",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-18",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "PL",
+    "PT",
+    "RU",
+    "ZH",
+    "ES",
+    "ZH",
+    "TR",
+    "UK"
+   ],
+   "supportsVietnamese": false,
+   "description": "What if Minesweeper met an old-school fantasy strategy game? That is Warsweeper.\n\nIt is a real-time strategy game (RTS) played on a minesweeper grid. You lead an orc clan into a land swarming with the undead. Your workers dig up grey tiles, numbers warn you what is hiding nearby, and your warriors smash it.\n\nWarchief Urgak dreamed of the borderlands in ruins, with the dead walking there. Now the clan is on the march to learn who woke them.\n\nNUMBERS ARE YOUR SCOUTS\n• A number counts what hides in the eight tiles around it.\n• Its color shows what lurks there: graves, a crypt or the Bone Dragon.\n",
+   "developer": "EVRIKA GAMES LLC-FZ",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 16.4+",
+   "storeUrl": "https://apps.apple.com/vn/app/warsweeper-orc-strategy/id6835928487",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/warsweeper-orc-strategy/id6835928487",
+   "updatedAt": "2026-12-25T15:08:59Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6812985528",
@@ -4638,53 +4699,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/brain-puzzles-tricky-prankster/id6812985528",
    "updatedAt": "2026-12-16T12:24:47Z",
    "firstSeenAt": "2026-11-26T21:02:34.225Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6849865387",
-   "kind": "store",
-   "name": "Cake Puzzle Torture: Block Fit",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/c6/00/e9c60040-c2c5-6e72-a189-68490591c361/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-   "genre": "Casual",
-   "genres": [
-    "Games",
-    "Casual",
-    "Puzzle"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-21",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "This puzzle game tortures its cakes… and they have feelings about it!\n\nCake Puzzle Torture is a cute block puzzle with a dark sense of humor. Drag colorful cake blocks into the tray, slice the ones that are too big with your knife, and throw the leftovers in the bin. Every cake has a face – they giggle, blush, panic and cry when the knife comes close. Can you fill the tray without feeling a little guilty?\n\nHOW TO PLAY\n• Drag cake blocks into the tray to fill every square\n• Too big? Grab the knife and cut the block into smaller pieces\n• Leftover pieces go into the bin\n• Fill the whole tray to w",
-   "developer": "Nguyen Van Luong",
-   "rating": {
-    "value": 4.8,
-    "count": 111,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/cake-puzzle-torture-block-fit/id6849865387",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/cake-puzzle-torture-block-fit/id6849865387",
-   "updatedAt": "2026-12-24T21:56:18Z",
-   "firstSeenAt": "2026-12-26T17:26:39.886Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6802597830",
    "kind": "store",
    "name": "Amochiroom Puzzle - Room Sort",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/4d/e1/a34de12d-f6ff-7a79-7e12-bb9b8f6a2995/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/4e/b7/a44eb7e9-a03d-d140-46a1-ecf32bc05c1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Puzzle",
    "genres": [
     "Games",
@@ -4759,7 +4780,7 @@
    "developer": "红霞 李",
    "rating": {
     "value": 4.4,
-    "count": 384,
+    "count": 398,
     "by": "App Store"
    },
    "price": "Free",
@@ -4767,15 +4788,15 @@
    "storeUrl": "https://apps.apple.com/vn/app/amochiroom-puzzle-room-sort/id6802597830",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/amochiroom-puzzle-room-sort/id6802597830",
-   "updatedAt": "2026-12-29T05:37:42Z",
+   "updatedAt": "2026-12-29T19:26:03Z",
    "firstSeenAt": "2026-12-04T13:09:42.980Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6849656493",
    "kind": "store",
    "name": "Cut & Fit: Living Block Puzzle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/14/c6/5614c650-05ae-49be-813e-cde4dcf3bccf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/54/73/2a54738a-c260-cd64-cb17-e575d26d605b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "genre": "Puzzle",
    "genres": [
     "Games",
@@ -4805,8 +4826,8 @@
    "description": "They're cute. They have faces. And they REALLY don't want to meet your scissors.\n\nWelcome to Cut & Fit, the cute block torture puzzle that's taking over everyone's feed. Drag living wooden blocks into the tray, cut the ones that don't fit, and toss the leftovers in the trash bin. Easy rules, tricky puzzles, and little block faces that react to everything you do.\n\nHOW TO PLAY\n• Drag the blocks into the wooden tray until every square is filled\n• Blocks can't rotate, so study every shape carefully\n• Block too big? Snip it with the scissors along a seam\n• Tray full? Drag every leftover block into ",
    "developer": "Atoub Lotfi",
    "rating": {
-    "value": 4.7,
-    "count": 45,
+    "value": 4.5,
+    "count": 55,
     "by": "App Store"
    },
    "price": "Free",
@@ -4814,9 +4835,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/cut-fit-living-block-puzzle/id6849656493",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/cut-fit-living-block-puzzle/id6849656493",
-   "updatedAt": "2026-12-25T15:43:54Z",
+   "updatedAt": "2026-12-29T01:06:57Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6836696554",
@@ -4857,7 +4878,62 @@
    "sourceUrl": "https://apps.apple.com/vn/app/catmino-cozy-cat-puzzle/id6836696554",
    "updatedAt": "2026-11-19T18:31:12Z",
    "firstSeenAt": "2026-12-26T17:26:39.886Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6814395879",
+   "kind": "store",
+   "name": "Wool Connect: Knit Sort Puzzle",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/b5/0a/44b50ae2-d5e7-f4b0-a745-07f4eb1ddff3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Casual",
+   "genres": [
+    "Games",
+    "Casual",
+    "Puzzle"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-09",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "EN",
+    "FR",
+    "DE",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "PT",
+    "RU",
+    "ES",
+    "TH",
+    "ZH",
+    "TR",
+    "TW",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "A tangled skein of yarn can turn into a warm, knitted picture. With simple taps to sort colors, slow down and savor the calming moment when chaos becomes whole.\n\nWhen your finger lightly touches the screen, the tangled threads begin to fall into order: connect strands of the same color, consider the remaining space, and gradually reveal the hidden knitted image. There’s no urgent countdown — move at your own pace and enjoy both immediate calm and the steady satisfaction of progress.\nYou’ll love these details:\n· Tap-to-connect controls make the game intuitive to pick up — simple to play but wit",
+   "developer": "Arcloom., Ltd.",
+   "rating": {
+    "value": 4.9,
+    "count": 600,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 13.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/wool-connect-knit-sort-puzzle/id6814395879",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/wool-connect-knit-sort-puzzle/id6814395879",
+   "updatedAt": "2026-12-20T14:28:17Z",
+   "firstSeenAt": "2026-11-29T20:01:52.360Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6838766797",
@@ -4935,7 +5011,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/tidy-up-room-sort-puzzle/id6838766797",
    "updatedAt": "2026-12-28T18:28:52Z",
    "firstSeenAt": "2026-12-13T04:00:04.319Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6843985526",
@@ -4989,68 +5065,53 @@
    "sourceUrl": "https://apps.apple.com/vn/app/messy-room-tidy-up-game/id6843985526",
    "updatedAt": "2026-12-24T03:35:43Z",
    "firstSeenAt": "2026-12-19T04:16:12.466Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6814395879",
+   "id": "apple:6833381606",
    "kind": "store",
-   "name": "Wool Connect: Knit Sort Puzzle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/b5/0a/44b50ae2-d5e7-f4b0-a745-07f4eb1ddff3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Casual",
+   "name": "Room Tidy：Sort Puzzle",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/85/87/0b85877f-5e13-70ab-4cca-51dafc495660/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Games",
    "genres": [
-    "Games",
-    "Casual",
-    "Puzzle"
+    "Games"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-11-09",
+   "releaseDate": "2026-11-30",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "AR",
     "EN",
-    "FR",
-    "DE",
-    "ID",
-    "IT",
-    "JA",
-    "KO",
-    "PT",
-    "RU",
-    "ES",
-    "TH",
     "ZH",
-    "TR",
-    "TW",
-    "VI"
+    "ZH"
    ],
-   "supportsVietnamese": true,
-   "description": "A tangled skein of yarn can turn into a warm, knitted picture. With simple taps to sort colors, slow down and savor the calming moment when chaos becomes whole.\n\nWhen your finger lightly touches the screen, the tangled threads begin to fall into order: connect strands of the same color, consider the remaining space, and gradually reveal the hidden knitted image. There’s no urgent countdown — move at your own pace and enjoy both immediate calm and the steady satisfaction of progress.\nYou’ll love these details:\n· Tap-to-connect controls make the game intuitive to pick up — simple to play but wit",
-   "developer": "Arcloom., Ltd.",
+   "supportsVietnamese": false,
+   "description": "Welcome to Room Tidy: Sort Puzzle!\nReady to turn a messy space into a tidy and cozy room? Dive into a relaxing sorting puzzle where every item has its place!\nExplore piles of scattered belongings, find the right items and sort them into their matching boxes. But there's a little challenge: some items are hidden beneath others! Move the items on top to uncover what's underneath and complete each category.\nTake your time, think ahead and enjoy the satisfaction of putting everything in order!\n\n 【How to Play】\n- Sort Items: Find the items that match each category and place them into the correct box",
+   "developer": "TAPROMANCE PTE. LTD.",
    "rating": {
-    "value": 4.9,
-    "count": 558,
+    "value": 4.8,
+    "count": 53,
     "by": "App Store"
    },
    "price": "Free",
-   "requirements": "iOS 13.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/wool-connect-knit-sort-puzzle/id6814395879",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/room-tidy-sort-puzzle/id6833381606",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/wool-connect-knit-sort-puzzle/id6814395879",
-   "updatedAt": "2026-12-20T14:28:17Z",
-   "firstSeenAt": "2026-11-29T20:01:52.360Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/room-tidy-sort-puzzle/id6833381606",
+   "updatedAt": "2026-12-29T01:51:15Z",
+   "firstSeenAt": "2026-12-27T17:51:08.660Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6818054527",
    "kind": "store",
    "name": "Slice Away! - Physics Puzzle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/92/f2/7092f27d-aa72-12a8-05fe-0559a879790e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/37/74/4637740c-76d0-9b4b-025d-461a4f58118a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Puzzle",
    "genres": [
     "Games",
@@ -5074,7 +5135,7 @@
    "developer": "PICKCEL GAMES OYUN VE YAZILIM ANONIM SIRKETI",
    "rating": {
     "value": 4.7,
-    "count": 295,
+    "count": 301,
     "by": "App Store"
    },
    "price": "Free",
@@ -5082,49 +5143,164 @@
    "storeUrl": "https://apps.apple.com/vn/app/slice-away-physics-puzzle/id6818054527",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/slice-away-physics-puzzle/id6818054527",
-   "updatedAt": "2026-12-27T06:32:29Z",
+   "updatedAt": "2026-12-29T07:29:23Z",
    "firstSeenAt": "2026-12-05T06:31:18.511Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6833381606",
+   "id": "apple:6845510232",
    "kind": "store",
-   "name": "Room Tidy：Sort Puzzle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/86/46/798646ce-e15f-5e3e-63f2-701ae593bf39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Games",
+   "name": "Block Crusher - Puzzle Game",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/e3/0d/0ee30deb-7c7a-0209-0fd2-c7b248589825/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Puzzle",
    "genres": [
-    "Games"
+    "Games",
+    "Puzzle"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-11-30",
+   "releaseDate": "2026-12-14",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
+    "AR",
+    "BG",
+    "CS",
+    "DA",
+    "NL",
     "EN",
+    "FI",
+    "FR",
+    "DE",
+    "EL",
+    "HE",
+    "HI",
+    "HU",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "LV",
+    "LT",
+    "MS",
+    "NB",
+    "PL",
+    "PT",
+    "RO",
+    "RU",
+    "SR",
     "ZH",
-    "ZH"
+    "SK",
+    "ES",
+    "SV",
+    "TH",
+    "ZH",
+    "TR",
+    "UK",
+    "VI"
    ],
-   "supportsVietnamese": false,
-   "description": "Welcome to Room Tidy: Sort Puzzle!\nReady to turn a messy space into a tidy and cozy room? Dive into a relaxing sorting puzzle where every item has its place!\nExplore piles of scattered belongings, find the right items and sort them into their matching boxes. But there's a little challenge: some items are hidden beneath others! Move the items on top to uncover what's underneath and complete each category.\nTake your time, think ahead and enjoy the satisfaction of putting everything in order!\n\n 【How to Play】\n- Sort Items: Find the items that match each category and place them into the correct box",
-   "developer": "TAPROMANCE PTE. LTD.",
+   "supportsVietnamese": true,
+   "description": "Ready to test your mind with the ultimate color block challenge? Welcome to Block Crusher, an addictive and relaxing sliding puzzle game where every move counts!\n\nIf you love clever block jam mechanics, satisfying visual clears, and smart logic challenges, Block Crusher is your next daily obsession. Your goal is simple yet deeply strategic: slide each color block across the board, navigate tight corners, and guide them into their matching crushers to clear the grid.\n\nSounds easy? Think again! As you advance through hundreds of handcrafted levels, you will encounter locked gates, directional sl",
+   "developer": "Gamovation B.V.",
    "rating": {
-    "value": 4.7,
-    "count": 37,
+    "value": 5,
+    "count": 7,
     "by": "App Store"
    },
    "price": "Free",
    "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/room-tidy-sort-puzzle/id6833381606",
+   "storeUrl": "https://apps.apple.com/vn/app/block-crusher-puzzle-game/id6845510232",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/room-tidy-sort-puzzle/id6833381606",
-   "updatedAt": "2026-12-22T01:24:38Z",
-   "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/block-crusher-puzzle-game/id6845510232",
+   "updatedAt": "2026-12-29T19:23:43Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6831317859",
+   "kind": "store",
+   "name": "Tidy Room!",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Puzzle",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Casual"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-18",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "AZ",
+    "BG",
+    "MY",
+    "KM",
+    "HR",
+    "CS",
+    "DA",
+    "NL",
+    "EN",
+    "ET",
+    "FI",
+    "FR",
+    "DE",
+    "EL",
+    "HE",
+    "HI",
+    "HU",
+    "ID",
+    "IT",
+    "JA",
+    "KK",
+    "KO",
+    "LV",
+    "LT",
+    "MS",
+    "NB",
+    "PL",
+    "PT",
+    "RO",
+    "RU",
+    "SR",
+    "ZH",
+    "SK",
+    "SL",
+    "ES",
+    "SV",
+    "TH",
+    "ZH",
+    "TR",
+    "UK",
+    "UZ",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "A bedroom floor full of stray things. A kitchen counter lost under mugs. A study where nothing made it back to the shelf. Tidy Room! hands you the mess and a few baskets, and asks you to put it right.\n\nEach basket names what it wants. Hunt through the room, tap the right things, and watch the clutter disappear. Objects hide under other objects, so the fun is in the order: what do you pick up first?\n\nPlay at your own pace. There is no countdown, just a room that looks better every time you find the thing a basket asked for.\n\nWhat you will do\n• Explore illustrated rooms, from quiet studies to bu",
+   "developer": "Circle Games Teknoloji Anonim Sirketi",
+   "rating": {
+    "value": 4.6,
+    "count": 4017,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/tidy-room/id6831317859",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/tidy-room/id6831317859",
+   "updatedAt": "2026-12-22T13:32:56Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6798905825",
@@ -5162,7 +5338,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/minimuses/id6798905825",
    "updatedAt": "2026-10-31T12:29:48Z",
    "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822843308",
@@ -5202,7 +5378,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/my-dressmaker/id6822843308",
    "updatedAt": "2026-11-19T06:12:48Z",
    "firstSeenAt": "2026-11-16T05:16:35.850Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822764762",
@@ -5242,7 +5418,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gacha-story/id6822764762",
    "updatedAt": "2026-11-20T18:24:30Z",
    "firstSeenAt": "2026-11-26T07:15:45.842Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6761761522",
@@ -5298,7 +5474,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/pixel-defenders-merge-td-game/id6761761522",
    "updatedAt": "2026-12-22T05:27:35Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6754063550",
@@ -5339,7 +5515,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/lucky-pirates-ahoy/id6754063550",
    "updatedAt": "2026-12-02T23:42:11Z",
    "firstSeenAt": "2026-12-29T06:16:06.915Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6789188503",
@@ -5380,7 +5556,43 @@
    "sourceUrl": "https://apps.apple.com/vn/app/m%E1%BB%99ng-thi%C3%AAn-ki%E1%BA%BFm-digigames/id6789188503",
    "updatedAt": "2026-12-29T01:26:56Z",
    "firstSeenAt": "2026-10-30T12:39:56.566Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6808331835",
+   "kind": "store",
+   "name": "Tomo Gacha: Digital Sim World",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/d8/ab/a8d8abb1-b5f2-1991-3cf0-e732577cde06/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "genre": "Adventure",
+   "genres": [
+    "Games",
+    "Adventure",
+    "Simulation"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-09",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "Welcome to an amazing cozy life simulator set on the digital world of your dreams! Explore a vibrant cozy town, make friends with unique chibi avatar neighbors, discover their amazing stories, complete platformer challenges, and unlock all the secrets of this cozy world!\n\nGAMEPLAY: Explore, Jump & Help!\nFreedom to Explore: This amazing island world simulator  hides secrets, hidden crossing paths, and puzzles. Stroll down town streets, climb the highest points, and find every secret in this digital life sim!\nCozy Platforming: Test your skills with an amazing platformer! Overcome obstacles, jump",
+   "developer": "Marina Sharova",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 13.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/tomo-gacha-digital-sim-world/id6808331835",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/tomo-gacha-digital-sim-world/id6808331835",
+   "updatedAt": "2026-10-09T07:00:00Z",
+   "firstSeenAt": "2026-12-19T16:38:44.982Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6813287188",
@@ -5422,96 +5634,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/lucky-scoop-shop/id6813287188",
    "updatedAt": "2026-12-05T18:05:42Z",
    "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6808331835",
-   "kind": "store",
-   "name": "Tomo Gacha: Digital Sim World",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/d8/ab/a8d8abb1-b5f2-1991-3cf0-e732577cde06/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-   "genre": "Adventure",
-   "genres": [
-    "Games",
-    "Adventure",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-09",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Welcome to an amazing cozy life simulator set on the digital world of your dreams! Explore a vibrant cozy town, make friends with unique chibi avatar neighbors, discover their amazing stories, complete platformer challenges, and unlock all the secrets of this cozy world!\n\nGAMEPLAY: Explore, Jump & Help!\nFreedom to Explore: This amazing island world simulator  hides secrets, hidden crossing paths, and puzzles. Stroll down town streets, climb the highest points, and find every secret in this digital life sim!\nCozy Platforming: Test your skills with an amazing platformer! Overcome obstacles, jump",
-   "developer": "Marina Sharova",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 13.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/tomo-gacha-digital-sim-world/id6808331835",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/tomo-gacha-digital-sim-world/id6808331835",
-   "updatedAt": "2026-10-09T07:00:00Z",
-   "firstSeenAt": "2026-12-19T16:38:44.982Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6801368552",
-   "kind": "store",
-   "name": "Squishy Butter: Fidget Toy",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/fc/49/7afc49fd-1430-9bdc-6960-475f59a0baf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Casual",
-   "genres": [
-    "Games",
-    "Casual",
-    "Entertainment",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-09-05",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "ID",
-    "JA",
-    "PT",
-    "ES",
-    "TR",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Squish it. Feel it give.\n\nSquishy Butter is a 3D stick of butter that squishes like the real thing. Press it, hold it and watch it dent, then let go and watch it slowly come back. It's calm, oddly satisfying and always in your pocket.\n\nPULL RANDOM BUTTERS\nOpen a Dairy Delivery case to pull a butter you don't own yet: Galaxy, Stained Glass, Kintsugi, Lava and the rest of 390+ butters, from Common to Legendary. No duplicates: you only pull butters you don't have yet. Every butter looks different and squishes different.\n\nNUMBERED FOR YOU\nEvery pull is numbered in order and saved to your account. ",
-   "developer": "George Clinkscales",
-   "rating": {
-    "value": 3.7,
-    "count": 3,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/squishy-butter-fidget-toy/id6801368552",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/squishy-butter-fidget-toy/id6801368552",
-   "updatedAt": "2026-12-29T00:40:12Z",
-   "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6829385460",
    "kind": "store",
    "name": "Serenity Rising: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/5c/09/935c091f-924f-796f-b7e4-3fa4530e6c7e/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/fa/82/f2fa82c2-9979-bf42-ebae-fad7e5ed1211/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
    "genre": "Adventure",
    "genres": [
     "Games",
@@ -5543,9 +5672,60 @@
    "storeUrl": "https://apps.apple.com/vn/app/serenity-rising-idle-rpg/id6829385460",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/serenity-rising-idle-rpg/id6829385460",
-   "updatedAt": "2026-12-27T19:53:43Z",
+   "updatedAt": "2026-12-29T14:24:45Z",
    "firstSeenAt": "2026-12-21T20:52:40.003Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6829169286",
+   "kind": "store",
+   "name": "Red Pandadada: Idle RPG",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/41/98/fe41989a-315b-8ab0-8ba8-9d98be77d61a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+   "genre": "Casual",
+   "genres": [
+    "Games",
+    "Casual",
+    "Role-Playing",
+    "Entertainment"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-18",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "EN",
+    "FR",
+    "HI",
+    "ID",
+    "JA",
+    "KO",
+    "ZH",
+    "ES",
+    "ZH",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "Save the moldy Maple Forest with the red panda siblings!\n\nWalnut swings a bamboo staff, Maple throws fruit and Pine beats a drum to fight off the soggy Mold. They battle on their own while the game is open and keep earning Idle Rewards while it's closed. A cute, cozy idle RPG!\n\n■ Auto-battles that play themselves\n· The siblings fight on their own and clear round after round. Go even faster at 3x speed!\n· Idle Rewards pile up while the game is closed. Just come back and claim them.\n· Merge the fruit that grows in your basket into stronger fruit.\n\n■ From one sibling to three\n· Walnut starts out ",
+   "developer": "Jihyeong Jeon",
+   "rating": {
+    "value": 4.4,
+    "count": 7,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/red-pandadada-idle-rpg/id6829169286",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/red-pandadada-idle-rpg/id6829169286",
+   "updatedAt": "2026-12-29T06:27:26Z",
+   "firstSeenAt": "2026-12-21T20:52:40.003Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6813894016",
@@ -5630,58 +5810,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/duck-gacha-blind-box-clicker/id6813894016",
    "updatedAt": "2026-12-03T17:31:54Z",
    "firstSeenAt": "2026-12-19T16:38:44.982Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6829169286",
-   "kind": "store",
-   "name": "Red Pandadada: Idle RPG",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/f1/43/6ef1438c-6c3e-fe15-0656-90e2991306d4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-   "genre": "Casual",
-   "genres": [
-    "Games",
-    "Casual",
-    "Role-Playing",
-    "Entertainment"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-11-18",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "AR",
-    "EN",
-    "FR",
-    "HI",
-    "ID",
-    "JA",
-    "KO",
-    "ZH",
-    "ES",
-    "ZH",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Save the moldy Maple Forest with the red panda siblings!\n\nWalnut swings a bamboo staff, Maple throws fruit and Pine beats a drum to fight off the soggy Mold. They battle on their own while the game is open and keep earning Idle Rewards while it's closed. A cute, cozy idle RPG!\n\n■ Auto-battles that play themselves\n· The siblings fight on their own and clear round after round. Go even faster at 3x speed!\n· Idle Rewards pile up while the game is closed. Just come back and claim them.\n· Merge the fruit that grows in your basket into stronger fruit.\n\n■ From one sibling to three\n· Walnut starts out ",
-   "developer": "Jihyeong Jeon",
-   "rating": {
-    "value": 4.4,
-    "count": 7,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/red-pandadada-idle-rpg/id6829169286",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/red-pandadada-idle-rpg/id6829169286",
-   "updatedAt": "2026-12-20T02:46:52Z",
-   "firstSeenAt": "2026-12-21T20:52:40.003Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834285845",
@@ -5734,83 +5863,113 @@
    "sourceUrl": "https://apps.apple.com/vn/app/adventurer-idle-afk-voxel-rpg/id6834285845",
    "updatedAt": "2026-12-21T20:46:25Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6794839338",
+   "id": "apple:6801368552",
    "kind": "store",
-   "name": "GachaReel: OC Creator & Videos",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/24/59/8e245913-39bf-cc26-d328-f6b3c095f756/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Role-Playing",
+   "name": "Squishy Butter: Fidget Toy",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/fc/49/7afc49fd-1430-9bdc-6960-475f59a0baf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Casual",
    "genres": [
     "Games",
-    "Role-Playing",
-    "Graphics & Design"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-09-15",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN"
-   ],
-   "supportsVietnamese": false,
-   "description": "Create, customize, pose, and animate your own original characters with GachaReel.\n\nDesign every detail of your OC using an extensive collection of hairstyles, facial features, outfits, accessories, colors, and body customization tools. Start from a preset, create a character from scratch, generate a random design, or import a compatible character code.\n\nCREATE YOUR OC\n• Customize hair, face, body, outfits, and accessories\n• Adjust colors, outlines, highlights, and individual details\n• Choose from ready-made character presets\n• Import compatible character configuration codes\n• Save and manage m",
-   "developer": "Gacha Nebula Nox LLC",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/gachareel-oc-creator-videos/id6794839338",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/gachareel-oc-creator-videos/id6794839338",
-   "updatedAt": "2026-09-21T20:43:43Z",
-   "firstSeenAt": "2026-12-26T17:26:39.886Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6820105073",
-   "kind": "store",
-   "name": "CrashFlex: Car Crash Simulator",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/4f/3b/af4f3b69-6c1e-5e9c-8b0a-cb158318cbc3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Racing",
-   "genres": [
-    "Games",
-    "Racing",
+    "Casual",
+    "Entertainment",
     "Simulation"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-11-04",
+   "releaseDate": "2026-09-05",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "EN"
+    "EN",
+    "ID",
+    "JA",
+    "PT",
+    "ES",
+    "TR",
+    "VI"
    ],
-   "supportsVietnamese": false,
-   "description": "Real soft-body physics. No two crashes are ever the same.\n\nCrashFlex is a car crash simulator where every vehicle is built from hundreds of nodes and beams, simulated in real time. There are no canned damage animations: hit a wall at 120 km/h and the front folds exactly where it hit. The hood buckles, the doors spring open, the suspension bends and parts tear off. Crash the same car the same way twice and you get two different wrecks.\n\nDrive, drift, jump and crash in demolition derbies, downhill races, stunt parkour levels and three open-world sandbox maps.\n\n● REAL SOFT-BODY DAMAGE\n• Body pane",
-   "developer": "Tayyib Temizel",
+   "supportsVietnamese": true,
+   "description": "Squish it. Feel it give.\n\nSquishy Butter is a 3D stick of butter that squishes like the real thing. Press it, hold it and watch it dent, then let go and watch it slowly come back. It's calm, oddly satisfying and always in your pocket.\n\nPULL RANDOM BUTTERS\nOpen a Dairy Delivery case to pull a butter you don't own yet: Galaxy, Stained Glass, Kintsugi, Lava and the rest of 390+ butters, from Common to Legendary. No duplicates: you only pull butters you don't have yet. Every butter looks different and squishes different.\n\nNUMBERED FOR YOU\nEvery pull is numbered in order and saved to your account. ",
+   "developer": "George Clinkscales",
    "rating": {
-    "value": 4.9,
-    "count": 28,
+    "value": 3.7,
+    "count": 3,
     "by": "App Store"
    },
    "price": "Free",
    "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/crashflex-car-crash-simulator/id6820105073",
+   "storeUrl": "https://apps.apple.com/vn/app/squishy-butter-fidget-toy/id6801368552",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/crashflex-car-crash-simulator/id6820105073",
-   "updatedAt": "2026-12-22T20:25:17Z",
+   "sourceUrl": "https://apps.apple.com/vn/app/squishy-butter-fidget-toy/id6801368552",
+   "updatedAt": "2026-12-29T00:40:12Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6818465459",
+   "kind": "store",
+   "name": "Tank Busters: Cannon Battle",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/9f/f7/ea9ff7cf-54c1-01b4-996d-b2d588e5acc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Casual",
+   "genres": [
+    "Games",
+    "Casual",
+    "Entertainment",
+    "Action"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-17",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "EN",
+    "FR",
+    "DE",
+    "HI",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "PL",
+    "PT",
+    "RU",
+    "ZH",
+    "ES",
+    "TH",
+    "ZH",
+    "TR",
+    "UK",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "TANK BATTLES WHERE EVERYTHING BREAKS\n\nAim your cannon, choose the perfect angle, and fire! In Tank Busters, every shot can change the battlefield. Blast through walls, bring down towers, destroy bridges, and turn the environment against your opponent.\n\nJump into fast tank duels across colorful voxel arenas where there’s more than one way to win. Hit the enemy tank directly or use physics to create your own path to victory. Break their cover, open a new firing line, or collapse the structures around them.\n\nAIM, FIRE & OUTSMART YOUR RIVAL\n\nWinning takes more than firepower. Adjust your trajector",
+   "developer": "SayGames LTD",
+   "rating": {
+    "value": 4.6,
+    "count": 622,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/tank-busters-cannon-battle/id6818465459",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/tank-busters-cannon-battle/id6818465459",
+   "updatedAt": "2026-12-22T15:11:52Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834861550",
@@ -5852,7 +6011,7 @@
    "developer": "MEHMET AKIF CEYLAN",
    "rating": {
     "value": 4.9,
-    "count": 7,
+    "count": 9,
     "by": "App Store"
    },
    "price": "Free",
@@ -5862,69 +6021,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/cargo-van-simulator/id6834861550",
    "updatedAt": "2026-12-22T19:40:21Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6831924131",
-   "kind": "store",
-   "name": "Excavator Simulator: Infinity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/18/87/0b188732-70fe-41fe-e0e8-31a8de7b7e26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Casual",
-   "genres": [
-    "Games",
-    "Entertainment",
-    "Casual",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-07",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "AR",
-    "MY",
-    "NL",
-    "EN",
-    "FR",
-    "DE",
-    "HI",
-    "ID",
-    "IT",
-    "JA",
-    "KO",
-    "MS",
-    "PL",
-    "PT",
-    "RU",
-    "ZH",
-    "ES",
-    "TH",
-    "ZH",
-    "TR",
-    "UZ",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Excavator Simulator: Infinity is a 3D construction game where you operate real-feeling heavy machines. Dig with an excavator, fill the dump truck, push soil with a bulldozer and shape the land your way. No rush, no stress.\n\nHEAVY MACHINES\n• Excavators: tracked, wheeled, long reach, heavy class and a giant mining excavator\n• Backhoe loader, wheel loader, bulldozer, road roller and telehandler\n• Dump trucks you can drive: rigid, articulated and tractor-trailer\n• Snow plows, grader and salt spreader\n\nGAMEPLAY\n• Realistic sand, soil and gravel physics\n• 17 buckets: trench, rock, rake, sieve, heavy",
-   "developer": "Emre Solmaz",
-   "rating": {
-    "value": 3.9,
-    "count": 7,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/excavator-simulator-infinity/id6831924131",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/excavator-simulator-infinity/id6831924131",
-   "updatedAt": "2026-12-29T04:58:03Z",
-   "firstSeenAt": "2026-12-27T04:44:20.148Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6804765999",
@@ -5979,13 +6076,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/ai-life-simulator-life-sim/id6804765999",
    "updatedAt": "2026-12-23T17:14:35Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6746760369",
    "kind": "store",
    "name": "Everlife 2 - Life Simulator",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/d9/5c/70d95c3d-14e8-baf5-6d81-6e58821ccc49/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/52/05/e852054d-1cfb-3668-cfb8-b930e0a35adc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "genre": "Strategy",
    "genres": [
     "Games",
@@ -6029,9 +6126,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/everlife-2-life-simulator/id6746760369",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/everlife-2-life-simulator/id6746760369",
-   "updatedAt": "2026-12-16T11:41:11Z",
+   "updatedAt": "2026-12-29T14:20:41Z",
    "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6816245733",
@@ -6114,7 +6211,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/world-simulation-drive-fly/id6816245733",
    "updatedAt": "2026-12-12T19:16:28Z",
    "firstSeenAt": "2026-12-25T18:26:08.053Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6788307486",
@@ -6159,8 +6256,8 @@
    "description": "Let the frosty adventure begin!\n\nExplore a new icy battlefield! Capture Yeti sculptures, fight for supplies, and escape on a Snowy Owl before the area collapses. Then set off on a frosty tour to discover surprises and earn themed rewards!\n\n[Frozen Battlefield: Capture & Escape]\nBimasakti on Bermuda becomes a Frost Castle! Capture Yeti ice sculptures, collect supplies, and trigger the area's collapse. Catch an updraft and fly with a Snowy Owl across the battlefield. The Frost Castle also comes to CS, along with special themed weapons!\n\n[Frosty Tour: Roll for Rewards]\nComplete daily tasks to col",
    "developer": "THIEN BINH SOFTWARE SERVICE COMPANY LIMITED",
    "rating": {
-    "value": 4.1,
-    "count": 23076,
+    "value": 4.2,
+    "count": 23543,
     "by": "App Store"
    },
    "price": "Free",
@@ -6170,7 +6267,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/free-fire-vn/id6788307486",
    "updatedAt": "2026-12-16T03:32:05Z",
    "firstSeenAt": "2026-12-16T05:39:28.026Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834298648",
@@ -6200,7 +6297,7 @@
    "developer": "Mahesar iznan Abdillah",
    "rating": {
     "value": 4.4,
-    "count": 482,
+    "count": 490,
     "by": "App Store"
    },
    "price": "Free",
@@ -6210,7 +6307,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/drag-bike-201m-sunmori/id6834298648",
    "updatedAt": "2026-12-24T11:19:53Z",
    "firstSeenAt": "2026-11-30T06:46:23.058Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6761461013",
@@ -6260,7 +6357,7 @@
    "developer": "Digital Racers FZ-LLC",
    "rating": {
     "value": 4.8,
-    "count": 95,
+    "count": 99,
     "by": "App Store"
    },
    "price": "Free",
@@ -6270,7 +6367,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/gt-rivals-real-racing-sim/id6761461013",
    "updatedAt": "2026-12-23T07:15:37Z",
    "firstSeenAt": "2026-10-10T14:05:46.653Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6793816422",
@@ -6306,7 +6403,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/formula-ride/id6793816422",
    "updatedAt": "2026-12-15T20:01:09Z",
    "firstSeenAt": "2026-12-12T05:20:29.205Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6828433552",
@@ -6345,7 +6442,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/pocket-mania-track-racing/id6828433552",
    "updatedAt": "2026-12-27T13:53:27Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6817300565",
@@ -6384,13 +6481,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/ultimate-racing-street/id6817300565",
    "updatedAt": "2026-12-15T20:00:03Z",
    "firstSeenAt": "2026-11-30T06:46:23.058Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6843053859",
    "kind": "store",
    "name": "GAS Racing",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/a5/5a/bea55ae1-bbfd-3d5f-0388-e7ead31dc62b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/07/03/3107034c-1f89-9fc3-b994-bfb2050616e9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
    "genre": "Racing",
    "genres": [
     "Games",
@@ -6408,6 +6505,7 @@
     "App Store VN"
    ],
    "languages": [
+    "NL",
     "EN",
     "FR",
     "DE",
@@ -6431,9 +6529,9 @@
    "storeUrl": "https://apps.apple.com/vn/app/gas-racing/id6843053859",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/gas-racing/id6843053859",
-   "updatedAt": "2026-12-27T16:32:40Z",
+   "updatedAt": "2026-12-29T21:10:56Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834755723",
@@ -6474,7 +6572,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/prism-duel-monster-card-game/id6834755723",
    "updatedAt": "2026-12-22T19:49:06Z",
    "firstSeenAt": "2026-12-19T16:38:44.982Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6831818061",
@@ -6513,7 +6611,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/khmer-tien-len-card-game/id6831818061",
    "updatedAt": "2026-11-21T19:55:31Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6824372081",
@@ -6560,7 +6658,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/flipic-card-puzzle-journey/id6824372081",
    "updatedAt": "2026-12-19T21:46:25Z",
    "firstSeenAt": "2026-12-22T18:52:38.161Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6768233176",
@@ -6600,7 +6698,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/tarot-v%C4%A9nh-h%E1%BA%B1ng-th%E1%BA%A7n-ng%E1%BB%AF/id6768233176",
    "updatedAt": "2026-12-16T08:26:58Z",
    "firstSeenAt": "2026-12-12T05:20:29.205Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6848676204",
@@ -6631,7 +6729,7 @@
    "developer": "Idriscan Ocakdan",
    "rating": {
     "value": 4.6,
-    "count": 78,
+    "count": 86,
     "by": "App Store"
    },
    "price": "Free",
@@ -6641,7 +6739,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/live-war-ar-laser-tag/id6848676204",
    "updatedAt": "2026-12-26T21:58:44Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6804125055",
@@ -6700,7 +6798,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/jelly-cube-shooter/id6804125055",
    "updatedAt": "2026-12-22T20:03:21Z",
    "firstSeenAt": "2026-12-26T17:26:39.886Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822778070",
@@ -6755,7 +6853,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/critters-merge-tower-defense/id6822778070",
    "updatedAt": "2026-12-09T22:04:37Z",
    "firstSeenAt": "2026-12-08T01:28:13.045Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823951781",
@@ -6799,7 +6897,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/valeshard-hero-tower-defense/id6823951781",
    "updatedAt": "2026-12-21T20:39:35Z",
    "firstSeenAt": "2026-11-28T06:44:54.271Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6826515364",
@@ -6905,7 +7003,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/fortress-guard-tower-defense/id6826515364",
    "updatedAt": "2026-12-01T08:02:57Z",
    "firstSeenAt": "2026-12-23T05:06:33.629Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6826001664",
@@ -6958,7 +7056,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/night-watch-zombie-defence/id6826001664",
    "updatedAt": "2026-12-19T02:38:39Z",
    "firstSeenAt": "2026-12-16T05:39:28.026Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6806354022",
@@ -7009,7 +7107,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/inktower-idle-tower-defense/id6806354022",
    "updatedAt": "2026-10-24T18:44:42Z",
    "firstSeenAt": "2026-12-08T01:28:13.045Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6840026158",
@@ -7044,7 +7142,7 @@
    "developer": "Mamboo Entertainment ME FZ LLC",
    "rating": {
     "value": 4.8,
-    "count": 54,
+    "count": 56,
     "by": "App Store"
    },
    "price": "Free",
@@ -7054,91 +7152,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/hold-the-wall-zombie-defense/id6840026158",
    "updatedAt": "2026-12-02T16:23:54Z",
    "firstSeenAt": "2026-12-11T05:27:19.132Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6842032107",
-   "kind": "store",
-   "name": "Hold the Front: Tower Defense",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/a2/1c/5ea21c47-829f-6396-d74f-01bbf32a53cc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Action",
-   "genres": [
-    "Games",
-    "Action",
-    "Strategy"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-03",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "FR",
-    "DE",
-    "IT",
-    "PT",
-    "ES"
-   ],
-   "supportsVietnamese": false,
-   "description": "Hold the Front is a tower defense where you are on the battlefield too: you place the defences, and you drive your armoured vehicle through the fight. Solo offline, or online co-op for up to 3 players.\n\nThe Protectorate wants Larche Bridge back. Ten waves roll down on your command post: scouts, armoured cars, heavy tanks, then the Colonel himself. Odile warns you over the radio, Morvan turns the wrecks into guns.\n\nWHAT AWAITS YOU\n• 6 fronts of 10 waves: the bridge, the airfield, the docks, the snowy pass, the town, the canal.\n• 3 defences to place and upgrade through 3 levels: machine gun, ant",
-   "developer": "JULIEN DUVAL",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 16.4+",
-   "storeUrl": "https://apps.apple.com/vn/app/hold-the-front-tower-defense/id6842032107",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/hold-the-front-tower-defense/id6842032107",
-   "updatedAt": "2026-12-06T23:58:25Z",
-   "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6818578246",
-   "kind": "store",
-   "name": "Throne Defender: Tower Defense",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/5a/bb/015abbf8-a7cd-18ac-6cdd-94eac4bfd79a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Strategy",
-   "genres": [
-    "Games",
-    "Strategy",
-    "Adventure"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-27",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "DE",
-    "ES",
-    "TR"
-   ],
-   "supportsVietnamese": false,
-   "description": "Throne Defender is an offline tower defence game in a 3D medieval fantasy world, no Wi-Fi needed. Your castle is under siege: the Red Horde of orcs and goblins broke through the city gates overnight. Build towers along the road, upgrade them between waves, defend your castle and win back the kingdom, gate by gate. Made for fans of tower defence games, TD games, castle defence games and medieval war games.\n\nSIX FRONTS, 32 BATTLES\nRetake the four city gates on the Kingdom Front, then push out to the Valley, Island, Desert, Glacier and Volcano fronts. Face frost golems, a lava colossus and dragon",
-   "developer": "Mehmet Egeli",
-   "rating": {
-    "value": 5,
-    "count": 1,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/throne-defender-tower-defense/id6818578246",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/throne-defender-tower-defense/id6818578246",
-   "updatedAt": "2026-12-01T15:06:22Z",
-   "firstSeenAt": "2026-12-12T05:20:29.205Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6831693385",
@@ -7187,7 +7201,7 @@
    "developer": "SayGames LTD",
    "rating": {
     "value": 4.9,
-    "count": 35,
+    "count": 36,
     "by": "App Store"
    },
    "price": "Free",
@@ -7197,7 +7211,91 @@
    "sourceUrl": "https://apps.apple.com/vn/app/pachinko-rpg-tower-defense/id6831693385",
    "updatedAt": "2026-12-18T17:18:13Z",
    "firstSeenAt": "2026-12-16T05:39:28.026Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6842032107",
+   "kind": "store",
+   "name": "Hold the Front: Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/a2/1c/5ea21c47-829f-6396-d74f-01bbf32a53cc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Action",
+   "genres": [
+    "Games",
+    "Action",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-12-03",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "IT",
+    "PT",
+    "ES"
+   ],
+   "supportsVietnamese": false,
+   "description": "Hold the Front is a tower defense where you are on the battlefield too: you place the defences, and you drive your armoured vehicle through the fight. Solo offline, or online co-op for up to 3 players.\n\nThe Protectorate wants Larche Bridge back. Ten waves roll down on your command post: scouts, armoured cars, heavy tanks, then the Colonel himself. Odile warns you over the radio, Morvan turns the wrecks into guns.\n\nWHAT AWAITS YOU\n• 6 fronts of 10 waves: the bridge, the airfield, the docks, the snowy pass, the town, the canal.\n• 3 defences to place and upgrade through 3 levels: machine gun, ant",
+   "developer": "JULIEN DUVAL",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 16.4+",
+   "storeUrl": "https://apps.apple.com/vn/app/hold-the-front-tower-defense/id6842032107",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/hold-the-front-tower-defense/id6842032107",
+   "updatedAt": "2026-12-06T23:58:25Z",
+   "firstSeenAt": "2026-12-21T04:27:33.640Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6818578246",
+   "kind": "store",
+   "name": "Throne Defender: Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/5a/bb/015abbf8-a7cd-18ac-6cdd-94eac4bfd79a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Strategy",
+   "genres": [
+    "Games",
+    "Strategy",
+    "Adventure"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-27",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "DE",
+    "ES",
+    "TR"
+   ],
+   "supportsVietnamese": false,
+   "description": "Throne Defender is an offline tower defence game in a 3D medieval fantasy world, no Wi-Fi needed. Your castle is under siege: the Red Horde of orcs and goblins broke through the city gates overnight. Build towers along the road, upgrade them between waves, defend your castle and win back the kingdom, gate by gate. Made for fans of tower defence games, TD games, castle defence games and medieval war games.\n\nSIX FRONTS, 32 BATTLES\nRetake the four city gates on the Kingdom Front, then push out to the Valley, Island, Desert, Glacier and Volcano fronts. Face frost golems, a lava colossus and dragon",
+   "developer": "Mehmet Egeli",
+   "rating": {
+    "value": 5,
+    "count": 1,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/throne-defender-tower-defense/id6818578246",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/throne-defender-tower-defense/id6818578246",
+   "updatedAt": "2026-12-01T15:06:22Z",
+   "firstSeenAt": "2026-12-12T05:20:29.205Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6816168973",
@@ -7236,55 +7334,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/tower-fortress-castle-rpg/id6816168973",
    "updatedAt": "2026-12-17T01:38:30Z",
    "firstSeenAt": "2026-12-23T18:45:33.757Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6817509236",
-   "kind": "store",
-   "name": "Trenchline: Zombie Defence",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/82/cf/d582cfca-57fe-cce7-7d25-2f304c1ef7ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Action",
-   "genres": [
-    "Games",
-    "Action",
-    "Strategy"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-11-05",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "FR",
-    "DE",
-    "IT",
-    "JA",
-    "KO",
-    "ZH",
-    "ES",
-    "ZH"
-   ],
-   "supportsVietnamese": false,
-   "description": "The horde is coming. Your fortress is all that stands in its way.\n\nTrenchline is a zombie tower defense strategy game you can play offline: the horde comes at you across four battlefields, and you decide where the line holds. Build anywhere on the battlefield, upgrade as the waves grow, and call in airstrikes when the pressure gets too much.\n\nBUILD ANYWHERE\n• Riflemen you can march around the map, rapid-fire machine-gun towers, splash-damage cannons, and sandbags to funnel the horde\n• Drag to place, rotate sandbags, extend a wall in one tap\n• Zombies path around your walls: leave a gap and the",
-   "developer": "Keyao Zhu",
-   "rating": {
-    "value": 5,
-    "count": 6,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/trenchline-zombie-defence/id6817509236",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/trenchline-zombie-defence/id6817509236",
-   "updatedAt": "2026-12-16T19:43:12Z",
-   "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6805691988",
@@ -7368,13 +7418,13 @@
    "sourceUrl": "https://apps.apple.com/vn/app/merge-tower-defense-infinite/id6805691988",
    "updatedAt": "2026-11-25T08:00:10Z",
    "firstSeenAt": "2026-10-25T12:24:27.279Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823263630",
    "kind": "store",
    "name": "Last Warning: Tower Defense",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d6/0c/51d60cc9-665e-82c0-2d06-0a15deb9eacd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/40/90/a0409012-c6b3-cf31-9160-cc139b4bee8c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Casual",
    "genres": [
     "Games",
@@ -7399,7 +7449,7 @@
     "ES"
    ],
    "supportsVietnamese": false,
-   "description": "Cute aliens are racing toward Earth by the thousands. Command's orders are clear: build your defences, and nothing reaches the base.\n\nBut one of them is trying to tell you something before it falls...\n\nFollow the story of Last Warning through illustrated comics and messages from the battlefield.\n\nTOWER DEFENSE WITH A STORY\n• 190 levels across 6 chapters, from gentle first battles to very hard ones\n• Discover a new world and new heavy weapons in each chapter\n• Machine guns, Tesla coils, nitrogen sprayers, lookouts and crystal mines, each with upgrades\n• Research new choices for every building w",
+   "description": "Cute aliens are racing toward Earth by the thousands. Command's orders are clear: build your defences, and nothing reaches the base.\n\nBut one of them is trying to tell you something before it falls...\n\nFollow the story of Last Warning through illustrated comics and messages from the battlefield.\n\nTOWER DEFENSE WITH A STORY\n• 240 levels across 7 chapters, from gentle first battles to very hard ones\n• Discover a new world and new heavy weapons in each chapter\n• Machine guns, Tesla coils, nitrogen sprayers, lookouts and crystal mines, each with upgrades\n• Research new choices for every building w",
    "developer": "Safa Oz",
    "rating": {
     "value": 5,
@@ -7411,9 +7461,57 @@
    "storeUrl": "https://apps.apple.com/vn/app/last-warning-tower-defense/id6823263630",
    "source": "Apple App Store (iTunes API)",
    "sourceUrl": "https://apps.apple.com/vn/app/last-warning-tower-defense/id6823263630",
-   "updatedAt": "2026-12-22T22:16:10Z",
+   "updatedAt": "2026-12-29T00:13:03Z",
    "firstSeenAt": "2026-11-20T19:41:54.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6817509236",
+   "kind": "store",
+   "name": "Trenchline: Zombie Defence",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/82/cf/d582cfca-57fe-cce7-7d25-2f304c1ef7ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Action",
+   "genres": [
+    "Games",
+    "Action",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-05",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "FR",
+    "DE",
+    "IT",
+    "JA",
+    "KO",
+    "ZH",
+    "ES",
+    "ZH"
+   ],
+   "supportsVietnamese": false,
+   "description": "The horde is coming. Your fortress is all that stands in its way.\n\nTrenchline is a zombie tower defense strategy game you can play offline: the horde comes at you across four battlefields, and you decide where the line holds. Build anywhere on the battlefield, upgrade as the waves grow, and call in airstrikes when the pressure gets too much.\n\nBUILD ANYWHERE\n• Riflemen you can march around the map, rapid-fire machine-gun towers, splash-damage cannons, and sandbags to funnel the horde\n• Drag to place, rotate sandbags, extend a wall in one tap\n• Zombies path around your walls: leave a gap and the",
+   "developer": "Keyao Zhu",
+   "rating": {
+    "value": 5,
+    "count": 6,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/trenchline-zombie-defence/id6817509236",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/trenchline-zombie-defence/id6817509236",
+   "updatedAt": "2026-12-16T19:43:12Z",
+   "firstSeenAt": "2026-12-21T04:27:33.640Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6834780257",
@@ -7459,44 +7557,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/nadir-idle-tower-defence/id6834780257",
    "updatedAt": "2026-12-26T15:59:31Z",
    "firstSeenAt": "2026-12-26T04:56:04.107Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6819923986",
-   "kind": "store",
-   "name": "Coastal Defense: Kingdom TD",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/39/0f/e5390ff7-9509-9014-525d-ec58c2defda5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-   "genre": "Strategy",
-   "genres": [
-    "Games",
-    "Strategy",
-    "Casual"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-25",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "TR"
-   ],
-   "supportsVietnamese": false,
-   "description": "The raiders are coming. Only your towers stand between them and the realm.\n\nCoastal Defense is a hand-painted medieval tower defense game. Build and upgrade towers through the ages, call down powers at the right moment and keep every town behind its walls.\n\nA CAMPAIGN ACROSS THE REALM\n• 11 battlefields on an old found map: coastal roads, river crossings, autumn forests, vineyards, mountain passes, a desert oasis, the frozen north, misty marshes, ancient ruins, volcanic badlands and the royal capital itself\n• War orders before every battle and towns that burn and crumble as raiders break throug",
-   "developer": "Mustafa Aydogdu",
-   "rating": null,
-   "price": "Free",
-   "requirements": "iOS 17.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/coastal-defense-kingdom-td/id6819923986",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/coastal-defense-kingdom-td/id6819923986",
-   "updatedAt": "2026-12-22T20:36:06Z",
-   "firstSeenAt": "2026-12-04T13:09:42.980Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6788294271",
@@ -7549,44 +7610,92 @@
    "sourceUrl": "https://apps.apple.com/vn/app/portalpang-defense/id6788294271",
    "updatedAt": "2026-12-07T05:22:26Z",
    "firstSeenAt": "2026-12-18T04:21:02.007Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6845481701",
+   "id": "apple:6809654195",
    "kind": "store",
-   "name": "Outrim TD: Tower Defense",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/77/07/4377077c-c060-59b5-2fb6-4b468e27eb01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Action",
+   "name": "Princess Tower Defence",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/b4/66/12b466ca-b8b3-7c00-42f0-da8207401e6c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "genre": "Casual",
    "genres": [
     "Games",
-    "Entertainment",
-    "Action",
+    "Casual",
     "Strategy"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-12-22",
+   "releaseDate": "2026-09-24",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "EN"
+    "EN",
+    "ID",
+    "JA",
+    "KO",
+    "PT",
+    "ZH",
+    "ES",
+    "TH",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "Protect the princess from the monster horde marching on her home!\n\nThey're heading straight for her mushroom house. Build your defence from 16 odd machines and stop 23 kinds of monsters and 5 bosses before they get through the door.\n\nPut a ballista on the bend. Hook the big one with a harpoon gun and haul it backwards. Melt its armour with acid, then let the gravity hammer finish the job. Each monster that gets through the door knocks some armour off the house. It has 20. Lose the lot and they carry her off.\n\n16 MACHINES, TWO BRANCHES EACH\nYou begin with two and unlock the others as you go. On",
+   "developer": "Anh Doan",
+   "rating": {
+    "value": 5,
+    "count": 2,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 17.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/princess-tower-defence/id6809654195",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/princess-tower-defence/id6809654195",
+   "updatedAt": "2026-12-29T21:42:42Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6819923986",
+   "kind": "store",
+   "name": "Coastal Defense: Kingdom TD",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/39/0f/e5390ff7-9509-9014-525d-ec58c2defda5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Strategy",
+   "genres": [
+    "Games",
+    "Strategy",
+    "Casual"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-25",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN",
+    "TR"
    ],
    "supportsVietnamese": false,
-   "description": "The Swarm is pouring out of the rifts, and only your Command Centre stands in its way. Build your towers, choose your upgrades and hold the line.\n\nOutrim TD is a sci-fi tower defense game. Every enemy that reaches your base costs it health; let too many through and the level is lost.\n\nBUILD AND UPGRADE\n- Build towers on the pads along the Swarm's path: machine guns, cannons, flak, railguns, cryo, tesla, flamers, mortars, lasers, plasma and more. 24 towers to unlock in all.\n- Upgrade a tower in the middle of a fight, then pick its branch for its final form.\n- Mining rigs earn extra crystals, an",
-   "developer": "Nitrotech Inc",
+   "description": "The raiders are coming. Only your towers stand between them and the realm.\n\nCoastal Defense is a hand-painted medieval tower defense game. Build and upgrade towers through the ages, call down powers at the right moment and keep every town behind its walls.\n\nA CAMPAIGN ACROSS THE REALM\n• 11 battlefields on an old found map: coastal roads, river crossings, autumn forests, vineyards, mountain passes, a desert oasis, the frozen north, misty marshes, ancient ruins, volcanic badlands and the royal capital itself\n• War orders before every battle and towns that burn and crumble as raiders break throug",
+   "developer": "Mustafa Aydogdu",
    "rating": null,
    "price": "Free",
-   "requirements": "iOS 16.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/outrim-td-tower-defense/id6845481701",
+   "requirements": "iOS 17.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/coastal-defense-kingdom-td/id6819923986",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/outrim-td-tower-defense/id6845481701",
-   "updatedAt": "2026-12-28T08:38:01Z",
-   "firstSeenAt": "2026-12-26T04:56:04.107Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/coastal-defense-kingdom-td/id6819923986",
+   "updatedAt": "2026-12-22T20:36:06Z",
+   "firstSeenAt": "2026-12-04T13:09:42.980Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6825620777",
@@ -7626,66 +7735,44 @@
    "sourceUrl": "https://apps.apple.com/vn/app/critter-siege-tower-defense/id6825620777",
    "updatedAt": "2026-12-15T08:40:03Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
-   "id": "apple:6792675360",
+   "id": "apple:6845481701",
    "kind": "store",
-   "name": "My Train Defense",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/44/23/0c4423cd-8713-2aca-2cec-7906b8a9ee48/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "name": "Outrim TD: Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/77/07/4377077c-c060-59b5-2fb6-4b468e27eb01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "genre": "Action",
    "genres": [
     "Games",
+    "Entertainment",
     "Action",
-    "Casual",
-    "Entertainment"
+    "Strategy"
    ],
    "platforms": [
     "iOS"
    ],
-   "releaseDate": "2026-11-10",
+   "releaseDate": "2026-12-22",
    "releaseDateKind": "release",
    "status": "released",
    "regions": [
     "App Store VN"
    ],
    "languages": [
-    "AR",
-    "EN",
-    "FR",
-    "DE",
-    "HI",
-    "ID",
-    "IT",
-    "JA",
-    "KO",
-    "PL",
-    "PT",
-    "RU",
-    "ZH",
-    "ES",
-    "TH",
-    "ZH",
-    "TR",
-    "UK",
-    "VI"
+    "EN"
    ],
-   "supportsVietnamese": true,
-   "description": "► ALL ABOARD\n\nIt’s time to live out your apocalypse dreams with My Train Defense, an idle tower defense game chock full of enemies and battles! Equip your train to travel the country and take them out, armed with the latest and greatest weapons.\n\n► KEEP ON ROLLING\n\nIn this idle survival, the goal is to ride along in your train and wipe out any enemies you come across. By shooting monsters you’ll earn energy and coins, which you can use to upgrade your train with the ultimate weapons and defense systems, all the better to protect you from the ever-growing waves of monsters that you’ll need to f",
-   "developer": "SayGames LTD",
-   "rating": {
-    "value": 4.7,
-    "count": 196,
-    "by": "App Store"
-   },
+   "supportsVietnamese": false,
+   "description": "The Swarm is pouring out of the rifts, and only your Command Centre stands in its way. Build your towers, choose your upgrades and hold the line.\n\nOutrim TD is a sci-fi tower defense game. Every enemy that reaches your base costs it health; let too many through and the level is lost.\n\nBUILD AND UPGRADE\n- Build towers on the pads along the Swarm's path: machine guns, cannons, flak, railguns, cryo, tesla, flamers, mortars, lasers, plasma and more. 24 towers to unlock in all.\n- Upgrade a tower in the middle of a fight, then pick its branch for its final form.\n- Mining rigs earn extra crystals, an",
+   "developer": "Nitrotech Inc",
+   "rating": null,
    "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/my-train-defense/id6792675360",
+   "requirements": "iOS 16.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/outrim-td-tower-defense/id6845481701",
    "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/my-train-defense/id6792675360",
-   "updatedAt": "2026-12-21T11:20:16Z",
-   "firstSeenAt": "2026-11-24T22:00:15.454Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "sourceUrl": "https://apps.apple.com/vn/app/outrim-td-tower-defense/id6845481701",
+   "updatedAt": "2026-12-28T08:38:01Z",
+   "firstSeenAt": "2026-12-26T04:56:04.107Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6757860952",
@@ -7750,7 +7837,101 @@
    "sourceUrl": "https://apps.apple.com/vn/app/9-kings/id6757860952",
    "updatedAt": "2026-12-16T09:05:39Z",
    "firstSeenAt": "2026-12-27T04:44:20.148Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6792675360",
+   "kind": "store",
+   "name": "My Train Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/44/23/0c4423cd-8713-2aca-2cec-7906b8a9ee48/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Action",
+   "genres": [
+    "Games",
+    "Action",
+    "Casual",
+    "Entertainment"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-10",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "AR",
+    "EN",
+    "FR",
+    "DE",
+    "HI",
+    "ID",
+    "IT",
+    "JA",
+    "KO",
+    "PL",
+    "PT",
+    "RU",
+    "ZH",
+    "ES",
+    "TH",
+    "ZH",
+    "TR",
+    "UK",
+    "VI"
+   ],
+   "supportsVietnamese": true,
+   "description": "► ALL ABOARD\n\nIt’s time to live out your apocalypse dreams with My Train Defense, an idle tower defense game chock full of enemies and battles! Equip your train to travel the country and take them out, armed with the latest and greatest weapons.\n\n► KEEP ON ROLLING\n\nIn this idle survival, the goal is to ride along in your train and wipe out any enemies you come across. By shooting monsters you’ll earn energy and coins, which you can use to upgrade your train with the ultimate weapons and defense systems, all the better to protect you from the ever-growing waves of monsters that you’ll need to f",
+   "developer": "SayGames LTD",
+   "rating": {
+    "value": 4.7,
+    "count": 196,
+    "by": "App Store"
+   },
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/my-train-defense/id6792675360",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/my-train-defense/id6792675360",
+   "updatedAt": "2026-12-21T11:20:16Z",
+   "firstSeenAt": "2026-11-24T22:00:15.454Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6821610275",
+   "kind": "store",
+   "name": "Roadsend: Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/38/6d/4b386d1b-d7ea-81c7-a0dc-079ad1c8b16d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Strategy",
+   "genres": [
+    "Games",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-10-29",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "Every road ends at your gate.\n\nThe Wardstones at the ends of the King's Roads are cracking. Gates tear open, and armies march down every road towards Roadsend, the old royal city. Hold the line from the green Heartlands to the burning Ember Wilds, seal the gates where the roads begin, then march home to break the Ash Marshal's siege of Roadsend.\n\nRoadsend is a fantasy tower defense campaign for phones and tablets. Every battlefield is bigger than your screen. Enemies come in from every edge, so you pan, zoom and turn the camera to guard every road, and you build where the fight is.\n\nA campaign",
+   "developer": "DANIEL POPESCU",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/roadsend-tower-defense/id6821610275",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/roadsend-tower-defense/id6821610275",
+   "updatedAt": "2026-12-22T23:46:14Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823994415",
@@ -7793,7 +7974,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/the-thorn-crown-tower-defense/id6823994415",
    "updatedAt": "2026-12-21T14:42:45Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6822464666",
@@ -7872,7 +8053,79 @@
    "sourceUrl": "https://apps.apple.com/vn/app/crossfire-keep-tower-defense/id6822464666",
    "updatedAt": "2026-12-28T09:57:45Z",
    "firstSeenAt": "2026-12-24T05:13:26.092Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6825844586",
+   "kind": "store",
+   "name": "Top King: Real Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/b5/d3/65b5d313-97ac-99ee-3002-c055e9855191/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "genre": "Action",
+   "genres": [
+    "Games",
+    "Action",
+    "Strategy"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-25",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "You've seen the ad. This is the game.\n\nOne hero, a winding road, a horde that fills the screen and a giant at the back. In Top King you steer a knight or a ranger into that horde, spend the coins the raiders drop on towers and walls, and hold your keep for 25 waves. Tower defense with your hero on the front line: part action, part strategy, and every coin you spend is a choice.\n\nHow you play\n• Fight inside the horde: strike, dodge, grab the coins the raiders drop.\n• Build your defence: stand on a plot and your coins fly in. Crossbow and cannon towers, walls, a lumber camp, a quarry.\n• Grow you",
+   "developer": "Philipp Prange",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 15.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/top-king-real-tower-defense/id6825844586",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/top-king-real-tower-defense/id6825844586",
+   "updatedAt": "2026-12-29T19:15:28Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "apple:6780751871",
+   "kind": "store",
+   "name": "CR: Korilakkuma Tower Defense",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/7f/66/c77f667e-f564-2a84-2292-28106f5e4adf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "genre": "Strategy",
+   "genres": [
+    "Games",
+    "Strategy",
+    "Casual"
+   ],
+   "platforms": [
+    "iOS"
+   ],
+   "releaseDate": "2026-11-09",
+   "releaseDateKind": "release",
+   "status": "released",
+   "regions": [
+    "App Store VN"
+   ],
+   "languages": [
+    "EN"
+   ],
+   "supportsVietnamese": false,
+   "description": "MEMBERSHIP REQUIRED - Exclusive to Crunchyroll Mega and Ultimate Fan Memberships\n\nKorilakkuma Takes the Spotlight in a Kawaii Tower Defense Game!\n\nCalling all Rilakkuma and San-X fans! Step into the cozy, charming world of Korilakkuma Tower Defense, a casual strategy game featuring kawaii characters, tactical tower defense battles, and collectible toys!\n\nThe Story \nIt was a quiet, relaxing day in Korilakkuma’s cute toy kingdom… until the sneaky Kiiroitori Troop crashed the party! Now they’re marching in to disturb the peaceful playroom.\nIt’s up to Korilakkuma and a lovable crew of toy companio",
+   "developer": "Crunchyroll, LLC",
+   "rating": null,
+   "price": "Free",
+   "requirements": "iOS 17.0+",
+   "storeUrl": "https://apps.apple.com/vn/app/cr-korilakkuma-tower-defense/id6780751871",
+   "source": "Apple App Store (iTunes API)",
+   "sourceUrl": "https://apps.apple.com/vn/app/cr-korilakkuma-tower-defense/id6780751871",
+   "updatedAt": "2026-11-09T23:17:33Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6800611110",
@@ -7910,7 +8163,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/snake-away-casual-puzzle/id6800611110",
    "updatedAt": "2026-11-27T01:45:00Z",
    "firstSeenAt": "2026-12-21T04:27:33.640Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:1498869533",
@@ -7948,55 +8201,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/love-pins/id1498869533",
    "updatedAt": "2026-11-04T08:00:00Z",
    "firstSeenAt": "2026-12-08T23:14:16.701Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6819505520",
-   "kind": "store",
-   "name": "LuLu's: Night Market Cooking",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/bd/7a/10bd7afa-3064-9e23-434f-9af1bd445aae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "genre": "Casual",
-   "genres": [
-    "Games",
-    "Entertainment",
-    "Casual",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-22",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "ID",
-    "JA",
-    "KO",
-    "MS",
-    "ZH",
-    "ZH",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Welcome to LuLu's, the coziest little stall at the night market.\n\nTake orders at the counter, then cook every dish by hand at five hands-on stations:\n• Rice Bar — scoop steaming rice, ladle glossy braised pork, add the egg just so.\n• Noodle Station — drop a nest in the pot, lift it at the beep, pour the broth and pile on the beef.\n• Bubble Tea Bar — cook the pearls, pump the sugar, shake it up and seal it with a satisfying ka-chunk.\n• Fry Station — crispy popcorn chicken, with fried basil tossed in at the last second.\n• Wheel-Cake Griddle — juggle a whole row of wheel cakes: pour, fill, flip a",
-   "developer": "Anthony Machette",
-   "rating": {
-    "value": 4.8,
-    "count": 48,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/lulus-night-market-cooking/id6819505520",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/lulus-night-market-cooking/id6819505520",
-   "updatedAt": "2026-12-27T15:54:09Z",
-   "firstSeenAt": "2026-12-29T06:16:06.915Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "apple:6823991266",
@@ -8033,7 +8238,7 @@
    "developer": "OKAN PASKAP",
    "rating": {
     "value": 5,
-    "count": 9,
+    "count": 10,
     "by": "App Store"
    },
    "price": "Free",
@@ -8043,108 +8248,7 @@
    "sourceUrl": "https://apps.apple.com/vn/app/moba-manager-esports-coach/id6823991266",
    "updatedAt": "2026-12-28T03:39:03Z",
    "firstSeenAt": "2026-12-08T01:28:13.045Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6818750546",
-   "kind": "store",
-   "name": "Esports Ultimate",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/57/0d/16570d4b-7870-855a-47ef-7639fece3879/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-   "genre": "Simulation",
-   "genres": [
-    "Games",
-    "Simulation",
-    "Sports"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-10-25",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "FR",
-    "DE",
-    "IT",
-    "JA",
-    "PT",
-    "ES"
-   ],
-   "supportsVietnamese": false,
-   "description": "- - - - - - - - - - - - - - - - - - - - - - -\nCOMPLETE, FREE AND AD-FREE GAME\n- - - - - - - - - - - - - - - - - - - - - - -\n\nBUILD YOUR ESPORTS TEAMS AND REACH THE TOP\n\nBuild your esports organization, collect hundreds of player and coach cards, and create the best teams across 8 competitive disciplines.\n\nBUILD YOUR COLLECTION\n\nOpen packs to obtain new cards, discover cards of different levels and rarities, and gradually improve each of your teams.\n\nBUILD THE BEST TEAMS\n\nChoose your starters, manage your substitutes, and find the perfect balance between individual skill, roles, personality, ex",
-   "developer": "Julien Percot",
-   "rating": {
-    "value": 3.7,
-    "count": 3,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 16.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/esports-ultimate/id6818750546",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/esports-ultimate/id6818750546",
-   "updatedAt": "2026-12-21T20:16:45Z",
-   "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
-  },
-  {
-   "id": "apple:6846850233",
-   "kind": "store",
-   "name": "Badminton 27",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/8b/1b/cd8b1b8d-96f0-0e28-3006-f47464fc3aeb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-   "genre": "Sports",
-   "genres": [
-    "Games",
-    "Sports",
-    "Sports",
-    "Simulation"
-   ],
-   "platforms": [
-    "iOS"
-   ],
-   "releaseDate": "2026-12-15",
-   "releaseDateKind": "release",
-   "status": "released",
-   "regions": [
-    "App Store VN"
-   ],
-   "languages": [
-    "EN",
-    "FR",
-    "DE",
-    "HI",
-    "ID",
-    "JA",
-    "KO",
-    "MS",
-    "PT",
-    "ZH",
-    "ES",
-    "TE",
-    "TH",
-    "ZH",
-    "VI"
-   ],
-   "supportsVietnamese": true,
-   "description": "Build your own player and chase world No. 1 in Badminton 27, a 3D badminton simulator with offline matches, tournaments, and a full Player Career.\n\nRead the lift and get behind the shuttle for a jump smash. Bring your opponent forward with a drop shot, then send them back with a deep clear. Move and aim with the touch stick, time your release, and manage your stamina through long rallies.\n\n• Player Career. Start at the academy, train with a coach or shuttle machine, sign sponsorships, and earn your first pro contract as you climb the rankings.\n• Singles and men’s doubles. Play singles against ",
-   "developer": "I Gede Agastya Darma Laksana",
-   "rating": {
-    "value": 4.5,
-    "count": 893,
-    "by": "App Store"
-   },
-   "price": "Free",
-   "requirements": "iOS 15.0+",
-   "storeUrl": "https://apps.apple.com/vn/app/badminton-27/id6846850233",
-   "source": "Apple App Store (iTunes API)",
-   "sourceUrl": "https://apps.apple.com/vn/app/badminton-27/id6846850233",
-   "updatedAt": "2026-12-23T06:49:07Z",
-   "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "droidgamers:https://www.droidgamers.com/news/restory-chill-repair-shop/",
@@ -8164,7 +8268,7 @@
    "sourceUrl": "https://www.droidgamers.com/news/restory-chill-repair-shop/",
    "updatedAt": "2026-12-23T17:02:00.000Z",
    "firstSeenAt": "2026-12-24T18:24:46.591Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "droidgamers:https://www.droidgamers.com/news/potion-craft-alchemist-simulator/",
@@ -8184,7 +8288,7 @@
    "sourceUrl": "https://www.droidgamers.com/news/potion-craft-alchemist-simulator/",
    "updatedAt": "2026-12-21T17:39:00.000Z",
    "firstSeenAt": "2026-12-22T18:52:38.161Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "droidgamers:https://www.droidgamers.com/news/pathogenic/",
@@ -8204,7 +8308,27 @@
    "sourceUrl": "https://www.droidgamers.com/news/pathogenic/",
    "updatedAt": "2026-12-18T18:12:00.000Z",
    "firstSeenAt": "2026-12-19T16:38:44.982Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
+  },
+  {
+   "id": "pocketgamer:https://www.pocketgamer.com/badland-party-multiplayer/now-available-on-android/",
+   "kind": "news",
+   "name": "Badland Party Multiplayer sees the co-op spinoff return as it arrives on Android",
+   "icon": "https://media.pocketgamer.com/artwork/na-39000-1798565989/badland-party-multiplayer-keyart.jpg",
+   "status": "upcoming",
+   "platforms": [
+    "Android"
+   ],
+   "platformNote": "Nền tảng suy ra từ nội dung tin",
+   "regions": [],
+   "announcedAt": "2026-12-29",
+   "releaseDate": null,
+   "description": "Even if it slows down, the news doesn't stop for the holidays. As you can plainly see with the announcement of the popular platformer Badland making the jump to the world of online and local co-op, with the launch of Badland Party Multiplayer on Android!\nIf the name sounds familiar, then you're not going mad, because this is in fact a relaunch. Badland Party was previously an Apple Arcade exclusiv",
+   "source": "Pocket Gamer",
+   "sourceUrl": "https://www.pocketgamer.com/badland-party-multiplayer/now-available-on-android/",
+   "updatedAt": "2026-12-29T21:52:00.000Z",
+   "firstSeenAt": "2026-12-30T05:22:05.203Z",
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "pocketgamer:https://www.pocketgamer.com/hadean-tactics/pre-registration-ios-android/",
@@ -8225,7 +8349,7 @@
    "sourceUrl": "https://www.pocketgamer.com/hadean-tactics/pre-registration-ios-android/",
    "updatedAt": "2026-12-29T03:00:00.000Z",
    "firstSeenAt": "2026-12-29T06:16:06.915Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "pocketgamer:https://www.pocketgamer.com/tiny-turf/ios-launch/",
@@ -8245,7 +8369,7 @@
    "sourceUrl": "https://www.pocketgamer.com/tiny-turf/ios-launch/",
    "updatedAt": "2026-12-28T07:00:00.000Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "pocketgamer:https://www.pocketgamer.com/best-games/soft-launch-mobile-games/",
@@ -8266,7 +8390,7 @@
    "sourceUrl": "https://www.pocketgamer.com/best-games/soft-launch-mobile-games/",
    "updatedAt": "2026-12-28T04:11:00.000Z",
    "firstSeenAt": "2026-12-28T22:04:34.322Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   },
   {
    "id": "pocketgamer:https://www.pocketgamer.com/viking-rise/codes/",
@@ -8284,7 +8408,7 @@
    "sourceUrl": "https://www.pocketgamer.com/viking-rise/codes/",
    "updatedAt": "2026-12-27T02:54:00.000Z",
    "firstSeenAt": "2026-12-27T17:51:08.660Z",
-   "fetchedAt": "2026-12-29T19:41:47.487Z"
+   "fetchedAt": "2026-12-30T05:22:05.203Z"
   }
  ]
 }
